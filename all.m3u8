@@ -1,7 +1,4 @@
 #EXTM3U url-tvg="https://epg.zsdc.eu.org/t.xml.gz,https://epg.pw/xmltv/epg_CN.xml.gz,http://192.255.248.123:8767/hsj_epg.xml" x-tvg-url="https://epg.zsdc.eu.org/t.xml.gz,http://192.255.248.123:8767/hsj_epg.xml"
-#EXT-X-APTV-PREVIEW: FALSE
-#EXT-X-APTV-LATENCY: FALSE
-#EXT-X-APTV-LOGO: FALSE
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1 综合" tvg-logo="http://192.255.248.123:8767/logos/cctv1.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-1 综合
 http://192.255.248.123:8767/cctv1.m3u8
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2 财经" tvg-logo="http://192.255.248.123:8767/logos/cctv2.png" group-title="央视" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-2 财经
