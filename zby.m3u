@@ -1454,6 +1454,79 @@ https://php.946985.filegear-sg.me/mytv265.php?id=NOWR
 #EXTINF:-1 tvg-id="CONCERTO" tvg-name="Concerto" tvg-logo="https://smart.946985.filegear-sg.me/logo/Concerto.png" group-title="港澳备用",Concerto
 https://php.946985.filegear-sg.me/mytv265.php?id=CONC
 
+#EXTINF:-1 group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/Cinemax精选.png",Cinemax精选
+http://23.237.104.106:8080/USA_MOREMAX/mono.m3u8
+#EXTINF:-1 group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/环球电视台.png",环球电视台
+http://utv1.hqtvzb.com:9999/hls/world.m3u8
+#EXTINF:-1 group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/唐NTD.png",唐NTD
+https://ntd02.akamaized.net/HD-NY/tracks-v3a1/mono.m3u8
+#EXTINF:-1 group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/重温经典.png",重温经典
+http://8.138.7.223/tv/cwjd.php
+#EXTINF:-1 group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/美亚C+.png",美亚C+
+http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
+#EXTINF:-1 group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/Wild TV.png",Wild TV
+https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
+#EXTINF:-1 group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/BBC Earth.png",BBC Earth
+https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist540p.m3u8
+#EXTINF:-1 group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/人间卫视.png",人间卫视
+http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
+#EXTINF:-1 group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/生命电视.png",生命电视
+http://61.216.67.119:1935/lifetv/lifetv.stream/manifest.m3u8
+#EXTINF:-1 group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/唯心电视.png",唯心电视
+http://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/playlist.m3u8
+#EXTINF:-1 group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/公视.png",公视
+http://211.72.174.95:8116/0.ts
+#EXTINF:-1 group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/台视.png",台视
+http://211.72.174.95:8112/0.ts
+#EXTINF:-1 group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/LIVE.png",LIVE
+http://211.72.174.95:8133/0.ts
+#EXTINF:-1 group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/民视.png",民视
+http://211.72.174.95:8115/0.ts
+#EXTINF:-1 group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/凯撒饭店.png",凯撒饭店
+http://211.72.174.95:8118/0.ts
+#EXTINF:-1 group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/民视新闻台.png",民视新闻台
+http://211.72.174.95:8117/0.ts
+#EXTINF:-1 group-title="港澳台频道" tvg-logo="https://epg.112114.xyz/logo/邵氏武侠.png",邵氏武侠
+http://38.75.136.137:98/gslb/dsdqpub/lbsswx.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="大立电视台" tvg-name="大立电视台" tvg-logo="http://192.255.248.123:1905/logo-pack/%E5%A4%A7%E7%AB%8B%E7%94%B5%E8%A7%86%E5%8F%B0.png?v=ff1a433216" group-title="港澳台频道",大立电视台
+http://www.dalitv.com.tw:4568/live/dali/index.m3u8
+#EXTINF:-1 tvg-id="公視" tvg-name="公視" tvg-logo="http://192.255.248.123:1905/logo-pack/%E5%85%AC%E8%A7%86%E9%AB%98%E6%B8%85.png?v=07beafe78f" catchup="none" group-title="港澳台频道",公視
+http://211.72.174.95:8116/0.ts
+#EXTINF:-1 tvg-id="民視" tvg-name="民視" tvg-logo="http://192.255.248.123:1905/logo-pack/%E6%B0%91%E8%A7%86%E9%AB%98%E6%B8%85.png?v=b78ca0d72e" catchup="none" group-title="港澳台频道",民視
+http://211.72.174.95:8115/0.ts
+#EXTINF:-1 tvg-id="台視" tvg-name="台視" tvg-logo="http://192.255.248.123:1905/logo-pack/%E5%8F%B0%E8%A7%86%E9%AB%98%E6%B8%85.png?v=b184945fb1" catchup="none" group-title="港澳台频道",台視
+http://211.72.174.95:8112/0.ts
+#EXTINF:-1 tvg-id="纬来日本" tvg-name="纬来日本" tvg-logo="http://192.255.248.123:1905/logo-cache/5be68c9d4b832d23c210.png?v=1797448645482&from=source" catchup="none" group-title="港澳台频道",纬来日本
+rtmp://f13h.mine.nu/sat/tv771
+#EXTINF:-1 tvg-id="纬来育乐" tvg-name="纬来育乐" tvg-logo="http://192.255.248.123:1905/logo-cache/5aa3eba74ee0dff29a3b.png?v=1797448645482&from=source" catchup="none" group-title="港澳台频道",纬来育乐
+rtmp://f13h.mine.nu/sat/tv701
+
+#EXTINF:-1 tvg-id="CH8" tvg-name="CH8" tvg-logo="" catchup="none" group-title="新加坡",CH8
+https://cdn.qd.je/163189/ch8
+#EXTINF:-1 tvg-id="CHU" tvg-name="CHU" tvg-logo="http://192.255.248.123:1905/logo-cache/cf42d3ee71d3da5f81e8.png?v=1797448645482&from=source" catchup="none" group-title="新加坡",CHU
+https://cdn.qd.je/163189/chu
+#EXTINF:-1 tvg-id="Astro AOD" tvg-name="Astro AOD" tvg-logo="http://192.255.248.123:1905/logo-cache/5659b062f9e84438de09.png?v=1797448645482&from=source" catchup="none" group-title="🇲🇾马来亚频道",Astro AOD
+https://cdn3.indevs.in/stream/live/aod/
+#EXTINF:-1 tvg-id="Astro AEC" tvg-name="Astro AEC" tvg-logo="http://192.255.248.123:1905/logo-cache/85c28b253f523f903612.png?v=1797448645482&from=source" catchup="none" group-title="🇲🇾马来亚频道",Astro AEC
+https://cdn3.indevs.in/stream/live/aec/
+#EXTINF:-1 tvg-id="Astro 爱奇艺" tvg-name="Astro 爱奇艺" tvg-logo="http://192.255.248.123:1905/logo-cache/9d6d1bd01f5d393b871b.png?v=1797448645482&from=source" catchup="none" group-title="🇲🇾马来亚频道",Astro 爱奇艺
+https://cdn3.indevs.in/stream/live/iqiyi/
+#EXTINF:-1 tvg-id="Astro 欢喜台" tvg-name="Astro 欢喜台" tvg-logo="http://192.255.248.123:1905/logo-cache/c1449c1eb366764828cc.png?v=1797448645482&from=source" catchup="none" group-title="🇲🇾马来亚频道",Astro 欢喜台
+https://cdn3.indevs.in/stream/live/hxt/
+#EXTINF:-1 group-title="🇲🇾马来亚频道" tvg-logo="https://epg.112114.xyz/logo/APETITO.png",APETITO
+https://d1sq2slp9afh7o.cloudfront.net/smil:apetito/chunklist_b2596000_slENG.m3u8
+#EXTINF:-1 group-title="🇲🇾马来亚频道" tvg-logo="https://epg.112114.xyz/logo/AURA.png",AURA
+https://d1sq2slp9afh7o.cloudfront.net/smil:aura/chunklist_b2596000_slENG.m3u8
+#EXTINF:-1 group-title="🇲🇾马来亚频道" tvg-logo="https://epg.112114.xyz/logo/FITRAH.png",FITRAH
+https://d1sq2slp9afh7o.cloudfront.net/smil:fitrah/chunklist_b2596000_slENG.m3u8
+#EXTINF:-1 group-title="🇲🇾马来亚频道" tvg-logo="https://epg.112114.xyz/logo/JR..png",JR.
+https://d1sq2slp9afh7o.cloudfront.net/smil:jr/chunklist_b2596000_slENG.m3u8
+#EXTINF:-1 group-title="🇲🇾马来亚频道" tvg-logo="https://epg.112114.xyz/logo/LEAD.png",LEAD
+https://d1sq2slp9afh7o.cloudfront.net/smil:lead/chunklist_b2596000_slENG.m3u8
+#EXTINF:-1 group-title="🇲🇾马来亚频道" tvg-logo="https://epg.112114.xyz/logo/ROLL.png",ROLL
+https://d1sq2slp9afh7o.cloudfront.net/smil:roll/chunklist_b2596000_slENG.m3u8
+#EXTINF:-1 group-title="🇲🇾马来亚频道" tvg-logo="https://epg.112114.xyz/logo/SNAP.png",SNAP
+https://d1sq2slp9afh7o.cloudfront.net/smil:snap/chunklist_b2596000_slENG.m3u8
 
 #EXTINF:-1 group-title="国际" tvg-logo="http://192.255.248.123:1905/logo-pack/CNA.png?v=b871c6752c",CNA
 http://192.255.248.123:1905/asian-live-cna
@@ -1493,6 +1566,132 @@ http://192.255.248.123:1905/overseas-dw-english
 http://192.255.248.123:1905/overseas-trt-world
 #EXTINF:-1 group-title="国际" tvg-logo="http://192.255.248.123:1905/logo-pack/Al%20Jazeera%20English.png?v=752759d133",Al Jazeera English
 http://192.255.248.123:1905/overseas-al-jazeera-english
+
+#EXTINF:-1 tvg-id="NHK World" tvg-name="NHK World" tvg-logo="http://192.255.248.123:1905/logo-cache/7144a87b921e370f7477.png?v=1797448645482&from=source" catchup="none" group-title="🇯🇵日本直播",NHK World
+http://192.255.248.123:1905/proxy/asian-live-nhk-world.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/MBSニュース.png",MBSニュース
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/NewsWorld.png",NewsWorld
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-newsworld-rakutenjp/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/STOCK VOICE.png",STOCK VOICE
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-stockvoice-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/Reuters 60.png",Reuters 60
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00453-reuters-reuters-hls-rakutenjp/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/ビジネス・プレミアム (FAST).png",ビジネス・プレミアム (FAST)
+https://livetv.fastv.jp/channel_assembly/69607EBD725E0F65BEE4/master.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/エンタメニュース (FAST).png",エンタメニュース (FAST)
+https://livetv.fastv.jp/channel_assembly/6960899D64B80F9C740C/master.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/GOLF LIFE (FAST).png",GOLF LIFE (FAST)
+https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/時代劇TV (FAST).png",時代劇TV (FAST)
+https://livetv.fastv.jp/channel_assembly/696074B664B80F46A876/master.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/LeminoTV (FAST).png",LeminoTV (FAST)
+https://livetv.fastv.jp/channel_assembly/696082290000105F1525/master.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/エンタメ・アジア (FAST).png",エンタメ・アジア (FAST)
+https://livetv.fastv.jp/channel_assembly/696078CF64B81069221E/master.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/Kids Staton.png",Kids Staton
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs07
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/アニマックス FREE (FAST).png",アニマックス FREE (FAST)
+https://livetv.fastv.jp/channel_assembly/69608FB2725E0FA3B972/master.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/that’s 70s.png",that’s 70s
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow70s-rakutenjp/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/that’s 80s.png",that’s 80s
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnow80s-rakutenjp/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/that’s 90s00s.png",that’s 90s00s
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightning-now90s00s-rakutenjp/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/that’s Rock.png",that’s Rock
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-lightningnowrock-rakutenjp/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/ペットTV (FAST).png",ペットTV (FAST)
+https://livetv.fastv.jp/channel_assembly/69551F080000E209AD09/master.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/キャンプ・アウトドア (FAST).png",キャンプ・アウトドア (FAST)
+https://livetv.fastv.jp/channel_assembly/69607E1D725E0FB5AC23/master.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/今日のごはんなに? (FAST).png",今日のごはんなに? (FAST)
+https://livetv.fastv.jp/channel_assembly/696095BC725E0FE5F3E9/master.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/観るたび (FAST).png",観るたび (FAST)
+https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/ぷれいば！.png",ぷれいば！
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-game-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/丸ごと九州 (FAST).png",丸ごと九州 (FAST)
+https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/ぴあ落語ざんまい (FAST).png",ぴあ落語ざんまい (FAST)
+https://livetv.fastv.jp/channel_assembly/69608EE9725E0F73BF30/master.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/FASHIONPLUS (FAST).png",FASHIONPLUS (FAST)
+https://livetv.fastv.jp/channel_assembly/69609952725E0FA3B987/master.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/囲碁・将棋ライト (FAST).png",囲碁・将棋ライト (FAST)
+https://livetv.fastv.jp/channel_assembly/69998C7B725E30DA4170/master.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/丸ごと北海道 (FAST).png",丸ごと北海道 (FAST)
+https://livetv.fastv.jp/channel_assembly/69998D0964B83951E552/master.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/東海ロキポ (FAST).png",東海ロキポ (FAST)
+https://livetv.fastv.jp/channel_assembly/69998DB5725E30535DA6/master.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/韓流チャンネル (FAST).png",韓流チャンネル (FAST)
+https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/QVC.png",QVC
+https://d1flvb4iqlercm.cloudfront.net/r-channel/live.m3u8
+#EXTINF:-1 group-title="🇯🇵日本直播" tvg-logo="https://epg.112114.xyz/logo/GSTV.png",GSTV
+https://rch01e-alive-hls.akamaized.net/15bcd044c531aa99/out/v1/339db39dc83c421f94a8cebb777e4d02/index.m3u8
+#EXTINF:-1 group-title="🇰🇷韩国直播" tvg-logo="https://epg.112114.xyz/logo/GCN24 Korean (720p).png",GCN24 Korean (720p)
+http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8
+#EXTINF:-1 group-title="🇰🇷韩国直播" tvg-logo="https://epg.112114.xyz/logo/MBC Chuncheon (춘천 MBC) (480p) [Not 24/7].png",MBC Chuncheon (춘천 MBC) (480p) [Not 24/7]
+https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
+#EXTINF:-1 group-title="🇰🇷韩国直播" tvg-logo="https://epg.112114.xyz/logo/MBC Yeosu (여수 MBC)[Not 24/7].png",MBC Yeosu (여수 MBC)[Not 24/7]
+https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
+#EXTINF:-1 group-title="🇰🇷韩国直播" tvg-logo="https://epg.112114.xyz/logo/SBS JTV (406p) [Not 24/7].png",SBS JTV (406p) [Not 24/7]
+http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
+#EXTINF:-1 group-title="🇰🇷韩国直播" tvg-logo="https://epg.112114.xyz/logo/tvchosun2.png",tvchosun2
+http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8
+#EXTINF:-1 group-title="🇰🇷韩国直播" tvg-logo="https://epg.112114.xyz/logo/EBS1.png",EBS1
+http://ebsonairios.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8
+#EXTINF:-1 group-title="🇰🇷韩国直播" tvg-logo="https://epg.112114.xyz/logo/EBSe.png",EBSe
+http://ebsonairios.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 group-title="🇰🇷韩国直播" tvg-logo="https://epg.112114.xyz/logo/EBS1.png",EBS1
+http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
+#EXTINF:-1 group-title="🇰🇷韩国直播" tvg-logo="https://epg.112114.xyz/logo/EBS2.png",EBS2
+http://ebsonairios.ebs.co.kr/ebs2tablet500k/tablet500k/ebs2tablet500k.index.m3u8
+#EXTINF:-1 group-title="🇰🇷韩国直播" tvg-logo="https://epg.112114.xyz/logo/EBS1.png",EBS1
+http://ebsonairios.ebs.co.kr/groundwavetablet500k/tablet500k/playlist.m3u8
+#EXTINF:-1 group-title="🇰🇷韩国直播" tvg-logo="https://epg.112114.xyz/logo/JTV.png",JTV
+http://61.85.197.53:1935/jtv_live/myStream/chunklist_w1542137203.m3u8
+
+#EXTINF:-1 group-title="海外]体育直播" tvg-logo="https://epg.112114.xyz/logo/ESPN2.png",ESPN2
+http://46.151.196.223:14438/
+#EXTINF:-1 group-title="海外]体育直播" tvg-logo="https://epg.112114.xyz/logo/ESPN4.png",ESPN4
+http://46.151.196.223:14450/
+#EXTINF:-1 group-title="海外]体育直播" tvg-logo="https://epg.112114.xyz/logo/MAX SPORT 3 🇧🇬.png",MAX SPORT 3 🇧🇬
+http://77.46.130.252:99/maxsport3
+#EXTINF:-1 group-title="海外]体育直播" tvg-logo="https://epg.112114.xyz/logo/ESPN 2 🇨🇴.png",ESPN 2 🇨🇴
+http://200.10.30.241:8000/play/a01r/index.m3u8
+#EXTINF:-1 group-title="海外]体育直播" tvg-logo="https://epg.112114.xyz/logo/TELETRAK 🇨🇱.png",TELETRAK 🇨🇱
+http://unlimited6-cl.dps.live/sportinghd/sportinghd.smil/playlist.m3u8
+#EXTINF:-1 group-title="海外]体育直播" tvg-logo="https://epg.112114.xyz/logo/INFOSPORT 🇫🇷.png",INFOSPORT 🇫🇷
+http://212.102.60.80/Infosport/index.m3u8
+#EXTINF:-1 group-title="海外]体育直播" tvg-logo="https://epg.112114.xyz/logo/Turkmenistan Sport 🇹🇲.png",Turkmenistan Sport 🇹🇲
+http://217.174.225.146/hls/ch004_720/index.m3u8
+#EXTINF:-1 group-title="海外]体育直播" tvg-logo="https://epg.112114.xyz/logo/X SPORT 🇷🇺.png",X SPORT 🇷🇺
+http://iptv.prosto.tv:7000/ch109/video.m3u8
+#EXTINF:-1 group-title="海外]体育直播" tvg-logo="https://epg.112114.xyz/logo/Fox Sports.png",Fox Sports
+https://d1jzu95oc8fgt3.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zyqcok4bm0lgq/FOX_Sports.m3u8
+#EXTINF:-1 group-title="海外]体育直播" tvg-logo="https://epg.112114.xyz/logo/STADIUM.png",STADIUM
+https://2d006483e2aa43fe812f7b464cb2916d.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung_Stadium/playlist.m3u8
+#EXTINF:-1 group-title="海外]体育直播" tvg-logo="https://epg.112114.xyz/logo/FIFA+.png",FIFA+
+https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
+
+
+#EXTINF:-1 group-title="🎞️电影直播" tvg-logo="https://epg.112114.xyz/logo/华数动作影院.png",华数动作影院
+http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="🎞️电影直播" tvg-logo="https://epg.112114.xyz/logo/CHC家庭影院.png",CHC家庭影院
+http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub
+#EXTINF:-1 group-title="🎞️电影直播" tvg-logo="https://epg.112114.xyz/logo/CHC动作电影.png",CHC动作电影
+http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub
+#EXTINF:-1 group-title="🎞️电影直播" tvg-logo="https://epg.112114.xyz/logo/CHC影迷电影.png",CHC影迷电影
+http://38.75.136.137:98/gslb/dsdqpub/chchd.m3u8?auth=testpub
+#EXTINF:-1 group-title="💽纪录片直播" tvg-logo="https://epg.112114.xyz/logo/碎片记.png",碎片记
+http://live.nctv.top/douyu1.php?id=9412981
+#EXTINF:-1 group-title="💽纪录片直播" tvg-logo="https://epg.112114.xyz/logo/宇宙视界.png",宇宙视界
+http://live.nctv.top/douyu1.php?id=9498354
+#EXTINF:-1 group-title="💽纪录片直播" tvg-logo="https://epg.112114.xyz/logo/宇宙探索飞船.png",宇宙探索飞船
+http://live.nctv.top/douyu1.php?id=9456028
+#EXTINF:-1 group-title="💽纪录片直播" tvg-logo="https://epg.112114.xyz/logo/世界未解之谜.png",世界未解之谜
+http://live.nctv.top/douyu1.php?id=9369468
 
 #EXTINF:-1 group-title="影视" tvg-logo="http://192.255.248.123:1905/logo-cache/c64e629841fcf1ec686d.png?v=1797448645482&from=source",TVB星河
 https://cdn6.cc.cd/163189/tvbxh
