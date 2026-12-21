@@ -1455,8 +1455,6 @@ https://php.946985.filegear-sg.me/mytv265.php?id=NOWR
 https://php.946985.filegear-sg.me/mytv265.php?id=CONC
 
 
-
-
 #EXTINF:-1 group-title="国际" tvg-logo="http://192.255.248.123:1905/logo-pack/CNA.png?v=b871c6752c",CNA
 http://192.255.248.123:1905/asian-live-cna
 #EXTINF:-1 group-title="国际" tvg-logo="http://192.255.248.123:1905/logo-pack/France%2024%20English.png?v=8ccd65dbec",France 24 English
@@ -1565,105 +1563,882 @@ https://thriller-rakuten-tv-uk.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b6
 #EXTINF:-1 group-title="影视" tvg-logo="http://192.255.248.123:1905/logo-cache/9abe2200485040ee814e.png?v=1797448645482&from=source",Family
 https://family-rakuten-tv-uk.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6203/0426b7a3-6dd5-4a24-ac4c-22227a2b2f9d/4.m3u8
 
-#EXTINF:-1 group-title="少儿" tvg-logo="http://192.255.248.123:1905/logo-cache/2a9145ead75d2bdba7df.png?v=1797510402579&from=source",优漫卡通
-http://192.255.248.123:1905/proxy/jstv-667.m3u8
-#EXTINF:-1 group-title="少儿" tvg-logo="http://192.255.248.123:1905/logo-cache/9496d7ecba6f8c230891.webp?v=1797448645482&from=source",经典动画大集合
-http://192.255.248.123:1905/629942219
-#EXTINF:-1 group-title="少儿" tvg-logo="http://192.255.248.123:1905/logo-cache/7df8d145b86f0ae47be5.png?v=1797448645482&from=source",海南少儿
-http://192.255.248.123:1905/hnntv-7
-#EXTINF:-1 group-title="少儿" tvg-logo="http://192.255.248.123:1905/logo-pack/%E6%88%90%E9%83%BD%E5%B0%91%E5%84%BF.png?v=5b53215de0",成都少儿
-http://192.255.248.123:1905/chengdu-cdtv6
-#EXTINF:-1 group-title="少儿" tvg-logo="http://192.255.248.123:1905/logo-cache/c956889007383ad8866e.png?v=1797448645482&from=source",甘肃少儿
-http://192.255.248.123:1905/relay/gansu-4.m3u8
-#EXTINF:-1 group-title="少儿" tvg-logo="http://192.255.248.123:1905/logo-cache/75745d33babd0852cd74.png?v=1797448645482&from=source",广东少儿
-http://192.255.248.123:1905/relay/gdtv-54.m3u8
-#EXTINF:-1 group-title="少儿" tvg-logo="http://192.255.248.123:1905/logo-cache/1a73966fb439e01f807f.png?v=1797448645482&from=source",深圳少儿
-http://192.255.248.123:1905/proxy/sztv-7881.m3u8
-#EXTINF:-1 group-title="少儿" tvg-logo="http://192.255.248.123:1905/logo-cache/dff2559053d03bbe5c0b.png?v=1797448645482&from=source",福建少儿
-http://192.255.248.123:1905/relay/fjtv-province-665248553475870720.m3u8
-#EXTINF:-1 group-title="少儿" tvg-logo="http://192.255.248.123:1905/logo-cache/b0a740ca9074581f516e.jpg?v=1797448645482&from=source",福州少儿
-http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
-#EXTINF:-1 group-title="少儿" tvg-logo="http://192.255.248.123:1905/logo-cache/b6e1a63b7a4ac885e59a.png?v=1797711937688&from=source",江西少儿
-http://192.255.248.123:1905/proxy/jxntv-kids.m3u8
-#EXTINF:-1 group-title="少儿" tvg-logo="http://192.255.248.123:1905/logo-cache/b8066eb66aa36e27b84a.png?v=1797448645482&from=source",河北少儿科教
-http://192.255.248.123:1905/relay/hebtv-10516511.m3u8
-#EXTINF:-1 group-title="少儿" tvg-logo="http://192.255.248.123:1905/logo-cache/9cadaf8ab046134b7e6f.jpg?v=1797448645482&from=source",黑龙江少儿
-http://192.255.248.123:1905/proxy/heilongjiang-hljse_hd.m3u8
-#EXTINF:-1 group-title="少儿" tvg-logo="http://192.255.248.123:1905/logo-cache/cdba2f70676972864fe8.png?v=1797448645482&from=source",浙江少儿
-http://192.255.248.123:1905/relay/cztv-108.m3u8
-#EXTINF:-1 group-title="少儿" tvg-logo="http://192.255.248.123:1905/logo-cache/cfec6bcf4b8dba4be9de.png?v=1797045451950&from=source",山东少儿
-http://192.255.248.123:1905/iqilu-sepd
-#EXTINF:-1 group-title="少儿" tvg-logo="http://192.255.248.123:1905/logo-cache/1703c66264bc93861341.png?v=1797769545223&from=source",内蒙古少儿
-http://192.255.248.123:1905/proxy/nmtv-kids.m3u8
-#EXTINF:-1 group-title="少儿" tvg-logo="http://192.255.248.123:1905/logo-cache/4bf9190b1e44c9712da7.png?v=1797539142028&from=source",新疆少儿
-http://192.255.248.123:1905/relay/xjtv-8.m3u8
-#EXTINF:-1 group-title="少儿" tvg-logo="http://192.255.248.123:1905/logo-cache/0d73db99a2219ebe43a4.png?v=1797448645482&from=source",哈哈炫动
-http://192.255.248.123:1905/proxy/kankanews-9.m3u8
-#EXTINF:-1 group-title="少儿" tvg-logo="http://192.255.248.123:1905/logo-cache/4951bad78718aa688cdd.jpg?v=1797448645482&from=source",金鹰卡通
-http://192.255.248.123:1905/proxy/mgtv-287.m3u8
-#EXTINF:-1 group-title="少儿" tvg-logo="http://192.255.248.123:1905/logo-cache/221725607953474989a0.png?v=1797448645482&from=source",Kartoon Channel
-https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="教育" tvg-logo="http://192.255.248.123:1905/logo-cache/f0637f1308d60cde23b7.webp?v=1797448645482&from=source",CETV1
-http://192.255.248.123:1905/923287154
-#EXTINF:-1 group-title="教育" tvg-logo="http://192.255.248.123:1905/logo-cache/00dda53cbadfcdb16aa2.webp?v=1797448645482&from=source",CETV2
-http://192.255.248.123:1905/923287211
-#EXTINF:-1 group-title="教育" tvg-logo="http://192.255.248.123:1905/logo-cache/e18ba5412d32b14fb91d.webp?v=1797448645482&from=source",CETV4
-http://192.255.248.123:1905/923287339
-#EXTINF:-1 group-title="教育" tvg-logo="http://192.255.248.123:1905/logo-cache/239be559bfc7012a742f.png?v=1797510402579&from=source",江苏教育
-http://192.255.248.123:1905/proxy/jstv-666.m3u8
-#EXTINF:-1 group-title="教育" tvg-logo="http://192.255.248.123:1905/logo-cache/1986803be67876f800f4.webp?v=1797448645482&from=source",山东教育
-http://192.255.248.123:1905/609154353
-#EXTINF:-1 group-title="教育" tvg-logo="http://192.255.248.123:1905/logo-cache/28d04b241eeb321e692d.webp?v=1797448645482&from=source",书画频道
-http://192.255.248.123:1905/968663920
-#EXTINF:-1 group-title="教育" tvg-logo="http://192.255.248.123:1905/logo-cache/ec4d084bf32ea33d6822.jpg?v=1797448645482&from=source",南京教育科技
-https://nklive.nbs.cn/hls/18f88094-0532-427e-8933-e29a481942a0/index.m3u8
-#EXTINF:-1 group-title="教育" tvg-logo="http://192.255.248.123:1905/logo-cache/317ffc32a80441365c31.png?v=1797448645482&from=source",安徽农业科教
-http://192.255.248.123:1905/proxy/anhui-nykjtv.m3u8
-#EXTINF:-1 group-title="教育" tvg-logo="http://192.255.248.123:1905/logo-cache/ae0083c6ae327cf1bf00.png?v=1797448645482&from=source",泸州科教生活
-http://192.255.248.123:1905/relay/sichuan-cities-lztv3.m3u8
-#EXTINF:-1 group-title="教育" tvg-logo="http://192.255.248.123:1905/logo-cache/51e5d8e9ec885251ea95.jpg?v=1797510402579&from=source",宜宾科教文旅
-http://192.255.248.123:1905/relay/sichuan-cities-ybtv2.m3u8
-#EXTINF:-1 group-title="教育" tvg-logo="http://192.255.248.123:1905/logo-cache/f00e7c359e1237cf6595.png?v=1797448645482&from=source",甘肃科教
-http://192.255.248.123:1905/relay/gansu-5.m3u8
-#EXTINF:-1 group-title="教育" tvg-logo="http://192.255.248.123:1905/logo-cache/4dc2642ec665fb36b722.jpg?v=1797539142028&from=source",贵州科教健康
-http://192.255.248.123:1905/proxy/gzstv-science-health.m3u8
-#EXTINF:-1 group-title="教育" tvg-logo="http://192.255.248.123:1905/logo-cache/86197821e3ee2fa09c32.png?v=1797567937494&from=source",湖北教育
-http://192.255.248.123:1905/proxy/hbtv-437.m3u8
-#EXTINF:-1 group-title="教育" tvg-logo="http://192.255.248.123:1905/logo-cache/6a9251919b2e57b4464d.jpg?v=1797448645482&from=source",黑龙江农业科教
-http://192.255.248.123:1905/proxy/heilongjiang-hljgg_hd.m3u8
-#EXTINF:-1 group-title="教育",洛阳科教
-https://live.lytv.com.cn/live/LYTV2.m3u8
-#EXTINF:-1 group-title="教育" tvg-logo="http://192.255.248.123:1905/logo-cache/3260ce9482525dad36a0.png?v=1797448645482&from=source",浙江教科影视
-http://192.255.248.123:1905/relay/cztv-104.m3u8
-#EXTINF:-1 group-title="教育" tvg-logo="http://192.255.248.123:1905/logo-cache/200ac7529d8d0e866b96.png?v=1797539142028&from=source",青岛教育
-http://192.255.248.123:1905/proxy/qingdao-5.m3u8
-#EXTINF:-1 group-title="教育" tvg-logo="http://192.255.248.123:1905/logo-cache/85bde19fc110ec138a4a.png?v=1797448645482&from=source",天津教育
-http://192.255.248.123:1905/proxy/tianjin-education.m3u8
-
-#EXTINF:-1 group-title="娱乐时尚" tvg-logo="http://192.255.248.123:1905/logo-pack/FashionTV%20Paris%20L'Original.png?v=05f2fec30d",FashionTV Paris L'Original
-http://192.255.248.123:1905/overseas-fashiontv-paris-l-original
-#EXTINF:-1 group-title="娱乐时尚" tvg-logo="http://192.255.248.123:1905/logo-pack/Global%20Fashion%20Channel.png?v=1bf99bd9ed",Global Fashion Channel
-http://192.255.248.123:1905/overseas-global-fashion-channel
-#EXTINF:-1 group-title="娱乐时尚" tvg-logo="http://192.255.248.123:1905/logo-pack/Qello%20Concerts.png?v=13a4408938",Qello Concerts
-http://192.255.248.123:1905/overseas-qello-concerts
-#EXTINF:-1 group-title="娱乐时尚" tvg-logo="http://192.255.248.123:1905/logo-pack/Totalmusic%20Concerts.png?v=b6b1e7fce2",Totalmusic Concerts
-http://192.255.248.123:1905/overseas-totalmusic-concerts
-#EXTINF:-1 group-title="娱乐时尚" tvg-logo="http://192.255.248.123:1905/logo-pack/Wipeout%20Xtra.png?v=cd4317b252",Wipeout Xtra
-http://192.255.248.123:1905/overseas-wipeout-xtra
-#EXTINF:-1 group-title="娱乐时尚" tvg-logo="http://192.255.248.123:1905/logo-pack/Graham%20Norton.png?v=6743fb3ef0",Graham Norton
-http://192.255.248.123:1905/overseas-graham-norton
-#EXTINF:-1 group-title="娱乐时尚" tvg-logo="http://192.255.248.123:1905/logo-pack/Mystery%20TV.png?v=7839a80f5d",Mystery TV
-http://192.255.248.123:1905/overseas-mystery-tv
-#EXTINF:-1 group-title="娱乐时尚" tvg-logo="http://192.255.248.123:1905/logo-pack/Estrella%20TV.png?v=6be2a36749",Estrella TV
-http://192.255.248.123:1905/overseas-estrella-tv
-#EXTINF:-1 group-title="娱乐时尚" tvg-logo="http://192.255.248.123:1905/logo-pack/MovieSphere.png?v=93c9136db6",MovieSphere
-http://192.255.248.123:1905/overseas-moviesphere
-#EXTINF:-1 group-title="娱乐时尚" tvg-logo="http://192.255.248.123:1905/logo-pack/Rai%20Italia.png?v=8a3c362dbf",Rai Italia
-http://192.255.248.123:1905/overseas-rai-italia
-#EXTINF:-1 group-title="娱乐时尚" tvg-logo="http://192.255.248.123:1905/logo-pack/Rai%20World%20Premium.png?v=109e997bf8",Rai World Premium
-http://192.255.248.123:1905/overseas-rai-world-premium
-#EXTINF:-1 group-title="娱乐时尚" tvg-logo="http://192.255.248.123:1905/logo-pack/Mediaset%20Italia.png?v=56ea8cff11",Mediaset Italia
-http://192.255.248.123:1905/overseas-mediaset-italia
+#EXTINF:-1 group-title="音乐与广播" tvg-logo="http://192.255.248.123:1905/logo-cache/ec8e8eb7ad1e4741d156.png?v=1797510402579&from=source",iHeart90s
+http://192.255.248.123:1905/proxy/xumo-9995100.m3u8
+#EXTINF:-1 group-title="音乐与广播" tvg-logo="http://192.255.248.123:1905/logo-cache/c1f808104459ae9d3d37.png?v=1797510402579&from=source",iHeartCountry
+http://192.255.248.123:1905/proxy/xumo-9995102.m3u8
+#EXTINF:-1 group-title="音乐与广播" tvg-logo="http://192.255.248.123:1905/logo-cache/543aecc9cdf720581891.png?v=1797510402579&from=source",iHeart Hip Hop Beats
+http://192.255.248.123:1905/proxy/xumo-9995103.m3u8
+#EXTINF:-1 group-title="音乐与广播" tvg-logo="http://192.255.248.123:1905/logo-cache/0510f84a939c665c24eb.png?v=1797510402579&from=source",iHeartCountry Classics
+http://192.255.248.123:1905/proxy/xumo-99951464.m3u8
+#EXTINF:-1 group-title="音乐与广播" tvg-logo="http://192.255.248.123:1905/logo-cache/f227001b68ad43f0b6a9.png?v=1797510402579&from=source",Driftwood
+http://192.255.248.123:1905/proxy/xumo-99951585.m3u8
+#EXTINF:-1 group-title="音乐与广播" tvg-logo="http://192.255.248.123:1905/logo-cache/aaeef5b94abeae1f5af6.png?v=1797567937494&from=source",Dreamfair
+http://192.255.248.123:1905/proxy/xumo-99951620.m3u8
+#EXTINF:-1 group-title="音乐与广播" tvg-logo="http://192.255.248.123:1905/logo-cache/6713298d9f302cba99c6.png?v=1797510402579&from=source",Stingray Hit List
+http://192.255.248.123:1905/proxy/xumo-99991117.m3u8
+#EXTINF:-1 group-title="音乐与广播" tvg-logo="http://192.255.248.123:1905/logo-cache/e3f88426362ae9de18a0.png?v=1797510402579&from=source",Stingray Hot Country Christmas
+http://192.255.248.123:1905/proxy/xumo-99991118.m3u8
+#EXTINF:-1 group-title="音乐与广播" tvg-logo="http://192.255.248.123:1905/logo-cache/4aa4faa36a22b0b3b359.png?v=1797510402579&from=source",Stingray Classic Rock
+http://192.255.248.123:1905/proxy/xumo-99991119.m3u8
+#EXTINF:-1 group-title="音乐与广播" tvg-logo="http://192.255.248.123:1905/logo-cache/19df38163595d36aca91.png?v=1797510402579&from=source",Stingray Greatest Holiday Hits
+http://192.255.248.123:1905/proxy/xumo-99991120.m3u8
+#EXTINF:-1 group-title="音乐与广播" tvg-logo="http://192.255.248.123:1905/logo-cache/36555be91d032d35cf33.png?v=1797510402579&from=source",Stingray Soul Storm Christmas
+http://192.255.248.123:1905/proxy/xumo-99991121.m3u8
+#EXTINF:-1 group-title="音乐与广播" tvg-logo="http://192.255.248.123:1905/logo-cache/d85f451072676598ef84.png?v=1797510402579&from=source",Stingray Remember the 80s
+http://192.255.248.123:1905/proxy/xumo-99991742.m3u8
+#EXTINF:-1 group-title="电影频道" tvg-logo="http://192.255.248.123:1905/logo-cache/92d46a95be6adc6d725f.png?v=1797510402579&from=source",Shades of Black
+http://192.255.248.123:1905/proxy/xumo-9995106.m3u8
+#EXTINF:-1 group-title="电影频道" tvg-logo="http://192.255.248.123:1905/logo-cache/91a19bc3e72c52b0c65d.png?v=1797510402579&from=source",MovieSphere by Lionsgate
+http://192.255.248.123:1905/proxy/xumo-99951251.m3u8
+#EXTINF:-1 group-title="电影频道" tvg-logo="http://192.255.248.123:1905/logo-cache/ed8bae585134f62a568c.png?v=1797510402579&from=source",OUTflix Movies
+http://192.255.248.123:1905/proxy/xumo-99951288.m3u8
+#EXTINF:-1 group-title="电影频道" tvg-logo="http://192.255.248.123:1905/logo-cache/9bcde24693691912d375.png?v=1797510402579&from=source",Shout! Movies
+http://192.255.248.123:1905/proxy/xumo-99951411.m3u8
+#EXTINF:-1 group-title="电影频道" tvg-logo="http://192.255.248.123:1905/logo-cache/83d4df603d929ddfb3ca.png?v=1797510402579&from=source",MGM Presents: Action
+http://192.255.248.123:1905/proxy/xumo-99951572.m3u8
+#EXTINF:-1 group-title="电影频道" tvg-logo="http://192.255.248.123:1905/logo-cache/21fd33022eb5f4ff6edf.png?v=1797510402579&from=source",MGM Presents
+http://192.255.248.123:1905/proxy/xumo-99951573.m3u8
+#EXTINF:-1 group-title="电影频道" tvg-logo="http://192.255.248.123:1905/logo-cache/5bdf40ca3661576cfd2d.png?v=1797510402579&from=source",MGM Celebrates Black Cinema
+http://192.255.248.123:1905/proxy/xumo-99951574.m3u8
+#EXTINF:-1 group-title="电影频道" tvg-logo="http://192.255.248.123:1905/logo-cache/4fd11afb27987aba37da.png?v=1797510402579&from=source",At The Movies
+http://192.255.248.123:1905/proxy/xumo-99951603.m3u8
+#EXTINF:-1 group-title="电影频道" tvg-logo="http://192.255.248.123:1905/logo-cache/d4065f02c74ec80add4a.png?v=1797510402579&from=source",Stash TV
+http://192.255.248.123:1905/proxy/xumo-99991300.m3u8
+#EXTINF:-1 group-title="电影频道" tvg-logo="http://192.255.248.123:1905/logo-cache/cb5c8d7de6ff9b99e67a.png?v=1797510402579&from=source",Hi-Yah!
+http://192.255.248.123:1905/proxy/xumo-99991302.m3u8
+#EXTINF:-1 group-title="电影频道" tvg-logo="http://192.255.248.123:1905/logo-cache/112d9dc91f739e7dc615.png?v=1797510402579&from=source",Gravitas Movies
+http://192.255.248.123:1905/proxy/xumo-99991312.m3u8
+#EXTINF:-1 group-title="电影频道" tvg-logo="http://192.255.248.123:1905/logo-cache/72458881864dac94cd6a.png?v=1797510402579&from=source",Maverick Black Cinema
+http://192.255.248.123:1905/proxy/xumo-99991336.m3u8
+#EXTINF:-1 group-title="电影频道" tvg-logo="http://192.255.248.123:1905/logo-cache/7d2a77bced4884fff53f.png?v=1797510402579&from=source",NEW Korean MOVIES & SERIES
+http://192.255.248.123:1905/proxy/xumo-99991386.m3u8
+#EXTINF:-1 group-title="电影频道" tvg-logo="http://192.255.248.123:1905/logo-cache/48e8adc0329fe0ba222f.png?v=1797510402579&from=source",Magnolia Selects
+http://192.255.248.123:1905/proxy/xumo-99991399.m3u8
+#EXTINF:-1 group-title="电影频道" tvg-logo="http://192.255.248.123:1905/logo-cache/dc1e4ddb0aa1255a4804.png?v=1797510402579&from=source",Universal Movies
+http://192.255.248.123:1905/proxy/xumo-99991621.m3u8
+#EXTINF:-1 group-title="电影频道" tvg-logo="http://192.255.248.123:1905/logo-cache/54a845f8e722cd005003.png?v=1797510402579&from=source",DOCUMENTARY+
+http://192.255.248.123:1905/proxy/xumo-99991638.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/2ee8412f30f64e9aba0d.png?v=1797510402579&from=source",WFTV Orlando
+http://192.255.248.123:1905/proxy/xumo-9995107.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/d470595dc8e95b39bc95.png?v=1797510402579&from=source",Boston 25
+http://192.255.248.123:1905/proxy/xumo-9995108.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/7d7649b32ab5f1a3b68d.png?v=1797510402579&from=source",WHIO Dayton
+http://192.255.248.123:1905/proxy/xumo-9995109.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/0e1927e90183a08690fc.png?v=1797510402579&from=source",Action News Jax
+http://192.255.248.123:1905/proxy/xumo-9995110.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/8774edfa2fda26796942.png?v=1797510402579&from=source",KIRO Seattle
+http://192.255.248.123:1905/proxy/xumo-9995112.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/6a4173a94a025e001f56.png?v=1797510402579&from=source",NBC Bay Area News
+http://192.255.248.123:1905/proxy/xumo-99951162.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/f41ef8713661aa16c599.png?v=1797510402579&from=source",NBC 4 New York News
+http://192.255.248.123:1905/proxy/xumo-99951163.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/408c56c0d5a929906e78.png?v=1797510402579&from=source",NBC 4 Los Angeles News
+http://192.255.248.123:1905/proxy/xumo-99951164.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/1573a268ffaa894e66b3.png?v=1797510402579&from=source",NBC 5 Chicago News
+http://192.255.248.123:1905/proxy/xumo-99951165.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/59ab056fa683db40fd4f.png?v=1797510402579&from=source",NBC 10 Philadelphia News
+http://192.255.248.123:1905/proxy/xumo-99951166.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/9346e0c92dd637c86e8f.png?v=1797510402579&from=source",NBC 6 South Florida News
+http://192.255.248.123:1905/proxy/xumo-99951167.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/e2b224b5a6f41460ef54.png?v=1797510402579&from=source",NBC 10 Boston News
+http://192.255.248.123:1905/proxy/xumo-99951168.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/66efe7e92540408ba768.png?v=1797510402579&from=source",NBC 4 Washington News
+http://192.255.248.123:1905/proxy/xumo-99951181.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/bfb963926626142a06d2.png?v=1797510402579&from=source",NBC 5 Dallas-Fort Worth News
+http://192.255.248.123:1905/proxy/xumo-99951182.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/1fc3709ab94c89f9e493.png?v=1797510402579&from=source",NBC Connecticut News
+http://192.255.248.123:1905/proxy/xumo-99951183.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/15077c923f6679b70eb7.png?v=1797510402579&from=source",NBC 7 San Diego News
+http://192.255.248.123:1905/proxy/xumo-99951185.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/c89ba3415485c02ed685.png?v=1797510402579&from=source",News 12 New York
+http://192.255.248.123:1905/proxy/xumo-99951222.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/600a2fd406530a1a328f.png?v=1797510402579&from=source",Telemundo Noticias California
+http://192.255.248.123:1905/proxy/xumo-99951225.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/d61f66cce7e1f236fd0f.png?v=1797510402579&from=source",Telemundo Noticias Texas
+http://192.255.248.123:1905/proxy/xumo-99951226.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/f787ba3809dfe0d2a993.png?v=1797510402579&from=source",Telemundo Noticias Florida
+http://192.255.248.123:1905/proxy/xumo-99951227.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/b81999b8d1421ce0be00.png?v=1797510402579&from=source",Telemundo Noticias Noreste
+http://192.255.248.123:1905/proxy/xumo-99951228.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/dea14d832c6af43b66e0.png?v=1797510402579&from=source",FOX LOCAL Chicago
+http://192.255.248.123:1905/proxy/xumo-99951415.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/b49a1e617d9e60f93ebc.png?v=1797510402579&from=source",FOX LOCAL Tampa Bay
+http://192.255.248.123:1905/proxy/xumo-99951416.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/eb8db022feb25a62fa1c.png?v=1797510402579&from=source",FOX LOCAL Seattle
+http://192.255.248.123:1905/proxy/xumo-99951417.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/1d8b5ae9c2c7160298e2.png?v=1797510402579&from=source",FOX LOCAL Dallas-Fort Worth
+http://192.255.248.123:1905/proxy/xumo-99951418.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/3d23104ab976ac737d9d.png?v=1797510402579&from=source",FOX LOCAL Phoenix
+http://192.255.248.123:1905/proxy/xumo-99951419.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/e06fa0e5588af6e549cc.png?v=1797510402579&from=source",FOX LOCAL Los Angeles
+http://192.255.248.123:1905/proxy/xumo-99951420.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/3731a2203ed65c68cab7.png?v=1797510402579&from=source",FOX LOCAL Detroit
+http://192.255.248.123:1905/proxy/xumo-99951421.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/8e619f6875db0ec08073.png?v=1797510402579&from=source",FOX LOCAL San Francisco
+http://192.255.248.123:1905/proxy/xumo-99951422.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/c3099c46c1cc50f2e17b.png?v=1797510402579&from=source",FOX LOCAL Houston
+http://192.255.248.123:1905/proxy/xumo-99951423.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/40da1527c5ada6a6d9b5.png?v=1797510402579&from=source",FOX LOCAL Philadelphia
+http://192.255.248.123:1905/proxy/xumo-99951424.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/c860490f87db601668c5.png?v=1797510402579&from=source",FOX LOCAL Orlando
+http://192.255.248.123:1905/proxy/xumo-99951425.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/ba5f5fae654e56143654.png?v=1797510402579&from=source",FOX LOCAL Atlanta
+http://192.255.248.123:1905/proxy/xumo-99951426.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/7a84dd611731f99a3339.png?v=1797510402579&from=source",FOX LOCAL New York
+http://192.255.248.123:1905/proxy/xumo-99951427.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/4d38485c2f3bf9fb71eb.png?v=1797510402579&from=source",FOX LOCAL Washington DC
+http://192.255.248.123:1905/proxy/xumo-99951428.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/16883e6614d03439ba1f.png?v=1797510402579&from=source",FOX LOCAL Milwaukee
+http://192.255.248.123:1905/proxy/xumo-99951429.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/8d35363251d24bfab6f9.png?v=1797510402579&from=source",FOX LOCAL Austin
+http://192.255.248.123:1905/proxy/xumo-99951430.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/04d4695ab0892dd65f05.png?v=1797510402579&from=source",FOX LOCAL Minnesota
+http://192.255.248.123:1905/proxy/xumo-99951431.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/0953a7d0cd54a97f2d87.png?v=1797510402579&from=source",Telemundo Noticias Suroeste
+http://192.255.248.123:1905/proxy/xumo-99951556.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/02486d8d1b0031623994.png?v=1797510402579&from=source",CBS News New York
+http://192.255.248.123:1905/proxy/xumo-99991641.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/01a27be3da133d1f9266.png?v=1797510402579&from=source",CBS News Los Angeles
+http://192.255.248.123:1905/proxy/xumo-99991642.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/e929112c9eb71638c27e.png?v=1797510402579&from=source",CBS News Chicago
+http://192.255.248.123:1905/proxy/xumo-99991643.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/46d3ccc23f566b635d4e.png?v=1797510402579&from=source",CBS News Bay Area
+http://192.255.248.123:1905/proxy/xumo-99991655.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/0a1ec9064e6f861f48d8.png?v=1797510402579&from=source",CBS News Boston
+http://192.255.248.123:1905/proxy/xumo-99991656.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/e335a844aca7006aeed4.png?v=1797510402579&from=source",WPXI Pittsburgh
+http://192.255.248.123:1905/proxy/xumo-99991689.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/ab27ef18a0e910f2a611.png?v=1797510402579&from=source",WSB Atlanta
+http://192.255.248.123:1905/proxy/xumo-99991690.m3u8
+#EXTINF:-1 group-title="本地新闻" tvg-logo="http://192.255.248.123:1905/logo-cache/41852b0e2cf1cd7daadb.png?v=1797510402579&from=source",WSOC Charlotte
+http://192.255.248.123:1905/proxy/xumo-99991691.m3u8
+#EXTINF:-1 group-title="食物频道" tvg-logo="http://192.255.248.123:1905/logo-cache/23f5e7b2e34db41be1e5.png?v=1797510402579&from=source",Xumo Free Food TV
+http://192.255.248.123:1905/proxy/xumo-9995117.m3u8
+#EXTINF:-1 group-title="食物频道" tvg-logo="http://192.255.248.123:1905/logo-cache/6416a5fdcc2cd15e0d7d.png?v=1797510402579&from=source",Lidia's Kitchen
+http://192.255.248.123:1905/proxy/xumo-99951151.m3u8
+#EXTINF:-1 group-title="食物频道" tvg-logo="http://192.255.248.123:1905/logo-cache/c0b17d8c9a92db38c97f.png?v=1797510402579&from=source",The Jamie Oliver Channel
+http://192.255.248.123:1905/proxy/xumo-99951153.m3u8
+#EXTINF:-1 group-title="食物频道" tvg-logo="http://192.255.248.123:1905/logo-cache/53542831edd468b3f621.png?v=1797510402579&from=source",BBC Food
+http://192.255.248.123:1905/proxy/xumo-99951177.m3u8
+#EXTINF:-1 group-title="食物频道" tvg-logo="http://192.255.248.123:1905/logo-cache/832221d8001aaffa3d6c.png?v=1797510402579&from=source",Cook's Country
+http://192.255.248.123:1905/proxy/xumo-99951323.m3u8
+#EXTINF:-1 group-title="食物频道" tvg-logo="http://192.255.248.123:1905/logo-cache/20f4708fd14684bf54a4.png?v=1797510402579&from=source",Bizarre Foods with Andrew Zimmern
+http://192.255.248.123:1905/proxy/xumo-99951393.m3u8
+#EXTINF:-1 group-title="食物频道" tvg-logo="http://192.255.248.123:1905/logo-cache/84a5ea3de8f724769e92.png?v=1797510402579&from=source",Come Dine With Me
+http://192.255.248.123:1905/proxy/xumo-99951451.m3u8
+#EXTINF:-1 group-title="食物频道" tvg-logo="http://192.255.248.123:1905/logo-cache/7a99667249523fab6e5b.png?v=1797510402579&from=source",The Emeril Lagasse Channel
+http://192.255.248.123:1905/proxy/xumo-99951514.m3u8
+#EXTINF:-1 group-title="食物频道" tvg-logo="http://192.255.248.123:1905/logo-cache/4e3153128d5d6483a17b.png?v=1797510402579&from=source",Great British Menu
+http://192.255.248.123:1905/proxy/xumo-99951515.m3u8
+#EXTINF:-1 group-title="食物频道" tvg-logo="http://192.255.248.123:1905/logo-cache/bd85ee9cc2d1a275353e.png?v=1797510402579&from=source",PBS Food
+http://192.255.248.123:1905/proxy/xumo-99951588.m3u8
+#EXTINF:-1 group-title="食物频道" tvg-logo="http://192.255.248.123:1905/logo-cache/4e8ac1df43a93d959488.png?v=1797510402579&from=source",The Great British Baking Channel
+http://192.255.248.123:1905/proxy/xumo-99951607.m3u8
+#EXTINF:-1 group-title="食物频道" tvg-logo="http://192.255.248.123:1905/logo-cache/418464d86ee4c3c6434e.png?v=1797510402579&from=source",Tastemade
+http://192.255.248.123:1905/proxy/xumo-99991202.m3u8
+#EXTINF:-1 group-title="食物频道" tvg-logo="http://192.255.248.123:1905/logo-cache/a0e40ded28f3fddb05fc.png?v=1797510402579&from=source",GustoTV
+http://192.255.248.123:1905/proxy/xumo-99991328.m3u8
+#EXTINF:-1 group-title="食物频道" tvg-logo="http://192.255.248.123:1905/logo-cache/644bfd27b5addc7a5ad4.png?v=1797510402579&from=source",America's Test Kitchen
+http://192.255.248.123:1905/proxy/xumo-99991369.m3u8
+#EXTINF:-1 group-title="食物频道" tvg-logo="http://192.255.248.123:1905/logo-cache/c57949a37557f33dc0e1.png?v=1797510402579&from=source",Hungry
+http://192.255.248.123:1905/proxy/xumo-99991380.m3u8
+#EXTINF:-1 group-title="旅行与生活" tvg-logo="http://192.255.248.123:1905/logo-cache/83380768131dd65e1562.png?v=1797510402579&from=source",Tastemade Travel Channel
+http://192.255.248.123:1905/proxy/xumo-9995118.m3u8
+#EXTINF:-1 group-title="旅行与生活" tvg-logo="http://192.255.248.123:1905/logo-cache/ab1fc1e217a49e6b35b3.png?v=1797510402579&from=source",PBS Antiques Roadshow
+http://192.255.248.123:1905/proxy/xumo-99951206.m3u8
+#EXTINF:-1 group-title="旅行与生活" tvg-logo="http://192.255.248.123:1905/logo-cache/af49f45b61f5360c46a4.png?v=1797510402579&from=source",Antiques Road Trip
+http://192.255.248.123:1905/proxy/xumo-99951353.m3u8
+#EXTINF:-1 group-title="旅行与生活" tvg-logo="http://192.255.248.123:1905/logo-cache/ba8e6424b874430c1db8.png?v=1797510402579&from=source",QVC2
+http://192.255.248.123:1905/proxy/xumo-99951405.m3u8
+#EXTINF:-1 group-title="旅行与生活" tvg-logo="http://192.255.248.123:1905/logo-cache/3e75f85e9c9c5836b2a0.png?v=1797510402579&from=source",The Martha Stewart Channel
+http://192.255.248.123:1905/proxy/xumo-99951513.m3u8
+#EXTINF:-1 group-title="旅行与生活" tvg-logo="http://192.255.248.123:1905/logo-cache/502cef1bc35b3b1d4a34.png?v=1797510402579&from=source",PBS Travel
+http://192.255.248.123:1905/proxy/xumo-99951587.m3u8
+#EXTINF:-1 group-title="旅行与生活" tvg-logo="http://192.255.248.123:1905/logo-cache/6cd0c299551d8c429380.png?v=1797510402579&from=source",The Repair Shop
+http://192.255.248.123:1905/proxy/xumo-99951604.m3u8
+#EXTINF:-1 group-title="旅行与生活" tvg-logo="http://192.255.248.123:1905/logo-cache/b6246af005d3f2c703a2.png?v=1797510402579&from=source",Xumo Free Travel & Lifestyle TV
+http://192.255.248.123:1905/proxy/xumo-99991111.m3u8
+#EXTINF:-1 group-title="旅行与生活" tvg-logo="http://192.255.248.123:1905/logo-cache/9c52e9d75d5b5c6af64f.png?v=1797510402579&from=source",HSN
+http://192.255.248.123:1905/proxy/xumo-99991271.m3u8
+#EXTINF:-1 group-title="旅行与生活" tvg-logo="http://192.255.248.123:1905/logo-cache/780b128050b53a3af098.png?v=1797510402579&from=source",JTV Jewelry Love
+http://192.255.248.123:1905/proxy/xumo-99991338.m3u8
+#EXTINF:-1 group-title="旅行与生活" tvg-logo="http://192.255.248.123:1905/logo-cache/ab257c966d7175fa0b24.png?v=1797510402579&from=source",QVC
+http://192.255.248.123:1905/proxy/xumo-99991344.m3u8
+#EXTINF:-1 group-title="旅行与生活" tvg-logo="http://192.255.248.123:1905/logo-cache/7951c1da7800e91cba7c.png?v=1797510402579&from=source",ShopLC
+http://192.255.248.123:1905/proxy/xumo-99991370.m3u8
+#EXTINF:-1 group-title="旅行与生活" tvg-logo="http://192.255.248.123:1905/logo-cache/53e36975fe95f27a45d4.png?v=1797510402579&from=source",Antiques Roadshow UK
+http://192.255.248.123:1905/proxy/xumo-99991783.m3u8
+#EXTINF:-1 group-title="喜剧频道" tvg-logo="http://192.255.248.123:1905/logo-cache/1d6cf809406451b29582.png?v=1797510402579&from=source",Bounce XL
+http://192.255.248.123:1905/proxy/xumo-9999613.m3u8
+#EXTINF:-1 group-title="喜剧频道" tvg-logo="http://192.255.248.123:1905/logo-cache/f629a4f4f7cd577d2feb.png?v=1797510402579&from=source",Anger Management
+http://192.255.248.123:1905/proxy/xumo-99951192.m3u8
+#EXTINF:-1 group-title="喜剧频道" tvg-logo="http://192.255.248.123:1905/logo-cache/9f02258a8d426a748252.png?v=1797510402579&from=source",Laff More
+http://192.255.248.123:1905/proxy/xumo-99951232.m3u8
+#EXTINF:-1 group-title="喜剧频道" tvg-logo="http://192.255.248.123:1905/logo-cache/efe1ebdf0b5e2d0c6c31.png?v=1797510402579&from=source",SNL Vault
+http://192.255.248.123:1905/proxy/xumo-99951236.m3u8
+#EXTINF:-1 group-title="喜剧频道" tvg-logo="http://192.255.248.123:1905/logo-cache/b926e4dbbbdd9d49f1fb.png?v=1797510402579&from=source",NBC Comedy Vault
+http://192.255.248.123:1905/proxy/xumo-99951244.m3u8
+#EXTINF:-1 group-title="喜剧频道" tvg-logo="http://192.255.248.123:1905/logo-cache/236b47ca44644f3e6c19.png?v=1797510402579&from=source",Saved by the Bell
+http://192.255.248.123:1905/proxy/xumo-99951247.m3u8
+#EXTINF:-1 group-title="喜剧频道" tvg-logo="http://192.255.248.123:1905/logo-cache/71eb466f403603e14340.png?v=1797510402579&from=source",Fluffy TV
+http://192.255.248.123:1905/proxy/xumo-99951287.m3u8
+#EXTINF:-1 group-title="喜剧频道" tvg-logo="http://192.255.248.123:1905/logo-cache/0bcc91b88fa047ae4461.png?v=1797510402579&from=source",Portlandia
+http://192.255.248.123:1905/proxy/xumo-99951301.m3u8
+#EXTINF:-1 group-title="喜剧频道" tvg-logo="http://192.255.248.123:1905/logo-cache/cd8419cd7da47d71a779.png?v=1797510402579&from=source",The Conners
+http://192.255.248.123:1905/proxy/xumo-99951329.m3u8
+#EXTINF:-1 group-title="喜剧频道" tvg-logo="http://192.255.248.123:1905/logo-cache/b059edd198f25d2e21dc.png?v=1797510402579&from=source",Hit Sitcoms
+http://192.255.248.123:1905/proxy/xumo-99951397.m3u8
+#EXTINF:-1 group-title="喜剧频道" tvg-logo="http://192.255.248.123:1905/logo-cache/cb081ce9088c2e9df797.png?v=1797510402579&from=source",Creator TV
+http://192.255.248.123:1905/proxy/xumo-99951437.m3u8
+#EXTINF:-1 group-title="喜剧频道" tvg-logo="http://192.255.248.123:1905/logo-cache/dfe07f35f5975f1ec8e1.png?v=1797510402579&from=source",Comedy Dynamics
+http://192.255.248.123:1905/proxy/xumo-99951463.m3u8
+#EXTINF:-1 group-title="喜剧频道" tvg-logo="http://192.255.248.123:1905/logo-cache/8def407822adf5da53ab.png?v=1797510402579&from=source",LOL Network
+http://192.255.248.123:1905/proxy/xumo-99951492.m3u8
+#EXTINF:-1 group-title="喜剧频道" tvg-logo="http://192.255.248.123:1905/logo-cache/1584e885c627ffc5895c.png?v=1797510402579&from=source",Ghosts
+http://192.255.248.123:1905/proxy/xumo-99951619.m3u8
+#EXTINF:-1 group-title="喜剧频道" tvg-logo="http://192.255.248.123:1905/logo-cache/7d90da88fed7d676dd52.png?v=1797510402579&from=source",Xumo Free Comedy TV
+http://192.255.248.123:1905/proxy/xumo-99991105.m3u8
+#EXTINF:-1 group-title="喜剧频道" tvg-logo="http://192.255.248.123:1905/logo-cache/80515806ae60039a4b82.png?v=1797510402579&from=source",FailArmy
+http://192.255.248.123:1905/proxy/xumo-99991153.m3u8
+#EXTINF:-1 group-title="喜剧频道" tvg-logo="http://192.255.248.123:1905/logo-cache/4472220164f71b4c37a9.png?v=1797510402579&from=source",Just for Laughs Gags
+http://192.255.248.123:1905/proxy/xumo-99991204.m3u8
+#EXTINF:-1 group-title="喜剧频道" tvg-logo="http://192.255.248.123:1905/logo-cache/5094364c38b4b0a07a96.png?v=1797510402579&from=source",It's Showtime at the Apollo
+http://192.255.248.123:1905/proxy/xumo-99991349.m3u8
+#EXTINF:-1 group-title="喜剧频道" tvg-logo="http://192.255.248.123:1905/logo-cache/7edd2e42bee8e66bd338.png?v=1797510402579&from=source",Mystery Science Theater 3000 (MST3K)
+http://192.255.248.123:1905/proxy/xumo-99991616.m3u8
+#EXTINF:-1 group-title="喜剧频道" tvg-logo="http://192.255.248.123:1905/logo-cache/8ea5cdafdad72d981837.png?v=1797510402579&from=source",Are We There Yet?
+http://192.255.248.123:1905/proxy/xumo-99991667.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/a1abd501a0e82f26c781.png?v=1797510402579&from=source",ION Plus
+http://192.255.248.123:1905/proxy/xumo-9999614.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/06abb05d082b8eab9c21.png?v=1797510402579&from=source",Baywatch
+http://192.255.248.123:1905/proxy/xumo-99951133.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/b67676a8cf2f423a66aa.png?v=1797510402579&from=source",ION
+http://192.255.248.123:1905/proxy/xumo-99951158.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/02c752aeaa94cff11b69.png?v=1797510402579&from=source",Las Vegas
+http://192.255.248.123:1905/proxy/xumo-99951238.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/36c6d10f25f6bc9b3394.png?v=1797510402579&from=source",Universal Action
+http://192.255.248.123:1905/proxy/xumo-99951254.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/10957fd24bf797775412.png?v=1797510402579&from=source",Ebony TV by Lionsgate
+http://192.255.248.123:1905/proxy/xumo-99951293.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/f430d1a3b41296873b2f.png?v=1797510402579&from=source",Nash Bridges
+http://192.255.248.123:1905/proxy/xumo-99951330.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/e99bd4ea1476f14bb92a.png?v=1797510402579&from=source",Designated Survivor
+http://192.255.248.123:1905/proxy/xumo-99951346.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/982fea56364db01f43e5.png?v=1797510402579&from=source",Xena Warrior Princess
+http://192.255.248.123:1905/proxy/xumo-99951412.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/e9796dd80fb3d778f49d.png?v=1797510402579&from=source",Bizaar
+http://192.255.248.123:1905/proxy/xumo-99951435.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/7e0ea6f6863004a7aec7.png?v=1797510402579&from=source",50 Cent Action
+http://192.255.248.123:1905/proxy/xumo-99951439.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/378a13781298ca781844.png?v=1797510402579&from=source",Murdoch Mysteries
+http://192.255.248.123:1905/proxy/xumo-99951452.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/7ac75ad6ce8e07b19231.png?v=1797510402579&from=source",Acorn TV Mysteries
+http://192.255.248.123:1905/proxy/xumo-99951478.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/61730d80d0d6030c1bdc.png?v=1797510402579&from=source",GoldenTV
+http://192.255.248.123:1905/proxy/xumo-99951493.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/0368d22e3c13e5978ddb.png?v=1797510402579&from=source",Heartland
+http://192.255.248.123:1905/proxy/xumo-99951494.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/bfa70d8dd7d07b1b4689.png?v=1797510402579&from=source",Weeds & Nurse Jackie
+http://192.255.248.123:1905/proxy/xumo-99951535.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/3eaf7f2eff0f9744a8f7.png?v=1797510402579&from=source",El Rey Rebel
+http://192.255.248.123:1905/proxy/xumo-99951536.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/c5c6c137d68bbecbe1b7.png?v=1797510402579&from=source",Fairground AI TV
+http://192.255.248.123:1905/proxy/xumo-99951590.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/d7d0c2e7e6879722e066.png?v=1797510402579&from=source",BBC Drama
+http://192.255.248.123:1905/proxy/xumo-99951605.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/9fa2f63612a661052376.png?v=1797391046442&from=source",Chicago Med
+http://192.255.248.123:1905/proxy/xumo-99951610.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/b648acdba7440b9049b5.png?v=1797510402579&from=source",Rookie Blue
+http://192.255.248.123:1905/proxy/xumo-99951612.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/7ab342b6da6f3d189bc0.png?v=1797510402579&from=source",Lionsgate Network
+http://192.255.248.123:1905/proxy/xumo-99951614.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/978627f0e7440b1d0039.png?v=1797510402579&from=source",Vikings
+http://192.255.248.123:1905/proxy/xumo-99951616.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/2317b8d6eba76c012850.png?v=1797510402579&from=source",KOCOWA K-Drama
+http://192.255.248.123:1905/proxy/xumo-99991348.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/9ab09f498fa22cabf386.png?v=1797510402579&from=source",ElectricNOW
+http://192.255.248.123:1905/proxy/xumo-99991378.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/e4ace33516b28331c201.png?v=1797510402579&from=source",Demand Africa
+http://192.255.248.123:1905/proxy/xumo-99991381.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/48997b0c8dc8fcd592fe.png?v=1797510402579&from=source",Stories by AMC
+http://192.255.248.123:1905/proxy/xumo-99991622.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/5b11e35a7bc8fc96ddd6.png?v=1797510402579&from=source",The Wu Tang Collection TV
+http://192.255.248.123:1905/proxy/xumo-99991745.m3u8
+#EXTINF:-1 group-title="动作与剧情" tvg-logo="http://192.255.248.123:1905/logo-cache/28ec4b1ee97f366ec4bf.png?v=1797510402579&from=source",Xumo Free Action & Drama TV
+http://192.255.248.123:1905/proxy/xumo-99991784.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/180eb1dc269b6a21a00b.png?v=1797510402579&from=source",Dark Matter TV
+http://192.255.248.123:1905/proxy/xumo-9999615.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/46fd36109271835757cf.png?v=1797510402579&from=source",Classic Doctor Who
+http://192.255.248.123:1905/proxy/xumo-99951248.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/efcd2b808f4dd8643055.png?v=1797510402579&from=source",OuterSphere by Lionsgate
+http://192.255.248.123:1905/proxy/xumo-99951250.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/bf125ab13bf6a56ede2a.png?v=1797510402579&from=source",Alfred Hitchcock Presents
+http://192.255.248.123:1905/proxy/xumo-99951256.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/4adc93a0384841a74591.png?v=1797510402579&from=source",Universal Monsters
+http://192.255.248.123:1905/proxy/xumo-99951264.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/4beb1efef3342a5c317f.png?v=1797510402579&from=source",Ghost Hunters
+http://192.255.248.123:1905/proxy/xumo-99951277.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/fad25f6355fb60012910.png?v=1797510402579&from=source",Scares by Shudder
+http://192.255.248.123:1905/proxy/xumo-99951349.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/f5e93bc35da7f6b1b98e.png?v=1797510402579&from=source",Haunt TV
+http://192.255.248.123:1905/proxy/xumo-99951375.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/4dedebc2577255083e0f.png?v=1797510402579&from=source",AMC Thrillers
+http://192.255.248.123:1905/proxy/xumo-99951377.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/3aae2073c5ec6c54cdfa.png?v=1797510402579&from=source",Ghosts Are Real
+http://192.255.248.123:1905/proxy/xumo-99951391.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/c91c11e275b4505851ca.png?v=1797510402579&from=source",Mysterious Worlds
+http://192.255.248.123:1905/proxy/xumo-99951398.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/fa2cadce7aadbc275f51.png?v=1797510402579&from=source",Dungeons & Dragons Adventures
+http://192.255.248.123:1905/proxy/xumo-99951440.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/2d94d4dddbe49edf3707.png?v=1797510402579&from=source",Ancient Aliens
+http://192.255.248.123:1905/proxy/xumo-99951474.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/351a1da4d36d06121116.png?v=1797510402579&from=source",UnXplained Zone
+http://192.255.248.123:1905/proxy/xumo-99951552.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/05f27b5dae29ad3c8d7f.png?v=1797510402579&from=source",MGM Presents: Horror
+http://192.255.248.123:1905/proxy/xumo-99951571.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/095f8d01198be8ca1159.png?v=1797510402579&from=source",The Outer Limits
+http://192.255.248.123:1905/proxy/xumo-99951579.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/d89a9d789704608be9da.png?v=1797510402579&from=source",Stargate
+http://192.255.248.123:1905/proxy/xumo-99951580.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/0079e5b4933f02569180.png?v=1797510402579&from=source",Alien Nation by DUST
+http://192.255.248.123:1905/proxy/xumo-99991292.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/da0562515dd8024d6162.png?v=1797510402579&from=source",The Asylum
+http://192.255.248.123:1905/proxy/xumo-99991331.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/f029426fdb206df4999f.png?v=1797510402579&from=source",The Walking Dead Universe
+http://192.255.248.123:1905/proxy/xumo-99991623.m3u8
+#EXTINF:-1 group-title="恐怖与科幻" tvg-logo="http://192.255.248.123:1905/logo-cache/6bad1dfb89af6e51f0c8.png?v=1797510402579&from=source",Paranormal Files
+http://192.255.248.123:1905/proxy/xumo-99991769.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/e51a7040334a1dbcfc4f.png?v=1797510402579&from=source",FILMEX
+http://192.255.248.123:1905/proxy/xumo-99951120.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/f48f232c316c9dc93137.png?v=1797510402579&from=source",AMERICATEVÉ
+http://192.255.248.123:1905/proxy/xumo-99951140.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/7eb719d3d6177b10c416.png?v=1797510402579&from=source",Noticias Telemundo Ahora
+http://192.255.248.123:1905/proxy/xumo-99951321.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/8d3cd93002c95d2ac708.png?v=1797510402579&from=source",Canela.TV Clasicos
+http://192.255.248.123:1905/proxy/xumo-99951367.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/55d0d0db0f7d91a4db03.png?v=1797510402579&from=source",Spectrum Noticias
+http://192.255.248.123:1905/proxy/xumo-99951414.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/b8d502c2893a78836f8a.png?v=1797510402579&from=source",LUCHA PLUS
+http://192.255.248.123:1905/proxy/xumo-99951449.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/65b07296a2f99d380643.png?v=1797510402579&from=source",Telemundo Deportes Ahora
+http://192.255.248.123:1905/proxy/xumo-99951459.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/4027b83cc67f6feb475e.png?v=1797510402579&from=source",Dateline en Español
+http://192.255.248.123:1905/proxy/xumo-99951547.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/4e8efea9895817a56db6.png?v=1797510402579&from=source",Noticias Univision 24/7
+http://192.255.248.123:1905/proxy/xumo-99951562.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/429477b3767f4c266af7.png?v=1797510402579&from=source",Zona TUDN
+http://192.255.248.123:1905/proxy/xumo-99951563.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/21ae6af009f0f057dd43.png?v=1797510402579&from=source",Como Dice El Dicho
+http://192.255.248.123:1905/proxy/xumo-99951564.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/5ec9884e666c1080e230.png?v=1797510402579&from=source",Jajaja
+http://192.255.248.123:1905/proxy/xumo-99951565.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/a65714781762582a78e8.png?v=1797510402579&from=source",Una Familia de Diez
+http://192.255.248.123:1905/proxy/xumo-99951566.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/a1bed9d00cfd47591bc8.png?v=1797510402579&from=source",Rebelde
+http://192.255.248.123:1905/proxy/xumo-99951567.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/f43919bd51f4f7762e0f.png?v=1797510402579&from=source",La Fea Más Bella
+http://192.255.248.123:1905/proxy/xumo-99951568.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/5b29dcbfc6cc928fc1ac.png?v=1797510402579&from=source",FILMEX CLASICO
+http://192.255.248.123:1905/proxy/xumo-99981121.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/a30d0a406c4c5b39b824.png?v=1797510402579&from=source",Cine Romántico
+http://192.255.248.123:1905/proxy/xumo-99991142.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/02764b0bda666a5845fd.png?v=1797510402579&from=source",EstrellaTV
+http://192.255.248.123:1905/proxy/xumo-99991746.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/e52225b15a13566e83c9.png?v=1797510402579&from=source",Telemundo Al Día
+http://192.255.248.123:1905/proxy/xumo-99991747.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/46bb58c4df2f34b5a83b.png?v=1797510402579&from=source",El Señor de los Cielos
+http://192.255.248.123:1905/proxy/xumo-99991748.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/6d1cfffe69f706d15661.png?v=1797510402579&from=source",Caso Cerrado
+http://192.255.248.123:1905/proxy/xumo-99991749.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/26c8880fd61cfe3626dd.png?v=1797510402579&from=source",Estrella News
+http://192.255.248.123:1905/proxy/xumo-99991776.m3u8
+#EXTINF:-1 group-title="拉丁裔频道" tvg-logo="http://192.255.248.123:1905/logo-cache/f4bb839ce7b5509bc5af.png?v=1797510402579&from=source",beIN SPORTS XTRA en Español
+http://192.255.248.123:1905/proxy/xumo-99991785.m3u8
+#EXTINF:-1 group-title="游戏节目" tvg-logo="http://192.255.248.123:1905/logo-cache/e502a8cd8b3df8d27658.png?v=1797510402579&from=source",BUZZR
+http://192.255.248.123:1905/proxy/xumo-99951124.m3u8
+#EXTINF:-1 group-title="游戏节目" tvg-logo="http://192.255.248.123:1905/logo-cache/decb2415e7fed444e9b3.png?v=1797510402579&from=source",The Price is Right: The Barker Era
+http://192.255.248.123:1905/proxy/xumo-99951125.m3u8
+#EXTINF:-1 group-title="游戏节目" tvg-logo="http://192.255.248.123:1905/logo-cache/ccd50e66082451ff2c83.png?v=1797510402579&from=source",Supermarket Sweep
+http://192.255.248.123:1905/proxy/xumo-99951126.m3u8
+#EXTINF:-1 group-title="游戏节目" tvg-logo="http://192.255.248.123:1905/logo-cache/9a4f46c26a856e99f020.png?v=1797510402579&from=source",Fear Factor
+http://192.255.248.123:1905/proxy/xumo-99951130.m3u8
+#EXTINF:-1 group-title="游戏节目" tvg-logo="http://192.255.248.123:1905/logo-cache/b9622ab95fb2ed817d57.png?v=1797510402579&from=source",The Celebrity Name Game Channel
+http://192.255.248.123:1905/proxy/xumo-99951224.m3u8
+#EXTINF:-1 group-title="游戏节目" tvg-logo="http://192.255.248.123:1905/logo-cache/8f1cfb54577fa25cd3b9.png?v=1797510402579&from=source",American Ninja Warrior
+http://192.255.248.123:1905/proxy/xumo-99951318.m3u8
+#EXTINF:-1 group-title="游戏节目" tvg-logo="http://192.255.248.123:1905/logo-cache/06ef8cae4f3b9e4d2cf0.png?v=1797510402579&from=source",Family Feud Classic
+http://192.255.248.123:1905/proxy/xumo-99951339.m3u8
+#EXTINF:-1 group-title="游戏节目" tvg-logo="http://192.255.248.123:1905/logo-cache/381a089e0c6d54341f4b.png?v=1797510402579&from=source",America's Got Talent
+http://192.255.248.123:1905/proxy/xumo-99951457.m3u8
+#EXTINF:-1 group-title="游戏节目" tvg-logo="http://192.255.248.123:1905/logo-cache/a5f70e44990e314bc79d.png?v=1797510402579&from=source",World of Love Island
+http://192.255.248.123:1905/proxy/xumo-99951508.m3u8
+#EXTINF:-1 group-title="游戏节目" tvg-logo="http://192.255.248.123:1905/logo-cache/80f90676324af2f05dfd.png?v=1797510402579&from=source",Deal Or No Deal
+http://192.255.248.123:1905/proxy/xumo-99991113.m3u8
+#EXTINF:-1 group-title="游戏节目" tvg-logo="http://192.255.248.123:1905/logo-cache/1e12a4d8f9a969fbf4aa.png?v=1797510402579&from=source",Family Feud
+http://192.255.248.123:1905/proxy/xumo-99991232.m3u8
+#EXTINF:-1 group-title="游戏节目" tvg-logo="http://192.255.248.123:1905/logo-cache/17799d3e12b6feb30378.png?v=1797510402579&from=source",Xumo Free Game Show TV
+http://192.255.248.123:1905/proxy/xumo-99991639.m3u8
+#EXTINF:-1 group-title="游戏节目" tvg-logo="http://192.255.248.123:1905/logo-cache/69822cebc18c18b41c71.png?v=1797510402579&from=source",25 Words or Less
+http://192.255.248.123:1905/proxy/xumo-99991659.m3u8
+#EXTINF:-1 group-title="格斗运动" tvg-logo="http://192.255.248.123:1905/logo-cache/68b0e01b07389df7b9cb.png?v=1797510402579&from=source",UFC
+http://192.255.248.123:1905/proxy/xumo-99951134.m3u8
+#EXTINF:-1 group-title="格斗运动" tvg-logo="http://192.255.248.123:1905/logo-cache/e24d57ed56ae39a12367.png?v=1797510402579&from=source",PFL MMA
+http://192.255.248.123:1905/proxy/xumo-99951203.m3u8
+#EXTINF:-1 group-title="格斗运动" tvg-logo="http://192.255.248.123:1905/logo-cache/5090ce394a142a0bc97a.png?v=1797510402579&from=source",HBO Boxing
+http://192.255.248.123:1905/proxy/xumo-99951469.m3u8
+#EXTINF:-1 group-title="格斗运动" tvg-logo="http://192.255.248.123:1905/logo-cache/4a9dc4c582ef15e4e05e.png?v=1797510402579&from=source",ONE Championship
+http://192.255.248.123:1905/proxy/xumo-99951530.m3u8
+#EXTINF:-1 group-title="格斗运动" tvg-logo="http://192.255.248.123:1905/logo-cache/9120fc3cbed48d3517e9.png?v=1797510402579&from=source",GLORY Kickboxing
+http://192.255.248.123:1905/proxy/xumo-99991278.m3u8
+#EXTINF:-1 group-title="格斗运动" tvg-logo="http://192.255.248.123:1905/logo-cache/bd4923b32a9fa171cda5.png?v=1797510402579&from=source",TNA Wrestling Channel
+http://192.255.248.123:1905/proxy/xumo-99991341.m3u8
+#EXTINF:-1 group-title="格斗运动" tvg-logo="http://192.255.248.123:1905/logo-cache/0abaeceb9488135bd8ae.png?v=1797510402579&from=source",Swerve Combat
+http://192.255.248.123:1905/proxy/xumo-99991696.m3u8
+#EXTINF:-1 group-title="乡村音乐" tvg-logo="http://192.255.248.123:1905/logo-cache/b42d42e76ec1895bac05.png?v=1797510402579&from=source",McLeod's Daughters
+http://192.255.248.123:1905/proxy/xumo-99951138.m3u8
+#EXTINF:-1 group-title="乡村音乐" tvg-logo="http://192.255.248.123:1905/logo-cache/e78b161f41e0d11d9f5c.png?v=1797510402579&from=source",Grit Xtra
+http://192.255.248.123:1905/proxy/xumo-99951152.m3u8
+#EXTINF:-1 group-title="乡村音乐" tvg-logo="http://192.255.248.123:1905/logo-cache/a1c91db725045dbff9e3.png?v=1797510402579&from=source",Western Bound Wrangled by INSP
+http://192.255.248.123:1905/proxy/xumo-99951160.m3u8
+#EXTINF:-1 group-title="乡村音乐" tvg-logo="http://192.255.248.123:1905/logo-cache/055dc299d5577b3cfe92.png?v=1797510402579&from=source",The Rifleman
+http://192.255.248.123:1905/proxy/xumo-99951216.m3u8
+#EXTINF:-1 group-title="乡村音乐" tvg-logo="http://192.255.248.123:1905/logo-cache/661b33f27860ad1a2b3e.png?v=1797510402579&from=source",Little House on the Prairie
+http://192.255.248.123:1905/proxy/xumo-99951240.m3u8
+#EXTINF:-1 group-title="乡村音乐" tvg-logo="http://192.255.248.123:1905/logo-cache/03f24a1ac727125b5ccd.png?v=1797510402579&from=source",Universal Westerns
+http://192.255.248.123:1905/proxy/xumo-99951255.m3u8
+#EXTINF:-1 group-title="乡村音乐" tvg-logo="http://192.255.248.123:1905/logo-cache/0e12c495b7c7d5125409.png?v=1797510402579&from=source",The Lone Ranger
+http://192.255.248.123:1905/proxy/xumo-99951258.m3u8
+#EXTINF:-1 group-title="乡村音乐" tvg-logo="http://192.255.248.123:1905/logo-cache/8aec7a3a38d749cde463.png?v=1797510402579&from=source",Wild West TV
+http://192.255.248.123:1905/proxy/xumo-99951356.m3u8
+#EXTINF:-1 group-title="乡村音乐" tvg-logo="http://192.255.248.123:1905/logo-cache/bc0047f199681b4e6005.png?v=1797510402579&from=source",The Virginian
+http://192.255.248.123:1905/proxy/xumo-99951525.m3u8
+#EXTINF:-1 group-title="乡村音乐" tvg-logo="http://192.255.248.123:1905/logo-cache/92c4c1c269aaec1ac551.png?v=1797510402579&from=source",MGM Presents: Westerns
+http://192.255.248.123:1905/proxy/xumo-99951575.m3u8
+#EXTINF:-1 group-title="乡村音乐" tvg-logo="http://192.255.248.123:1905/logo-cache/852ea2a348aa18b37f16.png?v=1797510402579&from=source",Porchlight
+http://192.255.248.123:1905/proxy/xumo-99991131.m3u8
+#EXTINF:-1 group-title="经典频道" tvg-logo="http://192.255.248.123:1905/logo-cache/b321cbd8d69c01618844.png?v=1797510402579&from=source",Family Affair Channel
+http://192.255.248.123:1905/proxy/xumo-99951146.m3u8
+#EXTINF:-1 group-title="经典频道" tvg-logo="http://192.255.248.123:1905/logo-cache/d83637c19c929e4d61f4.png?v=1797510402579&from=source",She Wrote
+http://192.255.248.123:1905/proxy/xumo-99951239.m3u8
+#EXTINF:-1 group-title="经典频道" tvg-logo="http://192.255.248.123:1905/logo-cache/328eaf13dec594304167.png?v=1797510402579&from=source",Leave It to Beaver
+http://192.255.248.123:1905/proxy/xumo-99951257.m3u8
+#EXTINF:-1 group-title="经典频道" tvg-logo="http://192.255.248.123:1905/logo-cache/39a00697821c5f8c1e36.png?v=1797510402579&from=source",Lassie
+http://192.255.248.123:1905/proxy/xumo-99951259.m3u8
+#EXTINF:-1 group-title="经典频道" tvg-logo="http://192.255.248.123:1905/logo-cache/49f813226ddcb2597a83.png?v=1797510402579&from=source",The Carol Burnett Show
+http://192.255.248.123:1905/proxy/xumo-99951380.m3u8
+#EXTINF:-1 group-title="经典频道" tvg-logo="http://192.255.248.123:1905/logo-cache/01fc77c7762049f783bb.png?v=1797510402579&from=source",In the Heat of the Night
+http://192.255.248.123:1905/proxy/xumo-99951576.m3u8
+#EXTINF:-1 group-title="经典频道" tvg-logo="http://192.255.248.123:1905/logo-cache/7b15bc6f8e7f88328666.png?v=1797510402579&from=source",Green Acres
+http://192.255.248.123:1905/proxy/xumo-99951577.m3u8
+#EXTINF:-1 group-title="经典频道" tvg-logo="http://192.255.248.123:1905/logo-cache/4a328dd8919077c4aa44.png?v=1797510402579&from=source",The Addams Family
+http://192.255.248.123:1905/proxy/xumo-99951578.m3u8
+#EXTINF:-1 group-title="经典频道" tvg-logo="http://192.255.248.123:1905/logo-cache/a7006006e0f1804fe9da.png?v=1797510402579&from=source",BBC Drama Classics
+http://192.255.248.123:1905/proxy/xumo-99951606.m3u8
+#EXTINF:-1 group-title="经典频道" tvg-logo="http://192.255.248.123:1905/logo-cache/41aee3d88c3a949e4fc1.png?v=1797510402579&from=source",RiffTrax
+http://192.255.248.123:1905/proxy/xumo-99991106.m3u8
+#EXTINF:-1 group-title="经典频道" tvg-logo="http://192.255.248.123:1905/logo-cache/09ce7c4ecd730c7c6fc6.png?v=1797510402579&from=source",Johnny Carson TV
+http://192.255.248.123:1905/proxy/xumo-99991157.m3u8
+#EXTINF:-1 group-title="家居与设计" tvg-logo="http://192.255.248.123:1905/logo-cache/b71621bbc43e65e21fb2.png?v=1797510402579&from=source",At Home with Family Handyman
+http://192.255.248.123:1905/proxy/xumo-99951156.m3u8
+#EXTINF:-1 group-title="家居与设计" tvg-logo="http://192.255.248.123:1905/logo-cache/7850ba1db438bdc24564.png?v=1797510402579&from=source",BBC Home & Garden
+http://192.255.248.123:1905/proxy/xumo-99951178.m3u8
+#EXTINF:-1 group-title="家居与设计" tvg-logo="http://192.255.248.123:1905/logo-cache/0217c05f880dd127c90b.png?v=1797510402579&from=source",CraftsyTV
+http://192.255.248.123:1905/proxy/xumo-99951210.m3u8
+#EXTINF:-1 group-title="家居与设计" tvg-logo="http://192.255.248.123:1905/logo-cache/52038f7f87251824dcec.png?v=1797510402579&from=source",Garden with Monty Don
+http://192.255.248.123:1905/proxy/xumo-99951212.m3u8
+#EXTINF:-1 group-title="家居与设计" tvg-logo="http://192.255.248.123:1905/logo-cache/f401f5c6a1eb9055829f.png?v=1797510402579&from=source",Property & Reno
+http://192.255.248.123:1905/proxy/xumo-99951221.m3u8
+#EXTINF:-1 group-title="家居与设计" tvg-logo="http://192.255.248.123:1905/logo-cache/cc1de899c8b4ac69db39.png?v=1797510402579&from=source",Million Dollar Listing Vault
+http://192.255.248.123:1905/proxy/xumo-99951237.m3u8
+#EXTINF:-1 group-title="家居与设计" tvg-logo="http://192.255.248.123:1905/logo-cache/16a22a7e0acf125f15ee.png?v=1797510402579&from=source",Tastemade Home
+http://192.255.248.123:1905/proxy/xumo-99951436.m3u8
+#EXTINF:-1 group-title="家居与设计" tvg-logo="http://192.255.248.123:1905/logo-cache/1d80216b401d0899022f.png?v=1797510402579&from=source",Home. Made. Nation
+http://192.255.248.123:1905/proxy/xumo-99951470.m3u8
+#EXTINF:-1 group-title="家居与设计" tvg-logo="http://192.255.248.123:1905/logo-cache/087f6d3e29f371ff50a5.png?v=1797510402579&from=source",Tiny House Nation
+http://192.255.248.123:1905/proxy/xumo-99951472.m3u8
+#EXTINF:-1 group-title="家居与设计" tvg-logo="http://192.255.248.123:1905/logo-cache/34ae6ef2296657d1b609.png?v=1797510402579&from=source",@Home DIY
+http://192.255.248.123:1905/proxy/xumo-99951482.m3u8
+#EXTINF:-1 group-title="家居与设计" tvg-logo="http://192.255.248.123:1905/logo-cache/5f0eaa5fbb5b93ab0e6d.png?v=1797510402579&from=source",Property Brothers
+http://192.255.248.123:1905/proxy/xumo-99951537.m3u8
+#EXTINF:-1 group-title="家居与设计" tvg-logo="http://192.255.248.123:1905/logo-cache/6548ea96a617cc8fd442.png?v=1797510402579&from=source",This Old House
+http://192.255.248.123:1905/proxy/xumo-99991293.m3u8
+#EXTINF:-1 group-title="家居与设计" tvg-logo="http://192.255.248.123:1905/logo-cache/73b849565f20bcc184b9.png?v=1797510402579&from=source",The Design Network
+http://192.255.248.123:1905/proxy/xumo-99991390.m3u8
+#EXTINF:-1 group-title="家居与设计" tvg-logo="http://192.255.248.123:1905/logo-cache/02acd88f6c10a0776e6e.png?v=1797510402579&from=source",NBC LX Home
+http://192.255.248.123:1905/proxy/xumo-99991651.m3u8
+#EXTINF:-1 group-title="家居与设计" tvg-logo="http://192.255.248.123:1905/logo-cache/ae6399af06ef9e23508c.png?v=1797510402579&from=source",Homeful
+http://192.255.248.123:1905/proxy/xumo-99991693.m3u8
+#EXTINF:-1 group-title="家居与设计" tvg-logo="http://192.255.248.123:1905/logo-cache/162ac92af613682e0150.png?v=1797510402579&from=source",Today's Homeowner
+http://192.255.248.123:1905/proxy/xumo-99991759.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/b2b991c7df0987016b8d.png?v=1797510402579&from=source",ION Mystery
+http://192.255.248.123:1905/proxy/xumo-99951157.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/91fd7d8f076e6766ab7e.png?v=1797510402579&from=source",BritBox Mysteries
+http://192.255.248.123:1905/proxy/xumo-99951213.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/c9e032cb8bd79081e7bc.png?v=1797510402579&from=source",Universal Crime
+http://192.255.248.123:1905/proxy/xumo-99951245.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/9093436b4a520fede667.png?v=1797510402579&from=source",TV One CRIME & JUSTICE FAST CHANNEL
+http://192.255.248.123:1905/proxy/xumo-99951299.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/697e8a5d46a9a7ff6007.png?v=1797510402579&from=source",The FBI
+http://192.255.248.123:1905/proxy/xumo-99951395.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/15c2c2cc0d378672148b.png?v=1797510402579&from=source",Lawless by Lionsgate
+http://192.255.248.123:1905/proxy/xumo-99951410.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/25ea48e81d59f39df7f5.png?v=1797510402579&from=source",American Crimes
+http://192.255.248.123:1905/proxy/xumo-99951461.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/eff16c0db890f33f9be0.png?v=1797510402579&from=source",Oxygen True Crime Archives
+http://192.255.248.123:1905/proxy/xumo-99951466.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/c41623e1dfb5f181b722.png?v=1797510402579&from=source",Law & Order
+http://192.255.248.123:1905/proxy/xumo-99951468.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/03b309f132d7f953fb04.png?v=1797510402579&from=source",A&E Crime 360
+http://192.255.248.123:1905/proxy/xumo-99951471.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/e477329e5d04c1399e7c.png?v=1797510402579&from=source",Live PD Presents
+http://192.255.248.123:1905/proxy/xumo-99951489.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/8e41f97eccbd8cd4b0ff.png?v=1797510402579&from=source",The First 48 by A&E
+http://192.255.248.123:1905/proxy/xumo-99951490.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/44436fdd5f82d301ef9b.png?v=1797510402579&from=source",20/20
+http://192.255.248.123:1905/proxy/xumo-99951518.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/d5be20868815327a9da6.png?v=1797510402579&from=source",World's Wildest Police Videos
+http://192.255.248.123:1905/proxy/xumo-99951544.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/d3e3e3cc5cf8e8cfa41a.png?v=1797510402579&from=source",A&E Live PD: Greatest Shifts
+http://192.255.248.123:1905/proxy/xumo-99951550.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/7b381ce567a2e5dbaa27.png?v=1797510402579&from=source",A&E Alaska State Troopers
+http://192.255.248.123:1905/proxy/xumo-99951555.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/5ad3968c95f2a05f6208.png?v=1797510402579&from=source",Court TV
+http://192.255.248.123:1905/proxy/xumo-99951559.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/a1f6892d7b69f8104540.png?v=1797510402579&from=source",Law&Crime
+http://192.255.248.123:1905/proxy/xumo-99991320.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/a8294827fe209d409ea0.png?v=1797510402579&from=source",Forensic Files
+http://192.255.248.123:1905/proxy/xumo-99991367.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/e13376ec4843fa4c989e.png?v=1797510402579&from=source",REELZ Famous & Infamous
+http://192.255.248.123:1905/proxy/xumo-99991368.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/4302d9d8c0b3c5c389f4.png?v=1797510402579&from=source",Xumo Free Crime TV
+http://192.255.248.123:1905/proxy/xumo-99991384.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/a52eca4737e011701d22.png?v=1797510402579&from=source",Dateline 24/7
+http://192.255.248.123:1905/proxy/xumo-99991626.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/f1c477fd2d03d05cec44.png?v=1797510402579&from=source",Unsolved Mysteries
+http://192.255.248.123:1905/proxy/xumo-99991680.m3u8
+#EXTINF:-1 group-title="犯罪频道" tvg-logo="http://192.255.248.123:1905/logo-cache/a1896c91a766744abf3a.png?v=1797510402579&from=source",Midsomer Murders
+http://192.255.248.123:1905/proxy/xumo-99991698.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/95e404927705731a1bf4.png?v=1797510402579&from=source",Strongman Champions League
+http://192.255.248.123:1905/proxy/xumo-99951180.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/7e4320ba75fa133fc270.png?v=1797510402579&from=source",NBC Sports NOW
+http://192.255.248.123:1905/proxy/xumo-99951253.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/dbe4254fb2bd1e11b920.png?v=1797510402579&from=source",Big 12 Studios
+http://192.255.248.123:1905/proxy/xumo-99951359.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/158a888821c638bb2232.png?v=1797510402579&from=source",Unbeaten Sports Channel
+http://192.255.248.123:1905/proxy/xumo-99951369.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/83e7f3fdb3f26a139063.png?v=1797510402579&from=source",Ryz Sports Network
+http://192.255.248.123:1905/proxy/xumo-99951373.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/8dc59f5ab6835074680a.png?v=1797510402579&from=source",Real Madrid TV
+http://192.255.248.123:1905/proxy/xumo-99951381.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/ac425f1d6db5671459ad.png?v=1797510402579&from=source",The NBA Channel
+http://192.255.248.123:1905/proxy/xumo-99951383.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/d359c450ce0f44fa34d0.png?v=1797510402579&from=source",PBR RidePass
+http://192.255.248.123:1905/proxy/xumo-99951388.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/f4d4ea175462a98792a4.png?v=1797510402579&from=source",TennisChannel 2
+http://192.255.248.123:1905/proxy/xumo-99951389.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/71743d48899d728cd5ed.png?v=1797510402579&from=source",PickleballTV
+http://192.255.248.123:1905/proxy/xumo-99951390.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/ce1c98ca3c2e6155552b.png?v=1797510402579&from=source",Willow Sports
+http://192.255.248.123:1905/proxy/xumo-99951406.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/c034750648fb6b69d61a.png?v=1797510402579&from=source",GOLFPASS
+http://192.255.248.123:1905/proxy/xumo-99951462.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/d6942790553403e2599d.png?v=1797510402579&from=source",Bowling TV
+http://192.255.248.123:1905/proxy/xumo-99951510.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/0f9504af58d2a3e32ad8.png?v=1797510402579&from=source",Triton Poker
+http://192.255.248.123:1905/proxy/xumo-99951531.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/a10c53d9c9fbedfa4c21.png?v=1797510402579&from=source",Scripps Sports Network
+http://192.255.248.123:1905/proxy/xumo-99951538.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/448ca7c052e7d9361ac8.png?v=1797510402579&from=source",Fubo Sports Network
+http://192.255.248.123:1905/proxy/xumo-99951548.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/cea9e60dd6d57017c1ab.png?v=1797510402579&from=source",Cowboy+ Sports
+http://192.255.248.123:1905/proxy/xumo-99951557.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/6bc867b57488caf36e0f.png?v=1797510402579&from=source",NESN NATION
+http://192.255.248.123:1905/proxy/xumo-99951569.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/088da049fde7d1449de5.png?v=1797510402579&from=source",SportsGrid
+http://192.255.248.123:1905/proxy/xumo-99951586.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/ccf62ece7d30efa09e90.png?v=1797510402579&from=source",SWAC TV
+http://192.255.248.123:1905/proxy/xumo-99951594.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/70801ddf70727cc8b8b1.png?v=1797510402579&from=source",SI TV
+http://192.255.248.123:1905/proxy/xumo-99951601.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/03abd0ffd6c6840c4e37.png?v=1797510402579&from=source",Ski & Snowboard World Cup
+http://192.255.248.123:1905/proxy/xumo-99951611.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/80a84277d78cade04021.png?v=1797567937494&from=source",FloHockey 24/7
+http://192.255.248.123:1905/proxy/xumo-99951618.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/3fa04722f8ed3abdf87e.png?v=1797510402579&from=source",FOX Sports
+http://192.255.248.123:1905/proxy/xumo-99991196.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/a73a5fc7262dc368e116.png?v=1797510402579&from=source",PGA TOUR
+http://192.255.248.123:1905/proxy/xumo-99991281.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/84d9b16942a6cc2b59c8.png?v=1797510402579&from=source",ACC Digital Network
+http://192.255.248.123:1905/proxy/xumo-99991315.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/315a83a56a20479e7a7a.png?v=1797510402579&from=source",World Poker Tour
+http://192.255.248.123:1905/proxy/xumo-99991317.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/706745bbd1a684b1ceff.png?v=1797510402579&from=source",Waypoint TV
+http://192.255.248.123:1905/proxy/xumo-99991358.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/bd9c85e6ff0a530780d6.png?v=1797510402579&from=source",Field & Stream TV
+http://192.255.248.123:1905/proxy/xumo-99991374.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/1feee503d97eb819e5c8.png?v=1797510402579&from=source",beIN SPORTS XTRA
+http://192.255.248.123:1905/proxy/xumo-99991387.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/a1420c09be6d7754530c.png?v=1797510402579&from=source",Billiard TV
+http://192.255.248.123:1905/proxy/xumo-99991627.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/4eba2309523273fab622.png?v=1797510402579&from=source",PokerGO
+http://192.255.248.123:1905/proxy/xumo-99991633.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/d6dcb7509a0e0f2d0c9a.png?v=1797510402579&from=source",CBS Sports HQ
+http://192.255.248.123:1905/proxy/xumo-99991645.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/8db3347eeb7ed248ed61.png?v=1797510402579&from=source",PursuitUp
+http://192.255.248.123:1905/proxy/xumo-99991648.m3u8
+#EXTINF:-1 group-title="运动频道" tvg-logo="http://192.255.248.123:1905/logo-cache/45073a9379264ffcb4a2.png?v=1797510402579&from=source",NFL Channel
+http://192.255.248.123:1905/proxy/xumo-99991738.m3u8
+#EXTINF:-1 group-title="动物与自然" tvg-logo="http://192.255.248.123:1905/logo-cache/d553109fe1b656cbe46c.png?v=1797510402579&from=source",PBS Nature
+http://192.255.248.123:1905/proxy/xumo-99951195.m3u8
+#EXTINF:-1 group-title="动物与自然" tvg-logo="http://192.255.248.123:1905/logo-cache/8db54ff9d05d3fdb172e.png?v=1797510402579&from=source",Xumo Free Nature & Wildlife TV
+http://192.255.248.123:1905/proxy/xumo-99951218.m3u8
+#EXTINF:-1 group-title="动物与自然" tvg-logo="http://192.255.248.123:1905/logo-cache/d5d3b1a66731d8b6f64f.png?v=1797510402579&from=source",BBC Earth
+http://192.255.248.123:1905/proxy/xumo-99951231.m3u8
+#EXTINF:-1 group-title="动物与自然" tvg-logo="http://192.255.248.123:1905/logo-cache/1691796123b61331ce2f.png?v=1797510402579&from=source",Dog Whisperer
+http://192.255.248.123:1905/proxy/xumo-99951294.m3u8
+#EXTINF:-1 group-title="动物与自然" tvg-logo="http://192.255.248.123:1905/logo-cache/e73a2432d0f8314415a0.png?v=1797510402579&from=source",Love The Planet
+http://192.255.248.123:1905/proxy/xumo-99951328.m3u8
+#EXTINF:-1 group-title="动物与自然" tvg-logo="http://192.255.248.123:1905/logo-cache/1abb1dce883ea4ecda87.png?v=1797510402579&from=source",The Yorkshire Vet & Friends
+http://192.255.248.123:1905/proxy/xumo-99951347.m3u8
+#EXTINF:-1 group-title="动物与自然" tvg-logo="http://192.255.248.123:1905/logo-cache/7fae97337de4a6593c3f.png?v=1797510402579&from=source",EarthXtra
+http://192.255.248.123:1905/proxy/xumo-99951378.m3u8
+#EXTINF:-1 group-title="动物与自然" tvg-logo="http://192.255.248.123:1905/logo-cache/e65c3370aaae917bbba1.png?v=1797510402579&from=source",Bark TV
+http://192.255.248.123:1905/proxy/xumo-99951409.m3u8
+#EXTINF:-1 group-title="动物与自然" tvg-logo="http://192.255.248.123:1905/logo-cache/96dbb3cb647a8c1f0fc5.png?v=1797510402579&from=source",Lucky Dog
+http://192.255.248.123:1905/proxy/xumo-99951444.m3u8
+#EXTINF:-1 group-title="动物与自然" tvg-logo="http://192.255.248.123:1905/logo-cache/f70508e435eefe27c8f6.png?v=1797510402579&from=source",The Jack Hanna Channel
+http://192.255.248.123:1905/proxy/xumo-99951491.m3u8
+#EXTINF:-1 group-title="动物与自然" tvg-logo="http://192.255.248.123:1905/logo-cache/81cb4d992698ef465f9f.png?v=1797510402579&from=source",Space Live Powered by Sen
+http://192.255.248.123:1905/proxy/xumo-99951545.m3u8
+#EXTINF:-1 group-title="动物与自然" tvg-logo="http://192.255.248.123:1905/logo-cache/1df6055ab3fdb0b8a034.png?v=1797510402579&from=source",The Pet Collective
+http://192.255.248.123:1905/proxy/xumo-99991174.m3u8
+#EXTINF:-1 group-title="动物与自然" tvg-logo="http://192.255.248.123:1905/logo-cache/c34025adcf3961148d96.png?v=1797510402579&from=source",NatureVision
+http://192.255.248.123:1905/proxy/xumo-99991197.m3u8
+#EXTINF:-1 group-title="动物与自然" tvg-logo="http://192.255.248.123:1905/logo-cache/797e3c8d02a414998378.png?v=1797510402579&from=source",Stingray Naturescape
+http://192.255.248.123:1905/proxy/xumo-99991252.m3u8
+#EXTINF:-1 group-title="动物与自然" tvg-logo="http://192.255.248.123:1905/logo-cache/7997c5176fe741daca11.png?v=1797510402579&from=source",Love Nature
+http://192.255.248.123:1905/proxy/xumo-99991398.m3u8
+#EXTINF:-1 group-title="动物与自然" tvg-logo="http://192.255.248.123:1905/logo-cache/dfa5f9e557a24a2e706e.png?v=1797510402579&from=source",WildEarth
+http://192.255.248.123:1905/proxy/xumo-99991628.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/1add2fab2f3f6cdd704a.png?v=1797510402579&from=source",Reuters 60
+http://192.255.248.123:1905/proxy/xumo-99951197.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/71e14d92f9d6d10ae010.png?v=1797510402579&from=source",Sky News
+http://192.255.248.123:1905/proxy/xumo-99951223.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/d738b2062d60a2c548ab.png?v=1797510402579&from=source",Salem News Channel
+http://192.255.248.123:1905/proxy/xumo-99951283.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/56ae1d2f19bf1f07e95e.png?v=1797510402579&from=source",BBC News
+http://192.255.248.123:1905/proxy/xumo-99951298.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/2cdcbc24c84f7ce764b1.png?v=1797510402579&from=source",Spectrum News+
+http://192.255.248.123:1905/proxy/xumo-99951337.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/73996d0e1d934c0c7cc3.png?v=1797510402579&from=source",CNN Headlines
+http://192.255.248.123:1905/proxy/xumo-99951386.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/be7916d38b2bffd41ed6.png?v=1797510402579&from=source",OAN Plus
+http://192.255.248.123:1905/proxy/xumo-99951404.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/3c250514b1f947c41818.png?v=1797510402579&from=source",ABC News Live
+http://192.255.248.123:1905/proxy/xumo-99951517.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/1a1068d17c050e7bee92.png?v=1797510402579&from=source",Bloomberg TV+
+http://192.255.248.123:1905/proxy/xumo-99951533.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/3ec0759273bcd8992175.png?v=1797510402579&from=source",Business Insider
+http://192.255.248.123:1905/proxy/xumo-99951570.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/663c465a081c854a1e5a.png?v=1797510402579&from=source",TYT
+http://192.255.248.123:1905/proxy/xumo-99991147.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/75103971d9ab3fd77141.png?v=1797510402579&from=source",Scripps News
+http://192.255.248.123:1905/proxy/xumo-99991148.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/be155fc6d8a229320dfe.png?v=1797510402579&from=source",CBS News 24/7
+http://192.255.248.123:1905/proxy/xumo-99991158.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/4a804b9a8c7f898bb6d8.png?v=1797510402579&from=source",Newsmax2
+http://192.255.248.123:1905/proxy/xumo-99991194.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/f212397d41a35b80c670.png?v=1797510402579&from=source",Cheddar News
+http://192.255.248.123:1905/proxy/xumo-99991220.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/b0f35a4324ffea689fdc.png?v=1797510402579&from=source",TODAY All Day
+http://192.255.248.123:1905/proxy/xumo-99991245.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/584fc6ec76872bea0622.png?v=1797510402579&from=source",NBC News NOW
+http://192.255.248.123:1905/proxy/xumo-99991247.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/566ec1e5c7058fda2a8a.png?v=1797510402579&from=source",CBC News
+http://192.255.248.123:1905/proxy/xumo-99991276.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/3d6ecf84edac2b6122c3.png?v=1797510402579&from=source",Local Now
+http://192.255.248.123:1905/proxy/xumo-99991282.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/55618f23efec9f018fcc.png?v=1797510402579&from=source",LiveNOW from FOX
+http://192.255.248.123:1905/proxy/xumo-99991635.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/b744eabcfbb2bab09795.png?v=1797510402579&from=source",AccuWeather NOW
+http://192.255.248.123:1905/proxy/xumo-99991649.m3u8
+#EXTINF:-1 group-title="新聞频道" tvg-logo="http://192.255.248.123:1905/logo-cache/7a1524e3186f7321d0ed.png?v=1797510402579&from=source",Fox Weather
+http://192.255.248.123:1905/proxy/xumo-99991694.m3u8
+#EXTINF:-1 group-title="汽車频道" tvg-logo="http://192.255.248.123:1905/logo-cache/59524e6a500ea16ff3cd.png?v=1797510402579&from=source",Fifth Gear
+http://192.255.248.123:1905/proxy/xumo-99951207.m3u8
+#EXTINF:-1 group-title="汽車频道" tvg-logo="http://192.255.248.123:1905/logo-cache/d6f9144a97ae8c135ef0.png?v=1797510402579&from=source",Top Gear
+http://192.255.248.123:1905/proxy/xumo-99951249.m3u8
+#EXTINF:-1 group-title="汽車频道" tvg-logo="http://192.255.248.123:1905/logo-cache/0b7263b4e57fff8e6f6a.png?v=1797510402579&from=source",SPEEDVISION
+http://192.255.248.123:1905/proxy/xumo-99951268.m3u8
+#EXTINF:-1 group-title="汽車频道" tvg-logo="http://192.255.248.123:1905/logo-cache/6c7f15999b1a4d168da7.png?v=1797510402579&from=source",RACER Select
+http://192.255.248.123:1905/proxy/xumo-99951269.m3u8
+#EXTINF:-1 group-title="汽車频道" tvg-logo="http://192.255.248.123:1905/logo-cache/17b93b8e46e990754677.png?v=1797510402579&from=source",NASCAR Channel
+http://192.255.248.123:1905/proxy/xumo-99951413.m3u8
+#EXTINF:-1 group-title="汽車频道" tvg-logo="http://192.255.248.123:1905/logo-cache/7b34bbc8d30ade07197d.png?v=1797510402579&from=source",Discovery Turbo TV
+http://192.255.248.123:1905/proxy/xumo-99951438.m3u8
+#EXTINF:-1 group-title="汽車频道" tvg-logo="http://192.255.248.123:1905/logo-cache/6df0d5f5bb9eb304c83d.png?v=1797510402579&from=source",Classic Car Auctions by History
+http://192.255.248.123:1905/proxy/xumo-99951486.m3u8
+#EXTINF:-1 group-title="汽車频道" tvg-logo="http://192.255.248.123:1905/logo-cache/c1259d72b2385defa625.png?v=1797510402579&from=source",Torque by History
+http://192.255.248.123:1905/proxy/xumo-99951551.m3u8
+#EXTINF:-1 group-title="汽車频道" tvg-logo="http://192.255.248.123:1905/logo-cache/9aeb3d76ea25cfe4820c.png?v=1797510402579&from=source",Monster Jam
+http://192.255.248.123:1905/proxy/xumo-99951597.m3u8
+#EXTINF:-1 group-title="汽車频道" tvg-logo="http://192.255.248.123:1905/logo-cache/d77098bbbf9a0da5ee8a.png?v=1797567937494&from=source",FloRacing 24/7
+http://192.255.248.123:1905/proxy/xumo-99951617.m3u8
+#EXTINF:-1 group-title="汽車频道" tvg-logo="http://192.255.248.123:1905/logo-cache/91485dec8572c08067d3.png?v=1797510402579&from=source",PowerNation
+http://192.255.248.123:1905/proxy/xumo-99991291.m3u8
+#EXTINF:-1 group-title="儿童频道" tvg-logo="http://192.255.248.123:1905/logo-cache/f36c3f40c37466e65226.png?v=1797510402579&from=source",Baby Shark TV
+http://192.255.248.123:1905/proxy/xumo-99951209.m3u8
+#EXTINF:-1 group-title="儿童频道" tvg-logo="http://192.255.248.123:1905/logo-cache/16dfd2b382c5005d51f3.png?v=1797510402579&from=source",Ninja Kidz TV
+http://192.255.248.123:1905/proxy/xumo-99951229.m3u8
+#EXTINF:-1 group-title="儿童频道" tvg-logo="http://192.255.248.123:1905/logo-cache/648286360a139c07a81b.png?v=1797510402579&from=source",Sensical Jr.
+http://192.255.248.123:1905/proxy/xumo-99951280.m3u8
+#EXTINF:-1 group-title="儿童频道" tvg-logo="http://192.255.248.123:1905/logo-cache/ee62037f5c85b2e4f4a1.png?v=1797510402579&from=source",Power Rangers
+http://192.255.248.123:1905/proxy/xumo-99951441.m3u8
+#EXTINF:-1 group-title="儿童频道" tvg-logo="http://192.255.248.123:1905/logo-cache/309618c9045f8fba0483.png?v=1797510402579&from=source",My Little Pony
+http://192.255.248.123:1905/proxy/xumo-99951442.m3u8
+#EXTINF:-1 group-title="儿童频道" tvg-logo="http://192.255.248.123:1905/logo-cache/121fab02533265a9d2d6.png?v=1797510402579&from=source",Transformers
+http://192.255.248.123:1905/proxy/xumo-99951443.m3u8
+#EXTINF:-1 group-title="儿童频道" tvg-logo="http://192.255.248.123:1905/logo-cache/d2193a4d2f19e1dcac65.png?v=1797567937494&from=source",Pokémon
+http://192.255.248.123:1905/proxy/xumo-99951558.m3u8
+#EXTINF:-1 group-title="儿童频道" tvg-logo="http://192.255.248.123:1905/logo-cache/d6ecc26872ea94bc8b87.png?v=1797567937494&from=source",Strawberry Shortcake
+http://192.255.248.123:1905/proxy/xumo-99951561.m3u8
+#EXTINF:-1 group-title="儿童频道" tvg-logo="http://192.255.248.123:1905/logo-cache/b75e07eafa9e8eff5e0e.png?v=1797567937494&from=source",Barney And Friends
+http://192.255.248.123:1905/proxy/xumo-99951584.m3u8
+#EXTINF:-1 group-title="儿童频道" tvg-logo="http://192.255.248.123:1905/logo-cache/c877f4800f05453b0a3c.png?v=1797510402579&from=source",Sesame Street
+http://192.255.248.123:1905/proxy/xumo-99951595.m3u8
+#EXTINF:-1 group-title="儿童频道" tvg-logo="http://192.255.248.123:1905/logo-cache/bc67d55182289d0a7938.png?v=1797510402579&from=source",Xumo Free Kids TV
+http://192.255.248.123:1905/proxy/xumo-99991107.m3u8
+#EXTINF:-1 group-title="儿童频道" tvg-logo="http://192.255.248.123:1905/logo-cache/7d55446c9cc9d68178ab.png?v=1797510402579&from=source",All Babies Channel
+http://192.255.248.123:1905/proxy/xumo-99991253.m3u8
+#EXTINF:-1 group-title="儿童频道" tvg-logo="http://192.255.248.123:1905/logo-cache/ef55c9041fb76f03db5f.png?v=1797510402579&from=source",Toon Goggles
+http://192.255.248.123:1905/proxy/xumo-99991268.m3u8
+#EXTINF:-1 group-title="儿童频道" tvg-logo="http://192.255.248.123:1905/logo-cache/4ed2446cecd0eb345fba.png?v=1797510402579&from=source",Rainbow Rangers
+http://192.255.248.123:1905/proxy/xumo-99991283.m3u8
+#EXTINF:-1 group-title="儿童频道" tvg-logo="http://192.255.248.123:1905/logo-cache/8e5f808daaba2dbd29df.png?v=1797510402579&from=source",Teletubbies
+http://192.255.248.123:1905/proxy/xumo-99991761.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/e502ef96aee4d8b0b445.png?v=1797510402579&from=source",Bravo Vault
+http://192.255.248.123:1905/proxy/xumo-99951242.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/0ae175429e09599bc346.png?v=1797510402579&from=source",Real Housewives Vault
+http://192.255.248.123:1905/proxy/xumo-99951243.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/33e432740e81f46f7516.png?v=1797510402579&from=source",Cheaters
+http://192.255.248.123:1905/proxy/xumo-99951252.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/b15c3fc8b18c4e6480b7.png?v=1797510402579&from=source",Mayday: Air Disaster
+http://192.255.248.123:1905/proxy/xumo-99951262.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/7ee8e409b5bde153b7a6.png?v=1797510402579&from=source",Rig TV
+http://192.255.248.123:1905/proxy/xumo-99951338.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/05c8dd6150f5d79bceda.png?v=1797510402579&from=source",Untold Stories of the ER
+http://192.255.248.123:1905/proxy/xumo-99951341.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/047df9a93c050223cf18.png?v=1797510402579&from=source",All Reality We TV
+http://192.255.248.123:1905/proxy/xumo-99951376.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/c7ca7b9205fdfa1fd5dc.png?v=1797510402579&from=source",Bachelor Nation
+http://192.255.248.123:1905/proxy/xumo-99951384.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/11fcc435d788a51032b8.png?v=1797510402579&from=source",Say Yes to the Dress
+http://192.255.248.123:1905/proxy/xumo-99951394.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/6db1fb6d54e314c9e056.png?v=1797510402579&from=source",MythBusters
+http://192.255.248.123:1905/proxy/xumo-99951396.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/c95e212038b2decc44b2.png?v=1797510402579&from=source",The Osbournes
+http://192.255.248.123:1905/proxy/xumo-99951408.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/5ca878cffa89ac4149d1.png?v=1797510402579&from=source",Extreme Jobs
+http://192.255.248.123:1905/proxy/xumo-99951432.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/c6158ac24decc11a43b1.png?v=1797510402579&from=source",E! Keeping Up
+http://192.255.248.123:1905/proxy/xumo-99951465.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/850137a3b942310f66e0.png?v=1797510402579&from=source",Bad Girls Club
+http://192.255.248.123:1905/proxy/xumo-99951467.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/537906a0109dc3718507.png?v=1797510402579&from=source",Storage Wars by A&E
+http://192.255.248.123:1905/proxy/xumo-99951475.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/98a1fb1d2085e89b4ac0.png?v=1797510402579&from=source",ALLBLK Gems
+http://192.255.248.123:1905/proxy/xumo-99951477.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/69beffa70cfb854c4d9b.png?v=1797510402579&from=source",Love After Lockup We TV
+http://192.255.248.123:1905/proxy/xumo-99951479.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/e6884b7702a0765e5333.png?v=1797510402579&from=source",Growing Up Hip-Hop
+http://192.255.248.123:1905/proxy/xumo-99951480.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/f179fdc14ddd6132a859.png?v=1797510402579&from=source",Ice Road Truckers by History
+http://192.255.248.123:1905/proxy/xumo-99951484.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/44b64dfecc8dc842748e.png?v=1797510402579&from=source",Dog the Bounty Hunter
+http://192.255.248.123:1905/proxy/xumo-99951485.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/ece7a56c4da7fc15d771.png?v=1797510402579&from=source",Matched Married Meet by Lifetime
+http://192.255.248.123:1905/proxy/xumo-99951487.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/d268d227fa8886410927.png?v=1797510402579&from=source",Dance Moms by Lifetime
+http://192.255.248.123:1905/proxy/xumo-99951488.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/f886ec36c75a6faa18aa.png?v=1797510402579&from=source",Highway Thru Hell
+http://192.255.248.123:1905/proxy/xumo-99951509.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/de7362fd5263e4e2d122.png?v=1797510402579&from=source",Deal Zone by History
+http://192.255.248.123:1905/proxy/xumo-99951553.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/6367263b74433a680b82.png?v=1797510402579&from=source",Xtreme Outdoor by History
+http://192.255.248.123:1905/proxy/xumo-99951554.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/b318b0fb7b574ca4df92.png?v=1797510402579&from=source",Wicked Tuna
+http://192.255.248.123:1905/proxy/xumo-99951613.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/2a0e664685d94e5a70aa.png?v=1797510402579&from=source",Complex TV
+http://192.255.248.123:1905/proxy/xumo-99991303.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/18c079b43d16b994114d.png?v=1797506247557&from=source",Xumo Free Reality TV
+http://192.255.248.123:1905/proxy/xumo-99991364.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/d18529171e52e86f5ffa.png?v=1797510402579&from=source",All Weddings We TV
+http://192.255.248.123:1905/proxy/xumo-99991625.m3u8
+#EXTINF:-1 group-title="真人秀频道" tvg-logo="http://192.255.248.123:1905/logo-cache/1dd71464a51df8ebbd7d.png?v=1797510402579&from=source",Hell's Kitchen
+http://192.255.248.123:1905/proxy/xumo-99991681.m3u8
+#EXTINF:-1 group-title="歷史與學習" tvg-logo="http://192.255.248.123:1905/logo-cache/9b9ba5f0ecaefba57fd1.png?v=1797510402579&from=source",Cosmic Frontiers
+http://192.255.248.123:1905/proxy/xumo-99951345.m3u8
+#EXTINF:-1 group-title="歷史與學習" tvg-logo="http://192.255.248.123:1905/logo-cache/a26651094622e172d539.png?v=1797510402579&from=source",Curiosity Now
+http://192.255.248.123:1905/proxy/xumo-99951358.m3u8
+#EXTINF:-1 group-title="歷史與學習" tvg-logo="http://192.255.248.123:1905/logo-cache/17b58df1e6237b2cdc38.png?v=1797510402579&from=source",CNN Originals
+http://192.255.248.123:1905/proxy/xumo-99951387.m3u8
+#EXTINF:-1 group-title="歷史與學習" tvg-logo="http://192.255.248.123:1905/logo-cache/221cd6abcdbf6d7fbf44.png?v=1797510402579&from=source",How-To
+http://192.255.248.123:1905/proxy/xumo-99951392.m3u8
+#EXTINF:-1 group-title="歷史與學習" tvg-logo="http://192.255.248.123:1905/logo-cache/32fea713a6c59d0b3beb.png?v=1797510402579&from=source",Modern Marvels by History
+http://192.255.248.123:1905/proxy/xumo-99951473.m3u8
+#EXTINF:-1 group-title="歷史與學習" tvg-logo="http://192.255.248.123:1905/logo-cache/45244402f3726c37e1d5.png?v=1797510402579&from=source",History & Warfare
+http://192.255.248.123:1905/proxy/xumo-99951560.m3u8
+#EXTINF:-1 group-title="歷史與學習" tvg-logo="http://192.255.248.123:1905/logo-cache/e267bc2bc71ad39d4f32.png?v=1797510402579&from=source",PBS Genealogy
+http://192.255.248.123:1905/proxy/xumo-99951589.m3u8
+#EXTINF:-1 group-title="歷史與學習" tvg-logo="http://192.255.248.123:1905/logo-cache/3969910a0220c2fa8d61.png?v=1797510402579&from=source",Secrets of War
+http://192.255.248.123:1905/proxy/xumo-99951591.m3u8
+#EXTINF:-1 group-title="歷史與學習" tvg-logo="http://192.255.248.123:1905/logo-cache/51901a4928fc71a8ef01.png?v=1797510402579&from=source",Combat War Channel
+http://192.255.248.123:1905/proxy/xumo-99991379.m3u8
+#EXTINF:-1 group-title="歷史與學習" tvg-logo="http://192.255.248.123:1905/logo-cache/1bebd22723d0cc23ca72.png?v=1797510402579&from=source",True History Channel
+http://192.255.248.123:1905/proxy/xumo-99991650.m3u8
+#EXTINF:-1 group-title="Capital One" tvg-logo="http://192.255.248.123:1905/logo-cache/71b669784010aab29a70.png?v=1797510402579&from=source",Places & Spaces
+http://192.255.248.123:1905/proxy/xumo-99951350.m3u8
+#EXTINF:-1 group-title="Capital One" tvg-logo="http://192.255.248.123:1905/logo-cache/f887ea4e85f9a4a56841.png?v=1797510402579&from=source",Sweet Escapes
+http://192.255.248.123:1905/proxy/xumo-99951385.m3u8
+#EXTINF:-1 group-title="Capital One" tvg-logo="http://192.255.248.123:1905/logo-cache/ece04d0696f8f3b443c8.png?v=1797510402579&from=source",ITN’s CreatureVerse
+http://192.255.248.123:1905/proxy/xumo-99951593.m3u8
+#EXTINF:-1 group-title="Capital One" tvg-logo="http://192.255.248.123:1905/logo-cache/5ebc8451b69b5818a305.png?v=1797510402579&from=source",Great American RomComs
+http://192.255.248.123:1905/proxy/xumo-99951596.m3u8
+#EXTINF:-1 group-title="Capital One" tvg-logo="http://192.255.248.123:1905/logo-cache/e29b57cb994e32b942c0.png?v=1797510402579&from=source",Christmastown
+http://192.255.248.123:1905/proxy/xumo-99991337.m3u8
+#EXTINF:-1 group-title="Capital One" tvg-logo="http://192.255.248.123:1905/logo-cache/9c5792649ea673af049b.png?v=1797510402579&from=source",Hallmark Movies & More
+http://192.255.248.123:1905/proxy/xumo-99991709.m3u8
+#EXTINF:-1 group-title="日間電視" tvg-logo="http://192.255.248.123:1905/logo-cache/80c27ebaf17fdd93e3fd.png?v=1797510402579&from=source",Dr. Phil
+http://192.255.248.123:1905/proxy/xumo-99951370.m3u8
+#EXTINF:-1 group-title="日間電視" tvg-logo="http://192.255.248.123:1905/logo-cache/12499267e3f6a71d9204.png?v=1797510402579&from=source",Wendy Williams
+http://192.255.248.123:1905/proxy/xumo-99951433.m3u8
+#EXTINF:-1 group-title="日間電視" tvg-logo="http://192.255.248.123:1905/logo-cache/20ee3aa9cb6caa0ba3a5.png?v=1797510402579&from=source",The Bold and the Beautiful
+http://192.255.248.123:1905/proxy/xumo-99951476.m3u8
+#EXTINF:-1 group-title="日間電視" tvg-logo="http://192.255.248.123:1905/logo-cache/e4a8af617b81e1163a67.png?v=1797510402579&from=source",Lauren Lake’s Paternity Court
+http://192.255.248.123:1905/proxy/xumo-99951581.m3u8
+#EXTINF:-1 group-title="日間電視" tvg-logo="http://192.255.248.123:1905/logo-cache/290710a461fa933f618b.png?v=1797510402579&from=source",Judy Justice
+http://192.255.248.123:1905/proxy/xumo-99951615.m3u8
+#EXTINF:-1 group-title="日間電視" tvg-logo="http://192.255.248.123:1905/logo-cache/75ceb1bfb0c3de14736a.png?v=1797510402579&from=source",Divorce Court
+http://192.255.248.123:1905/proxy/xumo-99991346.m3u8
+#EXTINF:-1 group-title="日間電視" tvg-logo="http://192.255.248.123:1905/logo-cache/ce131d63a5f51e161d90.png?v=1797510402579&from=source",Nosey
+http://192.255.248.123:1905/proxy/xumo-99991366.m3u8
+#EXTINF:-1 group-title="日間電視" tvg-logo="http://192.255.248.123:1905/logo-cache/866e1c15d64d6776f83f.png?v=1797510402579&from=source",Confess by Nosey
+http://192.255.248.123:1905/proxy/xumo-99991388.m3u8
+#EXTINF:-1 group-title="流行文化" tvg-logo="http://192.255.248.123:1905/logo-cache/f04777ce81fcf4591c31.png?v=1797510402579&from=source",Urban TV + Movies by TV One
+http://192.255.248.123:1905/proxy/xumo-99951379.m3u8
+#EXTINF:-1 group-title="流行文化" tvg-logo="http://192.255.248.123:1905/logo-cache/2d5c2af504f0df271914.png?v=1797510402579&from=source",The Graham Norton Show
+http://192.255.248.123:1905/proxy/xumo-99951450.m3u8
+#EXTINF:-1 group-title="流行文化" tvg-logo="http://192.255.248.123:1905/logo-cache/8d734d755ab65d2976c7.png?v=1797510402579&from=source",Vice Entertainment
+http://192.255.248.123:1905/proxy/xumo-99951453.m3u8
+#EXTINF:-1 group-title="流行文化" tvg-logo="http://192.255.248.123:1905/logo-cache/c2f9a93548d079fe3089.png?v=1797510402579&from=source",Revry
+http://192.255.248.123:1905/proxy/xumo-99991296.m3u8
+#EXTINF:-1 group-title="流行文化" tvg-logo="http://192.255.248.123:1905/logo-cache/3a103623530279a250dc.png?v=1797510402579&from=source",ET
+http://192.255.248.123:1905/proxy/xumo-99991670.m3u8
+#EXTINF:-1 group-title="家庭電影" tvg-logo="http://192.255.248.123:1905/logo-cache/9b736fd2414814fcc89c.png?v=1797510402579&from=source",SparkTV: Light & Love
+http://192.255.248.123:1905/proxy/xumo-99951528.m3u8
+#EXTINF:-1 group-title="家庭電影" tvg-logo="http://192.255.248.123:1905/logo-cache/247e8f6b42565c96f061.png?v=1797510402579&from=source",Dove Channel
+http://192.255.248.123:1905/proxy/xumo-99991333.m3u8
 
 #EXTINF:-1 group-title="文旅" tvg-logo="http://192.255.248.123:1905/logo-cache/bd87ff5446d5a5428a78.webp?v=1797448645482&from=source",中华特产
 http://192.255.248.123:1905/959986618
