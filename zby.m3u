@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTM3U url-tvg="https://epg.zsdc.eu.org/t.xml.gz,https://epg.pw/xmltv/epg_CN.xml.gz,http://192.255.248.123:8767/hsj_epg.xml" x-tvg-url="https://epg.zsdc.eu.org/t.xml.gz,http://192.255.248.123:8767/hsj_epg.xml"
+
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="📺央视频道",CCTV-1
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="📺央视频道",CCTV-1
@@ -9,6 +11,8 @@ http://204.12.221.218:8181/3m1080p/cctv1.m3u8
 http://74.91.26.218:82/live/cctv1hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="📺央视频道",CCTV-1
 http://198.204.228.26/live/cctv1hd.m3u8
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1 综合" tvg-logo="http://192.255.248.123:8767/logos/cctv1.png" group-title="📺央视频道" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-1 综合
+http://192.255.248.123:8767/cctv1.m3u8
 #EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-2.png" group-title="📺央视频道",CCTV-2
 http://204.12.221.218:8181/3m1080p/cctv2.m3u8
 #EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-2.png" group-title="📺央视频道",CCTV-2
@@ -19,6 +23,8 @@ http://198.204.228.26/live/cctv2hd.m3u8
 http://192.151.150.154/live/cctv2hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-2.png" group-title="📺央视频道",CCTV-2
 http://107.150.60.122/live/cctv2hd.m3u8
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2 财经" tvg-logo="http://192.255.248.123:8767/logos/cctv2.png" group-title="📺央视频道" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-2 财经
+http://192.255.248.123:8767/cctv2.m3u8
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-3.png" group-title="📺央视频道",CCTV-3
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-3.png" group-title="📺央视频道",CCTV-3
@@ -29,6 +35,8 @@ http://74.91.26.218:82/live/cctv3hd.m3u8
 http://112.30.73.119:229/tsfile/live/0003_2.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-3.png" group-title="📺央视频道",CCTV-3
 http://69.30.245.50/live/cctv3.m3u8
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV-3 综艺" tvg-logo="http://192.255.248.123:8767/logos/cctv3.png" group-title="📺央视频道" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-3 综艺
+http://192.255.248.123:8767/cctv3.m3u8
 #EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-4.png" group-title="📺央视频道",CCTV-4
 http://74.91.26.218:82/live/cctv4hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-4.png" group-title="📺央视频道",CCTV-4
@@ -39,6 +47,8 @@ http://207.56.13.146:81/cdnlive/cctv4.m3u8
 http://173.208.212.130:8181/1080p/cctv4.m3u8
 #EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-4.png" group-title="📺央视频道",CCTV-4
 http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4 中文国际" tvg-logo="http://192.255.248.123:8767/logos/cctv4.png" group-title="📺央视频道" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-4 中文国际
+http://192.255.248.123:8767/cctv4.m3u8
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5.png" group-title="📺央视频道",CCTV-5
 http://107.150.60.122/live/cctv5hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5.png" group-title="📺央视频道",CCTV-5
@@ -49,6 +59,8 @@ http://112.30.73.119:9901/tsfile/live/0005_2.m3u8?key=txiptv&playlive=0&authid=0
 http://173.208.212.130:8181/720p/cctv5.m3u8
 #EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5.png" group-title="📺央视频道",CCTV-5
 http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5 体育" tvg-logo="http://192.255.248.123:8767/logos/cctv5.png" group-title="📺央视频道" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-5 体育
+http://192.255.248.123:8767/cctv5.m3u8
 #EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5+.png" group-title="📺央视频道",CCTV-5+
 http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5+.png" group-title="📺央视频道",CCTV-5+
@@ -57,6 +69,8 @@ http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 http://120.76.248.139/live/bfgd/4200000246.m3u8
 #EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" tvg-logo="https://i.imgur.com/OK8mdJV.png" group-title="📺央视频道",CCTV-5+
 https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV-5+ 体育赛事" tvg-logo="http://192.255.248.123:8767/logos/cctv5p.png" group-title="📺央视频道" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-5+ 体育赛事
+http://192.255.248.123:8767/cctv5p.m3u8
 #EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-6.png" group-title="📺央视频道",CCTV-6
 http://69.30.245.50/live/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-6.png" group-title="📺央视频道",CCTV-6
@@ -67,6 +81,8 @@ http://74.91.26.218:82/live/cctv6hd.m3u8
 http://198.204.228.26/live/cctv6hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-6.png" group-title="📺央视频道",CCTV-6
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6 电影" tvg-logo="http://192.255.248.123:8767/logos/cctv6.png" group-title="📺央视频道" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-6 电影
+http://192.255.248.123:8767/cctv6.m3u8
 #EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://i.imgur.com/CKcPMQC.png" group-title="📺央视频道",CCTV-7
 http://74.91.26.218:82/live/cctv7hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-7.png" group-title="📺央视频道",CCTV-7
@@ -77,6 +93,8 @@ http://207.56.13.146:81/cdnlive/cctv7.m3u8
 http://69.30.245.50/live/cctv7.m3u8
 #EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-7.png" group-title="📺央视频道",CCTV-7
 http://107.150.60.122/live/cctv7hd.m3u8
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV-7 国防军事" tvg-logo="http://192.255.248.123:8767/logos/cctv7.png" group-title="📺央视频道" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-7 国防军事
+http://192.255.248.123:8767/cctv7.m3u8
 #EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-8.png" group-title="📺央视频道",CCTV-8
 http://bztv.tvbus.cc:8081/cdnlive/cctv8.m3u8
 #EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-8.png" group-title="📺央视频道",CCTV-8
@@ -87,6 +105,8 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
 http://74.91.26.218:82/live/cctv8hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-8.png" group-title="📺央视频道",CCTV-8
 http://207.56.13.146:81/cdnlive/cctv8.m3u8
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV-8 电视剧" tvg-logo="http://192.255.248.123:8767/logos/cctv8.png" group-title="📺央视频道" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-8 电视剧
+http://192.255.248.123:8767/cctv8.m3u8
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-9.png" group-title="📺央视频道",CCTV-9
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-9.png" group-title="📺央视频道",CCTV-9
@@ -97,6 +117,8 @@ http://74.91.26.218:82/live/cctv9hd.m3u8
 http://192.151.150.154/live/cctv9hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-9.png" group-title="📺央视频道",CCTV-9
 http://198.204.228.26/live/cctv9hd.m3u8
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV-9 纪录" tvg-logo="http://192.255.248.123:8767/logos/cctv9.png" group-title="📺央视频道" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-9 纪录
+http://192.255.248.123:8767/cctv9.m3u8
 #EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-10.png" group-title="📺央视频道",CCTV-10
 http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://i.imgur.com/sSSO7UD.png" group-title="📺央视频道",CCTV-10
@@ -107,6 +129,8 @@ http://204.12.221.218:8181/3m1080p/cctv10.m3u8
 http://bztv.tvbus.cc:8081/cdnlive/cctv10.m3u8
 #EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-10.png" group-title="📺央视频道",CCTV-10
 http://69.30.245.50/live/cctv10.m3u8
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV-10 科教" tvg-logo="http://192.255.248.123:8767/logos/cctv10.png" group-title="📺央视频道" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-10 科教
+http://192.255.248.123:8767/cctv10.m3u8
 #EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-11.png" group-title="📺央视频道",CCTV-11
 http://74.91.26.218:82/live/cctv11hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-11.png" group-title="📺央视频道",CCTV-11
@@ -117,6 +141,8 @@ http://198.204.228.26/live/cctv11hd.m3u8
 http://204.12.221.218:8181/3m1080p/cctv11.m3u8
 #EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-11.png" group-title="📺央视频道",CCTV-11
 http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV-11 戏曲" tvg-logo="http://192.255.248.123:8767/logos/cctv11.png" group-title="📺央视频道",CCTV-11 戏曲
+http://192.255.248.123:8767/cctv11.m3u8
 #EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-12.png" group-title="📺央视频道",CCTV-12
 http://107.150.60.122/live/cctv12hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-12.png" group-title="📺央视频道",CCTV-12
@@ -127,6 +153,8 @@ http://74.91.26.218:82/live/cctv12hd.m3u8
 http://204.12.221.218:8181/3m1080p/cctv12.m3u8
 #EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-12.png" group-title="📺央视频道",CCTV-12
 http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV-12 社会与法" tvg-logo="http://192.255.248.123:8767/logos/cctv12.png" group-title="📺央视频道",CCTV-12 社会与法
+http://192.255.248.123:8767/cctv12.m3u8
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-13.png" group-title="📺央视频道",CCTV-13
 http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-13.png" group-title="📺央视频道",CCTV-13
@@ -137,6 +165,40 @@ http://74.91.26.218:82/live/cctv13hd.m3u8
 http://120.76.248.139/live/bfgd/4200000067.m3u8
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-13.png" group-title="📺央视频道",CCTV-13
 http://bztv.tvbus.cc:8081/cdnlive/cctv13.m3u8
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13 新闻" tvg-logo="http://192.255.248.123:8767/logos/cctv13.png" group-title="📺央视频道" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-13 新闻
+http://192.255.248.123:8767/cctv13.m3u8
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV-14 少儿" tvg-logo="http://192.255.248.123:8767/logos/cctv14.png" group-title="📺央视频道",CCTV-14 少儿
+http://192.255.248.123:8767/cctv14.m3u8
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV-15 音乐" tvg-logo="http://192.255.248.123:8767/logos/cctv15.png" group-title="📺央视频道",CCTV-15 音乐
+http://192.255.248.123:8767/cctv15.m3u8
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV-16 奥林匹克" tvg-logo="http://192.255.248.123:8767/logos/cctv16.png" group-title="📺央视频道",CCTV-16 奥林匹克
+http://192.255.248.123:8767/cctv16.m3u8
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV-16 4K" tvg-logo="http://192.255.248.123:8767/logos/cctv164k.png" group-title="📺央视频道",CCTV-16 4K
+http://192.255.248.123:8767/cctv164k.m3u8
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV-17 农业农村" tvg-logo="http://192.255.248.123:8767/logos/cctv17.png" group-title="📺央视频道",CCTV-17 农业农村
+http://192.255.248.123:8767/cctv17.m3u8
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV-4K 超高清" tvg-logo="http://192.255.248.123:8767/logos/cctv4k.png" group-title="📺央视频道",CCTV-4K 超高清
+http://192.255.248.123:8767/cctv4k.m3u8
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K 超高清" tvg-logo="http://192.255.248.123:8767/logos/cctv8k.png" group-title="📺央视频道" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-8K 超高清
+http://192.255.248.123:8767/cctv8k.m3u8
+#EXTINF:-1 tvg-id="CGTN英语" tvg-name="CGTN" tvg-logo="http://192.255.248.123:8767/logos/cgtn.png" group-title="📺央视频道" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN
+http://192.255.248.123:8767/cgtn.m3u8
+#EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN 法语" tvg-logo="http://192.255.248.123:8767/logos/cgtnfr.png" group-title="📺央视频道" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN 法语
+http://192.255.248.123:8767/cgtnfr.m3u8
+#EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN 俄语" tvg-logo="http://192.255.248.123:8767/logos/cgtnru.png" group-title="📺央视频道" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN 俄语
+http://192.255.248.123:8767/cgtnru.m3u8
+#EXTINF:-1 tvg-id="CGTN阿语" tvg-name="CGTN 阿拉伯语" tvg-logo="http://192.255.248.123:8767/logos/cgtnar.png" group-title="📺央视频道" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN 阿拉伯语
+http://192.255.248.123:8767/cgtnar.m3u8
+#EXTINF:-1 tvg-id="CGTN西语" tvg-name="CGTN 西班牙语" tvg-logo="http://192.255.248.123:8767/logos/cgtnes.png" group-title="📺央视频道" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN 西班牙语
+http://192.255.248.123:8767/cgtnes.m3u8
+#EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN 纪录" tvg-logo="http://192.255.248.123:8767/logos/cgtndoc.png" group-title="📺央视频道" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN 纪录
+http://192.255.248.123:8767/cgtndoc.m3u8
+#EXTINF:-1 tvg-id="CCTV风云剧场" tvg-name="CCTV 风云剧场" tvg-logo="http://192.255.248.123:8767/logos/cctvfyjc.png" group-title="📺央视频道",CCTV 风云剧场
+http://192.255.248.123:8767/cctvfyjc.m3u8
+#EXTINF:-1 tvg-id="CCTV第一剧场" tvg-name="CCTV 第一剧场" tvg-logo="http://192.255.248.123:8767/logos/cctvdyjc.png" group-title="📺央视频道",CCTV 第一剧场
+http://192.255.248.123:8767/cctvdyjc.m3u8
+#EXTINF:-1 tvg-id="CCTV怀旧剧场" tvg-name="CCTV 怀旧剧场" tvg-logo="http://192.255.248.123:8767/logos/cctvhjjc.png" group-title="📺央视频道",CCTV 怀旧剧场
+http://192.255.248.123:8767/cctvhjjc.m3u8
 #EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="📺央视频道",CCTV-14
 http://198.204.228.26/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="📺央视频道",CCTV-14
@@ -1761,6 +1823,973 @@ https://sci-fi-rakuten-tv-uk.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b
 https://thriller-rakuten-tv-uk.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6482/12886224-4a4c-4671-9894-f33d4197ac53/4.m3u8
 #EXTINF:-1 group-title="影视" tvg-logo="http://192.255.248.123:1905/logo-cache/9abe2200485040ee814e.png?v=1797448645482&from=source",Family
 https://family-rakuten-tv-uk.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6203/0426b7a3-6dd5-4a24-ac4c-22227a2b2f9d/4.m3u8
+
+#EXTINF:-1 tvg-id="hk_410378" tvg-name="凤凰中文台" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_f34e0b2412.png" group-title="香港",凤凰中文台
+http://192.255.248.123:8767/hsj_f34e0b2412.m3u8
+#EXTINF:-1 tvg-id="hk_410355" tvg-name="凤凰资讯台" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_13d12a33bb.png" group-title="香港",凤凰资讯台
+http://192.255.248.123:8767/hsj_13d12a33bb.m3u8
+#EXTINF:-1 tvg-id="hsj_4b060875a1" tvg-name="凤凰香港台" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_4b060875a1.png" group-title="香港",凤凰香港台
+http://192.255.248.123:8767/hsj_4b060875a1.m3u8
+#EXTINF:-1 tvg-id="hk_368366" tvg-name="翡翠台" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_96b10b6128.png" group-title="香港",翡翠台
+http://192.255.248.123:8767/hsj_96b10b6128.m3u8
+#EXTINF:-1 tvg-id="hk_368369" tvg-name="明珠台" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_0d0c14121e.png" group-title="香港",明珠台
+http://192.255.248.123:8767/hsj_0d0c14121e.m3u8
+#EXTINF:-1 tvg-id="hk_368361" tvg-name="TVB Plus" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b5792d5bb8.png" group-title="香港",TVB Plus
+http://192.255.248.123:8767/hsj_b5792d5bb8.m3u8
+#EXTINF:-1 tvg-id="hk_368359" tvg-name="无线新闻台" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_d7928e2683.png" group-title="香港",无线新闻台
+http://192.255.248.123:8767/hsj_d7928e2683.m3u8
+#EXTINF:-1 tvg-id="hsj_3305f9063b" tvg-name="TVB 星河" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_3305f9063b.png" group-title="香港",TVB 星河
+http://192.255.248.123:8767/hsj_3305f9063b.m3u8
+#EXTINF:-1 tvg-id="hsj_8b9faa4894" tvg-name="华丽翡翠台" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_8b9faa4894.png" group-title="香港",华丽翡翠台
+http://192.255.248.123:8767/hsj_8b9faa4894.m3u8
+#EXTINF:-1 tvg-id="hsj_459bf8927d" tvg-name="HOY TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_459bf8927d.png" group-title="香港",HOY TV
+http://192.255.248.123:8767/hsj_459bf8927d.m3u8
+#EXTINF:-1 tvg-id="hk_368550" tvg-name="港台电视31" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_59cfd30b1c.png" group-title="香港",港台电视31
+http://192.255.248.123:8767/hsj_59cfd30b1c.m3u8
+#EXTINF:-1 tvg-id="hk_368551" tvg-name="港台电视32" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a056997dc4.png" group-title="香港",港台电视32
+http://192.255.248.123:8767/hsj_a056997dc4.m3u8
+#EXTINF:-1 tvg-id="hsj_1440849ca7" tvg-name="TVB娱乐新闻" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_1440849ca7.png" group-title="香港",TVB娱乐新闻
+http://192.255.248.123:8767/hsj_1440849ca7.m3u8
+#EXTINF:-1 tvg-id="hsj_27dc33a31d" tvg-name="美亚C+" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_27dc33a31d.png" group-title="香港",美亚C+
+http://192.255.248.123:8767/hsj_27dc33a31d.m3u8
+#EXTINF:-1 tvg-id="hsj_737b842bc9" tvg-name="HOY78" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_737b842bc9.png" group-title="香港",HOY78
+http://192.255.248.123:8767/hsj_737b842bc9.m3u8
+#EXTINF:-1 tvg-id="120" tvg-name="翡翠台4K" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_d0ec2126c7.png" group-title="香港",翡翠台4K
+http://192.255.248.123:8767/hsj_d0ec2126c7.m3u8
+#EXTINF:-1 tvg-id="hsj_313262a244" tvg-name="翡翠台北美版" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_313262a244.png" group-title="香港",翡翠台北美版
+http://192.255.248.123:8767/hsj_313262a244.m3u8
+#EXTINF:-1 tvg-id="hsj_b8ce4954eb" tvg-name="亚洲武侠" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b8ce4954eb.png" group-title="香港",亚洲武侠
+http://192.255.248.123:8767/hsj_b8ce4954eb.m3u8
+#EXTINF:-1 tvg-id="hsj_8251fbecdc" tvg-name="TVB 奖门人" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_8251fbecdc.png" group-title="香港",TVB 奖门人
+http://192.255.248.123:8767/hsj_8251fbecdc.m3u8
+#EXTINF:-1 tvg-id="hsj_84eb803291" tvg-name="TVB剧场" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_84eb803291.png" group-title="香港",TVB剧场
+http://192.255.248.123:8767/hsj_84eb803291.m3u8
+#EXTINF:-1 tvg-id="hsj_53b3107923" tvg-name="NOW星影粤" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_53b3107923.png" group-title="香港",NOW星影粤
+http://192.255.248.123:8767/hsj_53b3107923.m3u8
+#EXTINF:-1 tvg-id="hsj_7cb09a4451" tvg-name="TVB亚洲剧集" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_7cb09a4451.png" group-title="香港",TVB亚洲剧集
+http://192.255.248.123:8767/hsj_7cb09a4451.m3u8
+#EXTINF:-1 tvg-id="hsj_fa5261fb7f" tvg-name="TVB 粤语片" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_fa5261fb7f.png" group-title="香港",TVB 粤语片
+http://192.255.248.123:8767/hsj_fa5261fb7f.m3u8
+#EXTINF:-1 tvg-id="hsj_4325c0b864" tvg-name="TVB 北京" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_4325c0b864.png" group-title="香港",TVB 北京
+http://192.255.248.123:8767/hsj_4325c0b864.m3u8
+#EXTINF:-1 tvg-id="hsj_326d45fc99" tvg-name="TVB 华语剧" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_326d45fc99.png" group-title="香港",TVB 华语剧
+http://192.255.248.123:8767/hsj_326d45fc99.m3u8
+#EXTINF:-1 tvg-id="hsj_f455fc9b3f" tvg-name="TVBE" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_f455fc9b3f.png" group-title="香港",TVBE
+http://192.255.248.123:8767/hsj_f455fc9b3f.m3u8
+#EXTINF:-1 tvg-id="hsj_30cfaf11ce" tvg-name="TVB戏曲" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_30cfaf11ce.png" group-title="香港",TVB戏曲
+http://192.255.248.123:8767/hsj_30cfaf11ce.m3u8
+#EXTINF:-1 tvg-id="hsj_ed6c48629c" tvg-name="TVB识叹" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_ed6c48629c.png" group-title="香港",TVB识叹
+http://192.255.248.123:8767/hsj_ed6c48629c.m3u8
+#EXTINF:-1 tvg-id="hsj_e0d41e829c" tvg-name="TVB识食" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_e0d41e829c.png" group-title="香港",TVB识食
+http://192.255.248.123:8767/hsj_e0d41e829c.m3u8
+#EXTINF:-1 tvg-id="hsj_9b23ce9a93" tvg-name="有线18" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_9b23ce9a93.png" group-title="香港",有线18
+http://192.255.248.123:8767/hsj_9b23ce9a93.m3u8
+#EXTINF:-1 tvg-id="hk_368358" tvg-name="黄金翡翠台" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_7ae753d150.png" group-title="香港",黄金翡翠台
+http://192.255.248.123:8767/hsj_7ae753d150.m3u8
+#EXTINF:-1 tvg-id="cn_582306" tvg-name="澳视澳门" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_98f33d7b45.png" group-title="澳门",澳视澳门
+http://192.255.248.123:8767/hsj_98f33d7b45.m3u8
+#EXTINF:-1 tvg-id="cn_582304" tvg-name="澳视卫星" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_179b59e509.png" group-title="澳门",澳视卫星
+http://192.255.248.123:8767/hsj_179b59e509.m3u8
+#EXTINF:-1 tvg-id="hsj_185c3674af" tvg-name="澳门卫视" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_185c3674af.png" group-title="澳门",澳门卫视
+http://192.255.248.123:8767/hsj_185c3674af.m3u8
+#EXTINF:-1 tvg-id="hsj_35749af154" tvg-name="澳门综艺" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_35749af154.png" group-title="澳门",澳门综艺
+http://192.255.248.123:8767/hsj_35749af154.m3u8
+#EXTINF:-1 tvg-id="1762" tvg-name="龙华电影" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_8070a37e93.png" group-title="台湾",龙华电影
+http://192.255.248.123:8767/hsj_8070a37e93.m3u8
+#EXTINF:-1 tvg-id="hsj_e8f74ae614" tvg-name="中天新闻" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_e8f74ae614.png" group-title="台湾",中天新闻
+http://192.255.248.123:8767/hsj_e8f74ae614.m3u8
+#EXTINF:-1 tvg-id="tw_456539" tvg-name="中天娱乐" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_c0127555be.png" group-title="台湾",中天娱乐
+http://192.255.248.123:8767/hsj_c0127555be.m3u8
+#EXTINF:-1 tvg-id="tw_370176" tvg-name="中视新闻" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_9e7c2dc77e.png" group-title="台湾",中视新闻
+http://192.255.248.123:8767/hsj_9e7c2dc77e.m3u8
+#EXTINF:-1 tvg-id="tw_370144" tvg-name="三立综合" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_d15a246abd.png" group-title="台湾",三立综合
+http://192.255.248.123:8767/hsj_d15a246abd.m3u8
+#EXTINF:-1 tvg-id="tw_456530" tvg-name="三立都会" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_cbeb50cb85.png" group-title="台湾",三立都会
+http://192.255.248.123:8767/hsj_cbeb50cb85.m3u8
+#EXTINF:-1 tvg-id="1840" tvg-name="三立戏剧" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_2b310253b8.png" group-title="台湾",三立戏剧
+http://192.255.248.123:8767/hsj_2b310253b8.m3u8
+#EXTINF:-1 tvg-id="tw_370179" tvg-name="寰宇新闻" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_1472faa819.png" group-title="台湾",寰宇新闻
+http://192.255.248.123:8767/hsj_1472faa819.m3u8
+#EXTINF:-1 tvg-id="tw_456551" tvg-name="年代新闻" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_c2e958be83.png" group-title="台湾",年代新闻
+http://192.255.248.123:8767/hsj_c2e958be83.m3u8
+#EXTINF:-1 tvg-id="tw_370170" tvg-name="东森新闻" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_4d4da516d8.png" group-title="台湾",东森新闻
+http://192.255.248.123:8767/hsj_4d4da516d8.m3u8
+#EXTINF:-1 tvg-id="1497" tvg-name="东森财经" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_65e20267c6.png" group-title="台湾",东森财经
+http://192.255.248.123:8767/hsj_65e20267c6.m3u8
+#EXTINF:-1 tvg-id="tw_456564" tvg-name="东森电影" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_2de0b40b16.png" group-title="台湾",东森电影
+http://192.255.248.123:8767/hsj_2de0b40b16.m3u8
+#EXTINF:-1 tvg-id="tw_456568" tvg-name="东森洋片" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_d08ae4d174.png" group-title="台湾",东森洋片
+http://192.255.248.123:8767/hsj_d08ae4d174.m3u8
+#EXTINF:-1 tvg-id="tw_456541" tvg-name="东森戏剧" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_9b48b59a84.png" group-title="台湾",东森戏剧
+http://192.255.248.123:8767/hsj_9b48b59a84.m3u8
+#EXTINF:-1 tvg-id="tw_370138" tvg-name="民视台湾" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_c771bf5cca.png" group-title="台湾",民视台湾
+http://192.255.248.123:8767/hsj_c771bf5cca.m3u8
+#EXTINF:-1 tvg-id="tw_370185" tvg-name="民视综艺" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b0f9d4ae3a.png" group-title="台湾",民视综艺
+http://192.255.248.123:8767/hsj_b0f9d4ae3a.m3u8
+#EXTINF:-1 tvg-id="tw_370227" tvg-name="民视影剧" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_fc7a3a5c52.png" group-title="台湾",民视影剧
+http://192.255.248.123:8767/hsj_fc7a3a5c52.m3u8
+#EXTINF:-1 tvg-id="1820" tvg-name="纬来精采" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_07c8d5e566.png" group-title="台湾",纬来精采
+http://192.255.248.123:8767/hsj_07c8d5e566.m3u8
+#EXTINF:-1 tvg-id="tw_456622" tvg-name="大立电视台" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_3873d79b5e.png" group-title="台湾",大立电视台
+http://192.255.248.123:8767/hsj_3873d79b5e.m3u8
+#EXTINF:-1 tvg-id="tw_456556" tvg-name="TVBS新闻" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_8763eeeff7.png" group-title="台湾",TVBS新闻
+http://192.255.248.123:8767/hsj_8763eeeff7.m3u8
+#EXTINF:-1 tvg-id="tw_456543" tvg-name="TVBS欢乐" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_920328b11d.png" group-title="台湾",TVBS欢乐
+http://192.255.248.123:8767/hsj_920328b11d.m3u8
+#EXTINF:-1 tvg-id="tw_456542" tvg-name="八大戏剧" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6d78ae03d5.png" group-title="台湾",八大戏剧
+http://192.255.248.123:8767/hsj_6d78ae03d5.m3u8
+#EXTINF:-1 tvg-id="1764" tvg-name="龙华经典" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_862ec7d7c1.png" group-title="台湾",龙华经典
+http://192.255.248.123:8767/hsj_862ec7d7c1.m3u8
+#EXTINF:-1 tvg-id="hsj_df405a3355" tvg-name="龙华卡通" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_df405a3355.png" group-title="台湾",龙华卡通
+http://192.255.248.123:8767/hsj_df405a3355.m3u8
+#EXTINF:-1 tvg-id="1760" tvg-name="龙华偶像" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_0f07ad5bee.png" group-title="台湾",龙华偶像
+http://192.255.248.123:8767/hsj_0f07ad5bee.m3u8
+#EXTINF:-1 tvg-id="1761" tvg-name="龙华戏剧" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_ba8d522321.png" group-title="台湾",龙华戏剧
+http://192.255.248.123:8767/hsj_ba8d522321.m3u8
+#EXTINF:-1 tvg-id="tw_370242" tvg-name="靖天电影" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_161340cade.png" group-title="台湾",靖天电影
+http://192.255.248.123:8767/hsj_161340cade.m3u8
+#EXTINF:-1 tvg-id="tw_456557" tvg-name="TVBS" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_680a73522c.png" group-title="台湾",TVBS
+http://192.255.248.123:8767/hsj_680a73522c.m3u8
+#EXTINF:-1 tvg-id="tw_370148" tvg-name="TVBS精采" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_e77596bb7a.png" group-title="台湾",TVBS精采
+http://192.255.248.123:8767/hsj_e77596bb7a.m3u8
+#EXTINF:-1 tvg-id="tw_370141" tvg-name="中视" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_34c523c239.png" group-title="台湾",中视
+http://192.255.248.123:8767/hsj_34c523c239.m3u8
+#EXTINF:-1 tvg-id="tw_456601" tvg-name="八大娱乐" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_3126b9e1a8.png" group-title="台湾",八大娱乐
+http://192.255.248.123:8767/hsj_3126b9e1a8.m3u8
+#EXTINF:-1 tvg-id="tw_456528" tvg-name="八大综合" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_291c25d97d.png" group-title="台湾",八大综合
+http://192.255.248.123:8767/hsj_291c25d97d.m3u8
+#EXTINF:-1 tvg-id="1454" tvg-name="公视" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_f960270ebd.png" group-title="台湾",公视
+http://192.255.248.123:8767/hsj_f960270ebd.m3u8
+#EXTINF:-1 tvg-id="tw_370143" tvg-name="华视" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_06025329f8.png" group-title="台湾",华视
+http://192.255.248.123:8767/hsj_06025329f8.m3u8
+#EXTINF:-1 tvg-id="tw_456646" tvg-name="台视财经" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6f95ce2908.png" group-title="台湾",台视财经
+http://192.255.248.123:8767/hsj_6f95ce2908.m3u8
+#EXTINF:-1 tvg-id="tw_370139" tvg-name="民视" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_2fc69d0b1a.png" group-title="台湾",民视
+http://192.255.248.123:8767/hsj_2fc69d0b1a.m3u8
+#EXTINF:-1 tvg-id="tw_370214" tvg-name="民视旅游" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b96936a3fa.png" group-title="台湾",民视旅游
+http://192.255.248.123:8767/hsj_b96936a3fa.m3u8
+#EXTINF:-1 tvg-id="1824" tvg-name="爱尔达影剧" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_4853b4952e.png" group-title="台湾",爱尔达影剧
+http://192.255.248.123:8767/hsj_4853b4952e.m3u8
+#EXTINF:-1 tvg-id="hsj_d9c57f3abd" tvg-name="TVBS精彩" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_d9c57f3abd.png" group-title="台湾",TVBS精彩
+http://192.255.248.123:8767/hsj_d9c57f3abd.m3u8
+#EXTINF:-1 tvg-id="hsj_919a48c45b" tvg-name="三立iNEWS" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_919a48c45b.png" group-title="台湾",三立iNEWS
+http://192.255.248.123:8767/hsj_919a48c45b.m3u8
+#EXTINF:-1 tvg-id="tw_456536" tvg-name="中天综合" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_1598d1e482.png" group-title="台湾",中天综合
+http://192.255.248.123:8767/hsj_1598d1e482.m3u8
+#EXTINF:-1 tvg-id="hsj_09a8286e10" tvg-name="中视精彩" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_09a8286e10.png" group-title="台湾",中视精彩
+http://192.255.248.123:8767/hsj_09a8286e10.m3u8
+#EXTINF:-1 tvg-id="tw_456647" tvg-name="台视综合" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_e07ab0eb2f.png" group-title="台湾",台视综合
+http://192.255.248.123:8767/hsj_e07ab0eb2f.m3u8
+#EXTINF:-1 tvg-id="tw_456538" tvg-name="年代MUCH" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_73f3ea7470.png" group-title="台湾",年代MUCH
+http://192.255.248.123:8767/hsj_73f3ea7470.m3u8
+#EXTINF:-1 tvg-id="hsj_827d8aad14" tvg-name="爱尔达日华" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_827d8aad14.png" group-title="台湾",爱尔达日华
+http://192.255.248.123:8767/hsj_827d8aad14.m3u8
+#EXTINF:-1 tvg-id="1838" tvg-name="爱尔达综合" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6a0b6da810.png" group-title="台湾",爱尔达综合
+http://192.255.248.123:8767/hsj_6a0b6da810.m3u8
+#EXTINF:-1 tvg-id="tw_456526" tvg-name="纬来综合" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_ce2257638a.png" group-title="台湾",纬来综合
+http://192.255.248.123:8767/hsj_ce2257638a.m3u8
+#EXTINF:-1 tvg-id="tw_456572" tvg-name="纬来育乐" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_1a38fbf206.png" group-title="台湾",纬来育乐
+http://192.255.248.123:8767/hsj_1a38fbf206.m3u8
+#EXTINF:-1 tvg-id="1811" tvg-name="靖天国际" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_867b9d4e93.png" group-title="台湾",靖天国际
+http://192.255.248.123:8767/hsj_867b9d4e93.m3u8
+#EXTINF:-1 tvg-id="hsj_d393b2de3c" tvg-name="靖天娱乐" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_d393b2de3c.png" group-title="台湾",靖天娱乐
+http://192.255.248.123:8767/hsj_d393b2de3c.m3u8
+#EXTINF:-1 tvg-id="tw_370150" tvg-name="靖天综合" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_2156a4c1ba.png" group-title="台湾",靖天综合
+http://192.255.248.123:8767/hsj_2156a4c1ba.m3u8
+#EXTINF:-1 tvg-id="tw_456590" tvg-name="非凡商业" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6c1757737a.png" group-title="台湾",非凡商业
+http://192.255.248.123:8767/hsj_6c1757737a.m3u8
+#EXTINF:-1 tvg-id="hsj_43fc22aadb" tvg-name="AMC电影台" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_43fc22aadb.png" group-title="美国",AMC电影台
+http://192.255.248.123:8767/hsj_43fc22aadb.m3u8
+#EXTINF:-1 tvg-id="1446" tvg-name="CNN" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a3f2846136.png" group-title="美国",CNN
+http://192.255.248.123:8767/hsj_a3f2846136.m3u8
+#EXTINF:-1 tvg-id="hsj_1add7c6f17" tvg-name="NBC News Now" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_1add7c6f17.png" group-title="美国",NBC News Now
+http://192.255.248.123:8767/hsj_1add7c6f17.m3u8
+#EXTINF:-1 tvg-id="hsj_a2153e02db" tvg-name="Bloomberg Asia" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a2153e02db.png" group-title="美国",Bloomberg Asia
+http://192.255.248.123:8767/hsj_a2153e02db.m3u8
+#EXTINF:-1 tvg-id="us_464863" tvg-name="Newsmax" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a63f6b5eae.png" group-title="美国",Newsmax
+http://192.255.248.123:8767/hsj_a63f6b5eae.m3u8
+#EXTINF:-1 tvg-id="us_465354" tvg-name="ION" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_4814656091.png" group-title="美国",ION
+http://192.255.248.123:8767/hsj_4814656091.m3u8
+#EXTINF:-1 tvg-id="hsj_71509c3382" tvg-name="Citytv News" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_71509c3382.png" group-title="美国",Citytv News
+http://192.255.248.123:8767/hsj_71509c3382.m3u8
+#EXTINF:-1 tvg-id="hsj_add3fe269f" tvg-name="CP 24" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_add3fe269f.png" group-title="美国",CP 24
+http://192.255.248.123:8767/hsj_add3fe269f.m3u8
+#EXTINF:-1 tvg-id="hsj_dcd018fc0d" tvg-name="Bloomberg 2K" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_dcd018fc0d.png" group-title="美国",Bloomberg 2K
+http://192.255.248.123:8767/hsj_dcd018fc0d.m3u8
+#EXTINF:-1 tvg-id="1561" tvg-name="Bloomberg 4k" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_253de0d380.png" group-title="美国",Bloomberg 4k
+http://192.255.248.123:8767/hsj_253de0d380.m3u8
+#EXTINF:-1 tvg-id="hsj_fe96ef44e7" tvg-name="OAN NEWS" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_fe96ef44e7.png" group-title="美国",OAN NEWS
+http://192.255.248.123:8767/hsj_fe96ef44e7.m3u8
+#EXTINF:-1 tvg-id="us_464766" tvg-name="fox-Business" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_f0b7d8c84a.png" group-title="美国",fox-Business
+http://192.255.248.123:8767/hsj_f0b7d8c84a.m3u8
+#EXTINF:-1 tvg-id="hsj_c50e4f6c92" tvg-name="FOX NEW" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_c50e4f6c92.png" group-title="美国",FOX NEW
+http://192.255.248.123:8767/hsj_c50e4f6c92.m3u8
+#EXTINF:-1 tvg-id="us_465372" tvg-name="FOX NEWS" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_5f7155fc0e.png" group-title="美国",FOX NEWS
+http://192.255.248.123:8767/hsj_5f7155fc0e.m3u8
+#EXTINF:-1 tvg-id="hsj_6d6b13bef1" tvg-name="FOX NEWS NOW" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6d6b13bef1.png" group-title="美国",FOX NEWS NOW
+http://192.255.248.123:8767/hsj_6d6b13bef1.m3u8
+#EXTINF:-1 tvg-id="hsj_0ab89f9ff6" tvg-name="FOX 5" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_0ab89f9ff6.png" group-title="美国",FOX 5
+http://192.255.248.123:8767/hsj_0ab89f9ff6.m3u8
+#EXTINF:-1 tvg-id="hsj_4310e1df56" tvg-name="Fox Weather" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_4310e1df56.png" group-title="美国",Fox Weather
+http://192.255.248.123:8767/hsj_4310e1df56.m3u8
+#EXTINF:-1 tvg-id="us_465282" tvg-name="CNBC WORLD HD" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_67f9a27552.png" group-title="美国",CNBC WORLD HD
+http://192.255.248.123:8767/hsj_67f9a27552.m3u8
+#EXTINF:-1 tvg-id="us_464791" tvg-name="CNBC hd" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a8ee0ad150.png" group-title="美国",CNBC hd
+http://192.255.248.123:8767/hsj_a8ee0ad150.m3u8
+#EXTINF:-1 tvg-id="hsj_d84545f42c" tvg-name="cnbc asia" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_d84545f42c.png" group-title="美国",cnbc asia
+http://192.255.248.123:8767/hsj_d84545f42c.m3u8
+#EXTINF:-1 tvg-id="hsj_88fec95bb5" tvg-name="CNBC-e" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_88fec95bb5.png" group-title="美国",CNBC-e
+http://192.255.248.123:8767/hsj_88fec95bb5.m3u8
+#EXTINF:-1 tvg-id="hsj_44ed0aa385" tvg-name="NBC HD" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_44ed0aa385.png" group-title="美国",NBC HD
+http://192.255.248.123:8767/hsj_44ed0aa385.m3u8
+#EXTINF:-1 tvg-id="us_465087" tvg-name="MSNBC HD" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_5a7824e65e.png" group-title="美国",MSNBC HD
+http://192.255.248.123:8767/hsj_5a7824e65e.m3u8
+#EXTINF:-1 tvg-id="hsj_5d02fea90b" tvg-name="NBC NOW" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_5d02fea90b.png" group-title="美国",NBC NOW
+http://192.255.248.123:8767/hsj_5d02fea90b.m3u8
+#EXTINF:-1 tvg-id="hsj_760aa05617" tvg-name="NBC 26" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_760aa05617.png" group-title="美国",NBC 26
+http://192.255.248.123:8767/hsj_760aa05617.m3u8
+#EXTINF:-1 tvg-id="hsj_655446f7d6" tvg-name="CNN FAST" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_655446f7d6.png" group-title="美国",CNN FAST
+http://192.255.248.123:8767/hsj_655446f7d6.m3u8
+#EXTINF:-1 tvg-id="hsj_2fdbdc34f1" tvg-name="CNN H" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_2fdbdc34f1.png" group-title="美国",CNN H
+http://192.255.248.123:8767/hsj_2fdbdc34f1.m3u8
+#EXTINF:-1 tvg-id="hsj_0c7a8a5e50" tvg-name="CNN MONEY" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_0c7a8a5e50.png" group-title="美国",CNN MONEY
+http://192.255.248.123:8767/hsj_0c7a8a5e50.m3u8
+#EXTINF:-1 tvg-id="hsj_b36ace3134" tvg-name="CNN internationl" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b36ace3134.png" group-title="美国",CNN internationl
+http://192.255.248.123:8767/hsj_b36ace3134.m3u8
+#EXTINF:-1 tvg-id="us_464871" tvg-name="CNN EN ESPAÑOL" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_5cf16dc777.png" group-title="美国",CNN EN ESPAÑOL
+http://192.255.248.123:8767/hsj_5cf16dc777.m3u8
+#EXTINF:-1 tvg-id="1507" tvg-name="AXN" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_4d6900cda3.png" group-title="美国",AXN
+http://192.255.248.123:8767/hsj_4d6900cda3.m3u8
+#EXTINF:-1 tvg-id="1511" tvg-name="CineMax" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_ea60ee5817.png" group-title="美国",CineMax
+http://192.255.248.123:8767/hsj_ea60ee5817.m3u8
+#EXTINF:-1 tvg-id="hsj_7d6a5cd87f" tvg-name="abc news" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_7d6a5cd87f.png" group-title="美国",abc news
+http://192.255.248.123:8767/hsj_7d6a5cd87f.m3u8
+#EXTINF:-1 tvg-id="us_464974" tvg-name="NationalGeographic" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_57faf3a24e.png" group-title="美国",NationalGeographic
+http://192.255.248.123:8767/hsj_57faf3a24e.m3u8
+#EXTINF:-1 tvg-id="us_465253" tvg-name="AnimalPlanet" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_8bb230101c.png" group-title="美国",AnimalPlanet
+http://192.255.248.123:8767/hsj_8bb230101c.m3u8
+#EXTINF:-1 tvg-id="us_465044" tvg-name="HLN" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_66292b2a89.png" group-title="美国",HLN
+http://192.255.248.123:8767/hsj_66292b2a89.m3u8
+#EXTINF:-1 tvg-id="gb_9547" tvg-name="NAT_GEO_WILD" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_bc9bfeddbb.png" group-title="美国",NAT_GEO_WILD
+http://192.255.248.123:8767/hsj_bc9bfeddbb.m3u8
+#EXTINF:-1 tvg-id="hsj_e7697858d5" tvg-name="WE TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_e7697858d5.png" group-title="美国",WE TV
+http://192.255.248.123:8767/hsj_e7697858d5.m3u8
+#EXTINF:-1 tvg-id="1461" tvg-name="TLC" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a3fc1b9c6c.png" group-title="美国",TLC
+http://192.255.248.123:8767/hsj_a3fc1b9c6c.m3u8
+#EXTINF:-1 tvg-id="hsj_2386f8dac0" tvg-name="TLC East" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_2386f8dac0.png" group-title="美国",TLC East
+http://192.255.248.123:8767/hsj_2386f8dac0.m3u8
+#EXTINF:-1 tvg-id="hsj_ca512e74ee" tvg-name="HGTV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_ca512e74ee.png" group-title="美国",HGTV
+http://192.255.248.123:8767/hsj_ca512e74ee.m3u8
+#EXTINF:-1 tvg-id="1579" tvg-name="FOOD_NETWORK" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_28c8cfa8c2.png" group-title="美国",FOOD_NETWORK
+http://192.255.248.123:8767/hsj_28c8cfa8c2.m3u8
+#EXTINF:-1 tvg-id="311" tvg-name="outdoor channel" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_2815523193.png" group-title="美国",outdoor channel
+http://192.255.248.123:8767/hsj_2815523193.m3u8
+#EXTINF:-1 tvg-id="us_465114" tvg-name="TNT" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_9c84089187.png" group-title="美国",TNT
+http://192.255.248.123:8767/hsj_9c84089187.m3u8
+#EXTINF:-1 tvg-id="us_464895" tvg-name="American Heroes Channel" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_3b12d18f8c.png" group-title="美国",American Heroes Channel
+http://192.255.248.123:8767/hsj_3b12d18f8c.m3u8
+#EXTINF:-1 tvg-id="us_464932" tvg-name="Destination America" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_e5df1f7924.png" group-title="美国",Destination America
+http://192.255.248.123:8767/hsj_e5df1f7924.m3u8
+#EXTINF:-1 tvg-id="hsj_c08cf199d7" tvg-name="Investigation Discovery East" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_c08cf199d7.png" group-title="美国",Investigation Discovery East
+http://192.255.248.123:8767/hsj_c08cf199d7.m3u8
+#EXTINF:-1 tvg-id="hsj_6e6a95e89e" tvg-name="Discovery Science" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6e6a95e89e.png" group-title="美国",Discovery Science
+http://192.255.248.123:8767/hsj_6e6a95e89e.m3u8
+#EXTINF:-1 tvg-id="hsj_3f31ccc375" tvg-name="National Geographic Wild East" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_3f31ccc375.png" group-title="美国",National Geographic Wild East
+http://192.255.248.123:8767/hsj_3f31ccc375.m3u8
+#EXTINF:-1 tvg-id="hsj_0d46c8c4ec" tvg-name="OWN East" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_0d46c8c4ec.png" group-title="美国",OWN East
+http://192.255.248.123:8767/hsj_0d46c8c4ec.m3u8
+#EXTINF:-1 tvg-id="hsj_b23cfc4430" tvg-name="SHOWTIME_FAMILY" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b23cfc4430.png" group-title="美国",SHOWTIME_FAMILY
+http://192.255.248.123:8767/hsj_b23cfc4430.m3u8
+#EXTINF:-1 tvg-id="hsj_a055624d7a" tvg-name="AMC Absolute Reality" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a055624d7a.png" group-title="美国",AMC Absolute Reality
+http://192.255.248.123:8767/hsj_a055624d7a.m3u8
+#EXTINF:-1 tvg-id="hsj_1acde0f540" tvg-name="AWE" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_1acde0f540.png" group-title="美国",AWE
+http://192.255.248.123:8767/hsj_1acde0f540.m3u8
+#EXTINF:-1 tvg-id="hsj_95f2f80be0" tvg-name="AWE Encore" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_95f2f80be0.png" group-title="美国",AWE Encore
+http://192.255.248.123:8767/hsj_95f2f80be0.m3u8
+#EXTINF:-1 tvg-id="us_464945" tvg-name="CinemaxHits" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_9d32dda606.png" group-title="美国",CinemaxHits
+http://192.255.248.123:8767/hsj_9d32dda606.m3u8
+#EXTINF:-1 tvg-id="us_480607" tvg-name="CinemaxClassics" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_f90be2223b.png" group-title="美国",CinemaxClassics
+http://192.255.248.123:8767/hsj_f90be2223b.m3u8
+#EXTINF:-1 tvg-id="us_465167" tvg-name="HallmarkMystery" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_92accbc2b4.png" group-title="美国",HallmarkMystery
+http://192.255.248.123:8767/hsj_92accbc2b4.m3u8
+#EXTINF:-1 tvg-id="us_465053" tvg-name="Syfy" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_91793a10b4.png" group-title="美国",Syfy
+http://192.255.248.123:8767/hsj_91793a10b4.m3u8
+#EXTINF:-1 tvg-id="us_464882" tvg-name="ParamountNetwork" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_90ee5b639f.png" group-title="美国",ParamountNetwork
+http://192.255.248.123:8767/hsj_90ee5b639f.m3u8
+#EXTINF:-1 tvg-id="hsj_881b62d491" tvg-name="AMCThrillers" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_881b62d491.png" group-title="美国",AMCThrillers
+http://192.255.248.123:8767/hsj_881b62d491.m3u8
+#EXTINF:-1 tvg-id="us_465226" tvg-name="CourtTV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_fb64836d75.png" group-title="美国",CourtTV
+http://192.255.248.123:8767/hsj_fb64836d75.m3u8
+#EXTINF:-1 tvg-id="us_465211" tvg-name="CookingChannel" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_171ad1aae8.png" group-title="美国",CookingChannel
+http://192.255.248.123:8767/hsj_171ad1aae8.m3u8
+#EXTINF:-1 tvg-id="hsj_b8754d783e" tvg-name="HSN" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b8754d783e.png" group-title="美国",HSN
+http://192.255.248.123:8767/hsj_b8754d783e.m3u8
+#EXTINF:-1 tvg-id="1536" tvg-name="MTV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_8846c26df7.png" group-title="美国",MTV
+http://192.255.248.123:8767/hsj_8846c26df7.m3u8
+#EXTINF:-1 tvg-id="us_465105" tvg-name="Fuse" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_e6589fd88a.png" group-title="美国",Fuse
+http://192.255.248.123:8767/hsj_e6589fd88a.m3u8
+#EXTINF:-1 tvg-id="us_464972" tvg-name="ViceTV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_26f92ad6a3.png" group-title="美国",ViceTV
+http://192.255.248.123:8767/hsj_26f92ad6a3.m3u8
+#EXTINF:-1 tvg-id="us_465206" tvg-name="VH1" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_c236d46fcf.png" group-title="美国",VH1
+http://192.255.248.123:8767/hsj_c236d46fcf.m3u8
+#EXTINF:-1 tvg-id="hsj_d4a231e9fe" tvg-name="XITEChristianHits" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_d4a231e9fe.png" group-title="美国",XITEChristianHits
+http://192.255.248.123:8767/hsj_d4a231e9fe.m3u8
+#EXTINF:-1 tvg-id="hsj_bec543cb21" tvg-name="XITERockxMetal" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_bec543cb21.png" group-title="美国",XITERockxMetal
+http://192.255.248.123:8767/hsj_bec543cb21.m3u8
+#EXTINF:-1 tvg-id="hsj_3418ab26f8" tvg-name="XITEReggaeVibes" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_3418ab26f8.png" group-title="美国",XITEReggaeVibes
+http://192.255.248.123:8767/hsj_3418ab26f8.m3u8
+#EXTINF:-1 tvg-id="hsj_e0dbac2654" tvg-name="XITESiempreLatino" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_e0dbac2654.png" group-title="美国",XITESiempreLatino
+http://192.255.248.123:8767/hsj_e0dbac2654.m3u8
+#EXTINF:-1 tvg-id="hsj_d25d2e6c4a" tvg-name="PBS TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_d25d2e6c4a.png" group-title="美国",PBS TV
+http://192.255.248.123:8767/hsj_d25d2e6c4a.m3u8
+#EXTINF:-1 tvg-id="hsj_dd0edaac7a" tvg-name="PBS MPT" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_dd0edaac7a.png" group-title="美国",PBS MPT
+http://192.255.248.123:8767/hsj_dd0edaac7a.m3u8
+#EXTINF:-1 tvg-id="hsj_b1e6df4a0e" tvg-name="CBS NEWS" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b1e6df4a0e.png" group-title="美国",CBS NEWS
+http://192.255.248.123:8767/hsj_b1e6df4a0e.m3u8
+#EXTINF:-1 tvg-id="hsj_8a931bd8ee" tvg-name="CBS News National" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_8a931bd8ee.png" group-title="美国",CBS News National
+http://192.255.248.123:8767/hsj_8a931bd8ee.m3u8
+#EXTINF:-1 tvg-id="hsj_c1d3bd7721" tvg-name="MTV news HD" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_c1d3bd7721.png" group-title="美国",MTV news HD
+http://192.255.248.123:8767/hsj_c1d3bd7721.m3u8
+#EXTINF:-1 tvg-id="hsj_6a335dbe3d" tvg-name="BETO TV LIFESTYLE ENGLISH" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6a335dbe3d.png" group-title="美国",BETO TV LIFESTYLE ENGLISH
+http://192.255.248.123:8767/hsj_6a335dbe3d.m3u8
+#EXTINF:-1 tvg-id="310" tvg-name="Trace Sports" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_c3467ef735.png" group-title="英国",Trace Sports
+http://192.255.248.123:8767/hsj_c3467ef735.m3u8
+#EXTINF:-1 tvg-id="us_464746" tvg-name="BBC NEWS" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_7602b7e508.png" group-title="英国",BBC NEWS
+http://192.255.248.123:8767/hsj_7602b7e508.m3u8
+#EXTINF:-1 tvg-id="1609" tvg-name="BBC EARTH" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_04c9d57658.png" group-title="英国",BBC EARTH
+http://192.255.248.123:8767/hsj_04c9d57658.m3u8
+#EXTINF:-1 tvg-id="hsj_343982420d" tvg-name="BritBoxMysteriesUK" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_343982420d.png" group-title="英国",BritBoxMysteriesUK
+http://192.255.248.123:8767/hsj_343982420d.m3u8
+#EXTINF:-1 tvg-id="hsj_05559e0114" tvg-name="SonyOneActionHITSUK" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_05559e0114.png" group-title="英国",SonyOneActionHITSUK
+http://192.255.248.123:8767/hsj_05559e0114.m3u8
+#EXTINF:-1 tvg-id="hsj_b091a91fc8" tvg-name="SonyOneComedyHITSUK" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b091a91fc8.png" group-title="英国",SonyOneComedyHITSUK
+http://192.255.248.123:8767/hsj_b091a91fc8.m3u8
+#EXTINF:-1 tvg-id="hsj_efee2ce3a4" tvg-name="SonyOneComedyTVUK" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_efee2ce3a4.png" group-title="英国",SonyOneComedyTVUK
+http://192.255.248.123:8767/hsj_efee2ce3a4.m3u8
+#EXTINF:-1 tvg-id="hsj_1b5c543353" tvg-name="SonyOneThrillerTVUK" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_1b5c543353.png" group-title="英国",SonyOneThrillerTVUK
+http://192.255.248.123:8767/hsj_1b5c543353.m3u8
+#EXTINF:-1 tvg-id="hsj_3a6b192cc1" tvg-name="SonyOneFAVESUK" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_3a6b192cc1.png" group-title="英国",SonyOneFAVESUK
+http://192.255.248.123:8767/hsj_3a6b192cc1.m3u8
+#EXTINF:-1 tvg-id="hsj_a2c5988a77" tvg-name="TraceUrbanUK" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a2c5988a77.png" group-title="英国",TraceUrbanUK
+http://192.255.248.123:8767/hsj_a2c5988a77.m3u8
+#EXTINF:-1 tvg-id="hsj_d0b2f3e5c5" tvg-name="Reuters" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_d0b2f3e5c5.png" group-title="英国",Reuters
+http://192.255.248.123:8767/hsj_d0b2f3e5c5.m3u8
+#EXTINF:-1 tvg-id="hsj_0b6cd4ccff" tvg-name="BBCNewsInternational" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_0b6cd4ccff.png" group-title="英国",BBCNewsInternational
+http://192.255.248.123:8767/hsj_0b6cd4ccff.m3u8
+#EXTINF:-1 tvg-id="hsj_c58cdc0155" tvg-name="ITV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_c58cdc0155.png" group-title="英国",ITV
+http://192.255.248.123:8767/hsj_c58cdc0155.m3u8
+#EXTINF:-1 tvg-id="hsj_8507fabb0f" tvg-name="NTV CANADA" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_8507fabb0f.png" group-title="日本",NTV CANADA
+http://192.255.248.123:8767/hsj_8507fabb0f.m3u8
+#EXTINF:-1 tvg-id="hsj_57a10dccfd" tvg-name="韩国电影1" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_57a10dccfd.png" group-title="韩国",韩国电影1
+http://192.255.248.123:8767/hsj_57a10dccfd.m3u8
+#EXTINF:-1 tvg-id="hsj_8b0f8bb154" tvg-name="韩国电影2" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_8b0f8bb154.png" group-title="韩国",韩国电影2
+http://192.255.248.123:8767/hsj_8b0f8bb154.m3u8
+#EXTINF:-1 tvg-id="1562" tvg-name="Arirang" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_cf4558e07a.png" group-title="韩国",Arirang
+http://192.255.248.123:8767/hsj_cf4558e07a.m3u8
+#EXTINF:-1 tvg-id="hsj_187b53c7ec" tvg-name="TVN poland" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_187b53c7ec.png" group-title="韩国",TVN poland
+http://192.255.248.123:8767/hsj_187b53c7ec.m3u8
+#EXTINF:-1 tvg-id="hsj_6bd6c20932" tvg-name="ASTRO AOD" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6bd6c20932.png" group-title="东南亚",ASTRO AOD
+http://192.255.248.123:8767/hsj_6bd6c20932.m3u8
+#EXTINF:-1 tvg-id="hsj_3d47f5a390" tvg-name="八度空间" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_3d47f5a390.png" group-title="东南亚",八度空间
+http://192.255.248.123:8767/hsj_3d47f5a390.m3u8
+#EXTINF:-1 tvg-id="sg_513286" tvg-name="CH5" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b3f45455b4.png" group-title="东南亚",CH5
+http://192.255.248.123:8767/hsj_b3f45455b4.m3u8
+#EXTINF:-1 tvg-id="sg_513276" tvg-name="CH8" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_5f442bf23e.png" group-title="东南亚",CH8
+http://192.255.248.123:8767/hsj_5f442bf23e.m3u8
+#EXTINF:-1 tvg-id="267" tvg-name="天映经典" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_2170986fc9.png" group-title="东南亚",天映经典
+http://192.255.248.123:8767/hsj_2170986fc9.m3u8
+#EXTINF:-1 tvg-id="sg_492874" tvg-name="CNA" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_edd2066fc2.png" group-title="东南亚",CNA
+http://192.255.248.123:8767/hsj_edd2066fc2.m3u8
+#EXTINF:-1 tvg-id="hsj_9618abcb44" tvg-name="CNA亚洲新闻" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_9618abcb44.png" group-title="东南亚",CNA亚洲新闻
+http://192.255.248.123:8767/hsj_9618abcb44.m3u8
+#EXTINF:-1 tvg-id="hsj_c6c3200e63" tvg-name="TVK1" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_c6c3200e63.png" group-title="东南亚",TVK1
+http://192.255.248.123:8767/hsj_c6c3200e63.m3u8
+#EXTINF:-1 tvg-id="hsj_c55b7ad8bb" tvg-name="TVK2" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_c55b7ad8bb.png" group-title="东南亚",TVK2
+http://192.255.248.123:8767/hsj_c55b7ad8bb.m3u8
+#EXTINF:-1 tvg-id="hsj_f3ab194991" tvg-name="SEATV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_f3ab194991.png" group-title="东南亚",SEATV
+http://192.255.248.123:8767/hsj_f3ab194991.m3u8
+#EXTINF:-1 tvg-id="hsj_680150a850" tvg-name="NETLINK TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_680150a850.png" group-title="东南亚",NETLINK TV
+http://192.255.248.123:8767/hsj_680150a850.m3u8
+#EXTINF:-1 tvg-id="hsj_2824453b78" tvg-name="ASTV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_2824453b78.png" group-title="东南亚",ASTV
+http://192.255.248.123:8767/hsj_2824453b78.m3u8
+#EXTINF:-1 tvg-id="hsj_0329496472" tvg-name="3HD" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_0329496472.png" group-title="东南亚",3HD
+http://192.255.248.123:8767/hsj_0329496472.m3u8
+#EXTINF:-1 tvg-id="hsj_1d3a43519f" tvg-name="13 Siam Thai" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_1d3a43519f.png" group-title="东南亚",13 Siam Thai
+http://192.255.248.123:8767/hsj_1d3a43519f.m3u8
+#EXTINF:-1 tvg-id="hsj_6065d089ba" tvg-name="Baan Baan TV 73" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6065d089ba.png" group-title="东南亚",Baan Baan TV 73
+http://192.255.248.123:8767/hsj_6065d089ba.m3u8
+#EXTINF:-1 tvg-id="hsj_6e14701365" tvg-name="Boonniyom TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6e14701365.png" group-title="东南亚",Boonniyom TV
+http://192.255.248.123:8767/hsj_6e14701365.m3u8
+#EXTINF:-1 tvg-id="hsj_6324a04bd5" tvg-name="DLTV1" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6324a04bd5.png" group-title="东南亚",DLTV1
+http://192.255.248.123:8767/hsj_6324a04bd5.m3u8
+#EXTINF:-1 tvg-id="hsj_126003e20d" tvg-name="DLTV2" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_126003e20d.png" group-title="东南亚",DLTV2
+http://192.255.248.123:8767/hsj_126003e20d.m3u8
+#EXTINF:-1 tvg-id="hsj_b43e25b98e" tvg-name="DLTV3" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b43e25b98e.png" group-title="东南亚",DLTV3
+http://192.255.248.123:8767/hsj_b43e25b98e.m3u8
+#EXTINF:-1 tvg-id="hsj_67cbc2df89" tvg-name="DLTV4" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_67cbc2df89.png" group-title="东南亚",DLTV4
+http://192.255.248.123:8767/hsj_67cbc2df89.m3u8
+#EXTINF:-1 tvg-id="hsj_74d41f124c" tvg-name="DLTV5" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_74d41f124c.png" group-title="东南亚",DLTV5
+http://192.255.248.123:8767/hsj_74d41f124c.m3u8
+#EXTINF:-1 tvg-id="hsj_9fc68d0f8e" tvg-name="DLTV6" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_9fc68d0f8e.png" group-title="东南亚",DLTV6
+http://192.255.248.123:8767/hsj_9fc68d0f8e.m3u8
+#EXTINF:-1 tvg-id="hsj_07c80c62dd" tvg-name="DLTV7" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_07c80c62dd.png" group-title="东南亚",DLTV7
+http://192.255.248.123:8767/hsj_07c80c62dd.m3u8
+#EXTINF:-1 tvg-id="hsj_6bbc2b3c4c" tvg-name="DLTV8" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6bbc2b3c4c.png" group-title="东南亚",DLTV8
+http://192.255.248.123:8767/hsj_6bbc2b3c4c.m3u8
+#EXTINF:-1 tvg-id="hsj_18e6b90e65" tvg-name="DLTV9" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_18e6b90e65.png" group-title="东南亚",DLTV9
+http://192.255.248.123:8767/hsj_18e6b90e65.m3u8
+#EXTINF:-1 tvg-id="hsj_2824e84f7a" tvg-name="DLTV10" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_2824e84f7a.png" group-title="东南亚",DLTV10
+http://192.255.248.123:8767/hsj_2824e84f7a.m3u8
+#EXTINF:-1 tvg-id="hsj_f5bfff2a3d" tvg-name="DLTV11" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_f5bfff2a3d.png" group-title="东南亚",DLTV11
+http://192.255.248.123:8767/hsj_f5bfff2a3d.m3u8
+#EXTINF:-1 tvg-id="hsj_567d05c3a3" tvg-name="DLTV12" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_567d05c3a3.png" group-title="东南亚",DLTV12
+http://192.255.248.123:8767/hsj_567d05c3a3.m3u8
+#EXTINF:-1 tvg-id="hsj_d6a4a6bff9" tvg-name="DLTV13" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_d6a4a6bff9.png" group-title="东南亚",DLTV13
+http://192.255.248.123:8767/hsj_d6a4a6bff9.m3u8
+#EXTINF:-1 tvg-id="hsj_35623a6134" tvg-name="DLTV14" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_35623a6134.png" group-title="东南亚",DLTV14
+http://192.255.248.123:8767/hsj_35623a6134.m3u8
+#EXTINF:-1 tvg-id="hsj_9915b7b06d" tvg-name="DLTV15" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_9915b7b06d.png" group-title="东南亚",DLTV15
+http://192.255.248.123:8767/hsj_9915b7b06d.m3u8
+#EXTINF:-1 tvg-id="hsj_58996873db" tvg-name="HalalTV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_58996873db.png" group-title="东南亚",HalalTV
+http://192.255.248.123:8767/hsj_58996873db.m3u8
+#EXTINF:-1 tvg-id="vn_575740" tvg-name="Thái Nguyên TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_eb1c140b45.png" group-title="东南亚",Thái Nguyên TV
+http://192.255.248.123:8767/hsj_eb1c140b45.m3u8
+#EXTINF:-1 tvg-id="hsj_6f8340593f" tvg-name="TVB Vietnam" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6f8340593f.png" group-title="东南亚",TVB Vietnam
+http://192.255.248.123:8767/hsj_6f8340593f.m3u8
+#EXTINF:-1 tvg-id="vn_575849" tvg-name="SCTV11" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_3779a0e2e8.png" group-title="东南亚",SCTV11
+http://192.255.248.123:8767/hsj_3779a0e2e8.m3u8
+#EXTINF:-1 tvg-id="vn_575845" tvg-name="SCTV12" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_18b01e0636.png" group-title="东南亚",SCTV12
+http://192.255.248.123:8767/hsj_18b01e0636.m3u8
+#EXTINF:-1 tvg-id="vn_575758" tvg-name="SCTV13" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_99a2a33cd4.png" group-title="东南亚",SCTV13
+http://192.255.248.123:8767/hsj_99a2a33cd4.m3u8
+#EXTINF:-1 tvg-id="vn_575808" tvg-name="SCTV14" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_7c9f78bdd4.png" group-title="东南亚",SCTV14
+http://192.255.248.123:8767/hsj_7c9f78bdd4.m3u8
+#EXTINF:-1 tvg-id="hsj_f515b7cbd5" tvg-name="SCTV15" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_f515b7cbd5.png" group-title="东南亚",SCTV15
+http://192.255.248.123:8767/hsj_f515b7cbd5.m3u8
+#EXTINF:-1 tvg-id="vn_575730" tvg-name="SCTV16" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_4c9addfd1c.png" group-title="东南亚",SCTV16
+http://192.255.248.123:8767/hsj_4c9addfd1c.m3u8
+#EXTINF:-1 tvg-id="hsj_281cb5dddc" tvg-name="SCTV17" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_281cb5dddc.png" group-title="东南亚",SCTV17
+http://192.255.248.123:8767/hsj_281cb5dddc.m3u8
+#EXTINF:-1 tvg-id="vn_575787" tvg-name="SCTV18" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_441cc419b0.png" group-title="东南亚",SCTV18
+http://192.255.248.123:8767/hsj_441cc419b0.m3u8
+#EXTINF:-1 tvg-id="vn_588442" tvg-name="SCTV19" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_4ad308d1b0.png" group-title="东南亚",SCTV19
+http://192.255.248.123:8767/hsj_4ad308d1b0.m3u8
+#EXTINF:-1 tvg-id="hsj_53e4900d62" tvg-name="SCTV20" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_53e4900d62.png" group-title="东南亚",SCTV20
+http://192.255.248.123:8767/hsj_53e4900d62.m3u8
+#EXTINF:-1 tvg-id="vn_575856" tvg-name="Nghệ An TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_4c194aa9a2.png" group-title="东南亚",Nghệ An TV
+http://192.255.248.123:8767/hsj_4c194aa9a2.m3u8
+#EXTINF:-1 tvg-id="hsj_20e16e9f78" tvg-name="Dien Bien TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_20e16e9f78.png" group-title="东南亚",Dien Bien TV
+http://192.255.248.123:8767/hsj_20e16e9f78.m3u8
+#EXTINF:-1 tvg-id="vn_575742" tvg-name="Cần Thơ TV1" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b9867821be.png" group-title="东南亚",Cần Thơ TV1
+http://192.255.248.123:8767/hsj_b9867821be.m3u8
+#EXTINF:-1 tvg-id="vn_575773" tvg-name="Lào Cai TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_8d01771ca7.png" group-title="东南亚",Lào Cai TV
+http://192.255.248.123:8767/hsj_8d01771ca7.m3u8
+#EXTINF:-1 tvg-id="hsj_c3eb62adaa" tvg-name="Đắk Lắk TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_c3eb62adaa.png" group-title="东南亚",Đắk Lắk TV
+http://192.255.248.123:8767/hsj_c3eb62adaa.m3u8
+#EXTINF:-1 tvg-id="gb_9621" tvg-name="TRT World" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_3e38ccefa5.png" group-title="欧洲",TRT World
+http://192.255.248.123:8767/hsj_3e38ccefa5.m3u8
+#EXTINF:-1 tvg-id="ru_6580" tvg-name="RT News(英语国际)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_2cf76824fc.png" group-title="欧洲",RT News(英语国际)
+http://192.255.248.123:8767/hsj_2cf76824fc.m3u8
+#EXTINF:-1 tvg-id="hsj_049ef2dc28" tvg-name="RT Español(西语)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_049ef2dc28.png" group-title="欧洲",RT Español(西语)
+http://192.255.248.123:8767/hsj_049ef2dc28.m3u8
+#EXTINF:-1 tvg-id="hsj_a35dec833e" tvg-name="RT Français(法语)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a35dec833e.png" group-title="欧洲",RT Français(法语)
+http://192.255.248.123:8767/hsj_a35dec833e.m3u8
+#EXTINF:-1 tvg-id="hsj_4de9ce1b34" tvg-name="RT Arabic(阿语)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_4de9ce1b34.png" group-title="欧洲",RT Arabic(阿语)
+http://192.255.248.123:8767/hsj_4de9ce1b34.m3u8
+#EXTINF:-1 tvg-id="hsj_ff8a60c60e" tvg-name="RT DE(德语)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_ff8a60c60e.png" group-title="欧洲",RT DE(德语)
+http://192.255.248.123:8767/hsj_ff8a60c60e.m3u8
+#EXTINF:-1 tvg-id="hsj_4bb74ef489" tvg-name="RT Balkan (塞尔维亚语)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_4bb74ef489.png" group-title="欧洲",RT Balkan (塞尔维亚语)
+http://192.255.248.123:8767/hsj_4bb74ef489.m3u8
+#EXTINF:-1 tvg-id="hsj_9c0bd0612d" tvg-name="RT Documentary(英语纪录)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_9c0bd0612d.png" group-title="欧洲",RT Documentary(英语纪录)
+http://192.255.248.123:8767/hsj_9c0bd0612d.m3u8
+#EXTINF:-1 tvg-id="hsj_50c161f50b" tvg-name="RT Doc-Русский(俄语纪录)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_50c161f50b.png" group-title="欧洲",RT Doc-Русский(俄语纪录)
+http://192.255.248.123:8767/hsj_50c161f50b.m3u8
+#EXTINF:-1 tvg-id="247" tvg-name="FRANCE 24(FR)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_ef30072a27.png" group-title="欧洲",FRANCE 24(FR)
+http://192.255.248.123:8767/hsj_ef30072a27.m3u8
+#EXTINF:-1 tvg-id="hsj_394c276dcc" tvg-name="FRANCE NEWS(EN)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_394c276dcc.png" group-title="欧洲",FRANCE NEWS(EN)
+http://192.255.248.123:8767/hsj_394c276dcc.m3u8
+#EXTINF:-1 tvg-id="1603" tvg-name="EURONEWS" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_5c30cd31b1.png" group-title="欧洲",EURONEWS
+http://192.255.248.123:8767/hsj_5c30cd31b1.m3u8
+#EXTINF:-1 tvg-id="hsj_1d016e776d" tvg-name="EURONEWS H" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_1d016e776d.png" group-title="欧洲",EURONEWS H
+http://192.255.248.123:8767/hsj_1d016e776d.m3u8
+#EXTINF:-1 tvg-id="244" tvg-name="DW Tv" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_fddf12d1a6.png" group-title="欧洲",DW Tv
+http://192.255.248.123:8767/hsj_fddf12d1a6.m3u8
+#EXTINF:-1 tvg-id="hsj_0d7f87a0b8" tvg-name="DW English" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_0d7f87a0b8.png" group-title="欧洲",DW English
+http://192.255.248.123:8767/hsj_0d7f87a0b8.m3u8
+#EXTINF:-1 tvg-id="hsj_04d9134b3a" tvg-name="DW ESPAÑOL" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_04d9134b3a.png" group-title="欧洲",DW ESPAÑOL
+http://192.255.248.123:8767/hsj_04d9134b3a.m3u8
+#EXTINF:-1 tvg-id="us_464794" tvg-name="Rai News 24" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_30b9c20930.png" group-title="欧洲",Rai News 24
+http://192.255.248.123:8767/hsj_30b9c20930.m3u8
+#EXTINF:-1 tvg-id="hsj_f8ab3e6e64" tvg-name="FashionTVFR" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_f8ab3e6e64.png" group-title="欧洲",FashionTVFR
+http://192.255.248.123:8767/hsj_f8ab3e6e64.m3u8
+#EXTINF:-1 tvg-id="ru_392316" tvg-name="DELUXEMUSICDE" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b4cd2b7bb1.png" group-title="欧洲",DELUXEMUSICDE
+http://192.255.248.123:8767/hsj_b4cd2b7bb1.m3u8
+#EXTINF:-1 tvg-id="hsj_fd9646a3bd" tvg-name="DELUXEDEUTSCHPOPDE" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_fd9646a3bd.png" group-title="欧洲",DELUXEDEUTSCHPOPDE
+http://192.255.248.123:8767/hsj_fd9646a3bd.m3u8
+#EXTINF:-1 tvg-id="ru_569651" tvg-name="DELUXELOUNGEDE" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_e74f867b77.png" group-title="欧洲",DELUXELOUNGEDE
+http://192.255.248.123:8767/hsj_e74f867b77.m3u8
+#EXTINF:-1 tvg-id="hsj_afd8f976f3" tvg-name="DELUXEWINTERTIMEDE" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_afd8f976f3.png" group-title="欧洲",DELUXEWINTERTIMEDE
+http://192.255.248.123:8767/hsj_afd8f976f3.m3u8
+#EXTINF:-1 tvg-id="hsj_b41b54bb06" tvg-name="DanceTVNL" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b41b54bb06.png" group-title="欧洲",DanceTVNL
+http://192.255.248.123:8767/hsj_b41b54bb06.m3u8
+#EXTINF:-1 tvg-id="hsj_e97e23f17d" tvg-name="DanceTVDeepHouseDistrictNL" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_e97e23f17d.png" group-title="欧洲",DanceTVDeepHouseDistrictNL
+http://192.255.248.123:8767/hsj_e97e23f17d.m3u8
+#EXTINF:-1 tvg-id="hsj_9173f043a5" tvg-name="FRESHDanceRU" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_9173f043a5.png" group-title="欧洲",FRESHDanceRU
+http://192.255.248.123:8767/hsj_9173f043a5.m3u8
+#EXTINF:-1 tvg-id="ru_5842" tvg-name="France24EnglishFR" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_0b1dd8e151.png" group-title="欧洲",France24EnglishFR
+http://192.255.248.123:8767/hsj_0b1dd8e151.m3u8
+#EXTINF:-1 tvg-id="hsj_56a46269b0" tvg-name="Rai 1" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_56a46269b0.png" group-title="欧洲",Rai 1
+http://192.255.248.123:8767/hsj_56a46269b0.m3u8
+#EXTINF:-1 tvg-id="hsj_4ab8aa3677" tvg-name="italia 2" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_4ab8aa3677.png" group-title="欧洲",italia 2
+http://192.255.248.123:8767/hsj_4ab8aa3677.m3u8
+#EXTINF:-1 tvg-id="hsj_2641754a4e" tvg-name="TeleArena" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_2641754a4e.png" group-title="欧洲",TeleArena
+http://192.255.248.123:8767/hsj_2641754a4e.m3u8
+#EXTINF:-1 tvg-id="hsj_b2c7462a99" tvg-name="TeleArena italia" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b2c7462a99.png" group-title="欧洲",TeleArena italia
+http://192.255.248.123:8767/hsj_b2c7462a99.m3u8
+#EXTINF:-1 tvg-id="hsj_881db85882" tvg-name="RETE TV italia" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_881db85882.png" group-title="欧洲",RETE TV italia
+http://192.255.248.123:8767/hsj_881db85882.m3u8
+#EXTINF:-1 tvg-id="hsj_b5b9923a17" tvg-name="Kiss Kiss Italia TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b5b9923a17.png" group-title="欧洲",Kiss Kiss Italia TV
+http://192.255.248.123:8767/hsj_b5b9923a17.m3u8
+#EXTINF:-1 tvg-id="hsj_13f624132d" tvg-name="Cusano Italia TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_13f624132d.png" group-title="欧洲",Cusano Italia TV
+http://192.255.248.123:8767/hsj_13f624132d.m3u8
+#EXTINF:-1 tvg-id="hsj_3e508ac5cf" tvg-name="RTV CANAL 57" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_3e508ac5cf.png" group-title="欧洲",RTV CANAL 57
+http://192.255.248.123:8767/hsj_3e508ac5cf.m3u8
+#EXTINF:-1 tvg-id="hsj_3d1cb02788" tvg-name="RTV CATOLICA CANAL 40" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_3d1cb02788.png" group-title="欧洲",RTV CATOLICA CANAL 40
+http://192.255.248.123:8767/hsj_3d1cb02788.m3u8
+#EXTINF:-1 tvg-id="hsj_3f8c7119f0" tvg-name="DW NEWS" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_3f8c7119f0.png" group-title="欧洲",DW NEWS
+http://192.255.248.123:8767/hsj_3f8c7119f0.m3u8
+#EXTINF:-1 tvg-id="hsj_6a5c57d18f" tvg-name="TVP poland" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6a5c57d18f.png" group-title="欧洲",TVP poland
+http://192.255.248.123:8767/hsj_6a5c57d18f.m3u8
+#EXTINF:-1 tvg-id="hsj_0da55ff6ad" tvg-name="TR:Trt 1 HD" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_0da55ff6ad.png" group-title="欧洲",TR:Trt 1 HD
+http://192.255.248.123:8767/hsj_0da55ff6ad.m3u8
+#EXTINF:-1 tvg-id="hsj_29c0bb55de" tvg-name="TR:Show TV HD" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_29c0bb55de.png" group-title="欧洲",TR:Show TV HD
+http://192.255.248.123:8767/hsj_29c0bb55de.m3u8
+#EXTINF:-1 tvg-id="hsj_fde0c0ed72" tvg-name="TR:Show TV HD B" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_fde0c0ed72.png" group-title="欧洲",TR:Show TV HD B
+http://192.255.248.123:8767/hsj_fde0c0ed72.m3u8
+#EXTINF:-1 tvg-id="hsj_e3a2ed8a17" tvg-name="TR:Star HD" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_e3a2ed8a17.png" group-title="欧洲",TR:Star HD
+http://192.255.248.123:8767/hsj_e3a2ed8a17.m3u8
+#EXTINF:-1 tvg-id="hsj_a0d4d6756c" tvg-name="TR:Star HD B" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a0d4d6756c.png" group-title="欧洲",TR:Star HD B
+http://192.255.248.123:8767/hsj_a0d4d6756c.m3u8
+#EXTINF:-1 tvg-id="hsj_6f2e6f101d" tvg-name="TR:Tv 8 HD" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6f2e6f101d.png" group-title="欧洲",TR:Tv 8 HD
+http://192.255.248.123:8767/hsj_6f2e6f101d.m3u8
+#EXTINF:-1 tvg-id="hsj_ac0bf26511" tvg-name="TR:TV 8 Bu uk HD B" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_ac0bf26511.png" group-title="欧洲",TR:TV 8 Bu uk HD B
+http://192.255.248.123:8767/hsj_ac0bf26511.m3u8
+#EXTINF:-1 tvg-id="hsj_52aeb43dd6" tvg-name="TR:a2 HD" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_52aeb43dd6.png" group-title="欧洲",TR:a2 HD
+http://192.255.248.123:8767/hsj_52aeb43dd6.m3u8
+#EXTINF:-1 tvg-id="hsj_ea2549b29c" tvg-name="TR:Teve 2 HD" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_ea2549b29c.png" group-title="欧洲",TR:Teve 2 HD
+http://192.255.248.123:8767/hsj_ea2549b29c.m3u8
+#EXTINF:-1 tvg-id="hsj_8db94d79d9" tvg-name="HALK TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_8db94d79d9.png" group-title="欧洲",HALK TV
+http://192.255.248.123:8767/hsj_8db94d79d9.m3u8
+#EXTINF:-1 tvg-id="1580" tvg-name="NTV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_64c7e0add5.png" group-title="欧洲",NTV
+http://192.255.248.123:8767/hsj_64c7e0add5.m3u8
+#EXTINF:-1 tvg-id="hsj_7852eeb1b8" tvg-name="HABER TRK" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_7852eeb1b8.png" group-title="欧洲",HABER TRK
+http://192.255.248.123:8767/hsj_7852eeb1b8.m3u8
+#EXTINF:-1 tvg-id="1561" tvg-name="BLOOMBERG" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_5d49caf49c.png" group-title="欧洲",BLOOMBERG
+http://192.255.248.123:8767/hsj_5d49caf49c.m3u8
+#EXTINF:-1 tvg-id="ru_444099" tvg-name="A HABER" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_f2cd44adf9.png" group-title="欧洲",A HABER
+http://192.255.248.123:8767/hsj_f2cd44adf9.m3u8
+#EXTINF:-1 tvg-id="ru_580962" tvg-name="TRT HABER" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_35090eab6d.png" group-title="欧洲",TRT HABER
+http://192.255.248.123:8767/hsj_35090eab6d.m3u8
+#EXTINF:-1 tvg-id="hsj_7799bc25e8" tvg-name="CNN USA" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_7799bc25e8.png" group-title="欧洲",CNN USA
+http://192.255.248.123:8767/hsj_7799bc25e8.m3u8
+#EXTINF:-1 tvg-id="1807" tvg-name="Al Jazeera" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_da32786325.png" group-title="欧洲",Al Jazeera
+http://192.255.248.123:8767/hsj_da32786325.m3u8
+#EXTINF:-1 tvg-id="ru_444112" tvg-name="TRT 1a" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_7576c5c983.png" group-title="欧洲",TRT 1a
+http://192.255.248.123:8767/hsj_7576c5c983.m3u8
+#EXTINF:-1 tvg-id="ru_444112" tvg-name="TRT 1b" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_320d0b6205.png" group-title="欧洲",TRT 1b
+http://192.255.248.123:8767/hsj_320d0b6205.m3u8
+#EXTINF:-1 tvg-id="ru_444112" tvg-name="TRT 1c (backup)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_d59828aa9b.png" group-title="欧洲",TRT 1c (backup)
+http://192.255.248.123:8767/hsj_d59828aa9b.m3u8
+#EXTINF:-1 tvg-id="ru_444112" tvg-name="TRT 1e (backup)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6f9f89b877.png" group-title="欧洲",TRT 1e (backup)
+http://192.255.248.123:8767/hsj_6f9f89b877.m3u8
+#EXTINF:-1 tvg-id="ru_444112" tvg-name="TRT 1f (backup)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_e23f6dff70.png" group-title="欧洲",TRT 1f (backup)
+http://192.255.248.123:8767/hsj_e23f6dff70.m3u8
+#EXTINF:-1 tvg-id="hsj_414288a485" tvg-name="MELTEM TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_414288a485.png" group-title="欧洲",MELTEM TV
+http://192.255.248.123:8767/hsj_414288a485.m3u8
+#EXTINF:-1 tvg-id="hsj_db1d33df24" tvg-name="HABER GLOBAL" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_db1d33df24.png" group-title="欧洲",HABER GLOBAL
+http://192.255.248.123:8767/hsj_db1d33df24.m3u8
+#EXTINF:-1 tvg-id="hsj_b1ee4d3a85" tvg-name="MK TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b1ee4d3a85.png" group-title="欧洲",MK TV
+http://192.255.248.123:8767/hsj_b1ee4d3a85.m3u8
+#EXTINF:-1 tvg-id="hsj_d129501a26" tvg-name="TV 5" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_d129501a26.png" group-title="欧洲",TV 5
+http://192.255.248.123:8767/hsj_d129501a26.m3u8
+#EXTINF:-1 tvg-id="hsj_cb70811dc7" tvg-name="TELE 2 HABER" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_cb70811dc7.png" group-title="欧洲",TELE 2 HABER
+http://192.255.248.123:8767/hsj_cb70811dc7.m3u8
+#EXTINF:-1 tvg-id="hsj_ed3d455e7e" tvg-name="BLOOMBERG HT" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_ed3d455e7e.png" group-title="欧洲",BLOOMBERG HT
+http://192.255.248.123:8767/hsj_ed3d455e7e.m3u8
+#EXTINF:-1 tvg-id="hsj_35e21b4e1a" tvg-name="EKOL TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_35e21b4e1a.png" group-title="欧洲",EKOL TV
+http://192.255.248.123:8767/hsj_35e21b4e1a.m3u8
+#EXTINF:-1 tvg-id="hsj_b24cd810dd" tvg-name="FLASH HABER" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b24cd810dd.png" group-title="欧洲",FLASH HABER
+http://192.255.248.123:8767/hsj_b24cd810dd.m3u8
+#EXTINF:-1 tvg-id="hsj_ee7d49ee35" tvg-name="LKE" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_ee7d49ee35.png" group-title="欧洲",LKE
+http://192.255.248.123:8767/hsj_ee7d49ee35.m3u8
+#EXTINF:-1 tvg-id="hsj_9fce5bd7ac" tvg-name="FNANS TRK" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_9fce5bd7ac.png" group-title="欧洲",FNANS TRK
+http://192.255.248.123:8767/hsj_9fce5bd7ac.m3u8
+#EXTINF:-1 tvg-id="hsj_d366b8c82a" tvg-name="TBMM TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_d366b8c82a.png" group-title="欧洲",TBMM TV
+http://192.255.248.123:8767/hsj_d366b8c82a.m3u8
+#EXTINF:-1 tvg-id="hsj_a2e7454f39" tvg-name="DHA (feed 2)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a2e7454f39.png" group-title="欧洲",DHA (feed 2)
+http://192.255.248.123:8767/hsj_a2e7454f39.m3u8
+#EXTINF:-1 tvg-id="hsj_426dd83f65" tvg-name="TV 100 (backup)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_426dd83f65.png" group-title="欧洲",TV 100 (backup)
+http://192.255.248.123:8767/hsj_426dd83f65.m3u8
+#EXTINF:-1 tvg-id="hsj_25b5f2a167" tvg-name="BENG脺 T脺RK (backup)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_25b5f2a167.png" group-title="欧洲",BENG脺 T脺RK (backup)
+http://192.255.248.123:8767/hsj_25b5f2a167.m3u8
+#EXTINF:-1 tvg-id="hsj_a6dd64df0d" tvg-name="TGRT HABER (backup)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a6dd64df0d.png" group-title="欧洲",TGRT HABER (backup)
+http://192.255.248.123:8767/hsj_a6dd64df0d.m3u8
+#EXTINF:-1 tvg-id="ru_444112" tvg-name="TRT 1" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_639b0951fe.png" group-title="欧洲",TRT 1
+http://192.255.248.123:8767/hsj_639b0951fe.m3u8
+#EXTINF:-1 tvg-id="ru_444103" tvg-name="KANAL D" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_5a29ab6ca8.png" group-title="欧洲",KANAL D
+http://192.255.248.123:8767/hsj_5a29ab6ca8.m3u8
+#EXTINF:-1 tvg-id="de_76658" tvg-name="STAR" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a3fe8d3e1b.png" group-title="欧洲",STAR
+http://192.255.248.123:8767/hsj_a3fe8d3e1b.m3u8
+#EXTINF:-1 tvg-id="hsj_10ebf4df67" tvg-name="SHOW" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_10ebf4df67.png" group-title="欧洲",SHOW
+http://192.255.248.123:8767/hsj_10ebf4df67.m3u8
+#EXTINF:-1 tvg-id="hsj_7e169a23b6" tvg-name="TV8" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_7e169a23b6.png" group-title="欧洲",TV8
+http://192.255.248.123:8767/hsj_7e169a23b6.m3u8
+#EXTINF:-1 tvg-id="de_76810" tvg-name="ATV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_e25996bada.png" group-title="欧洲",ATV
+http://192.255.248.123:8767/hsj_e25996bada.m3u8
+#EXTINF:-1 tvg-id="ru_387767" tvg-name="KANAL 7" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_abb499269a.png" group-title="欧洲",KANAL 7
+http://192.255.248.123:8767/hsj_abb499269a.m3u8
+#EXTINF:-1 tvg-id="hsj_9557495966" tvg-name="BEYAZ TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_9557495966.png" group-title="欧洲",BEYAZ TV
+http://192.255.248.123:8767/hsj_9557495966.m3u8
+#EXTINF:-1 tvg-id="ru_387781" tvg-name="TEVE 2" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_29ead13820.png" group-title="欧洲",TEVE 2
+http://192.255.248.123:8767/hsj_29ead13820.m3u8
+#EXTINF:-1 tvg-id="fr_55797" tvg-name="SHOW MAX" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_064aef98fe.png" group-title="欧洲",SHOW MAX
+http://192.255.248.123:8767/hsj_064aef98fe.m3u8
+#EXTINF:-1 tvg-id="hsj_16e7e2d865" tvg-name="HT SPOR" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_16e7e2d865.png" group-title="欧洲",HT SPOR
+http://192.255.248.123:8767/hsj_16e7e2d865.m3u8
+#EXTINF:-1 tvg-id="ru_580954" tvg-name="A SPOR" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_582f2a6c47.png" group-title="欧洲",A SPOR
+http://192.255.248.123:8767/hsj_582f2a6c47.m3u8
+#EXTINF:-1 tvg-id="hsj_a7d6ef26a9" tvg-name="DREAM TRK" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a7d6ef26a9.png" group-title="欧洲",DREAM TRK
+http://192.255.248.123:8767/hsj_a7d6ef26a9.m3u8
+#EXTINF:-1 tvg-id="hsj_1720f3ee61" tvg-name="POWER TRK" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_1720f3ee61.png" group-title="欧洲",POWER TRK
+http://192.255.248.123:8767/hsj_1720f3ee61.m3u8
+#EXTINF:-1 tvg-id="hsj_60811568aa" tvg-name="POWER TRK TAPTAZE" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_60811568aa.png" group-title="欧洲",POWER TRK TAPTAZE
+http://192.255.248.123:8767/hsj_60811568aa.m3u8
+#EXTINF:-1 tvg-id="hsj_73489e755b" tvg-name="POWER TRK SLOW" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_73489e755b.png" group-title="欧洲",POWER TRK SLOW
+http://192.255.248.123:8767/hsj_73489e755b.m3u8
+#EXTINF:-1 tvg-id="hsj_800b5dd7f3" tvg-name="POWER TRK AKUSTK" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_800b5dd7f3.png" group-title="欧洲",POWER TRK AKUSTK
+http://192.255.248.123:8767/hsj_800b5dd7f3.m3u8
+#EXTINF:-1 tvg-id="hsj_d849f196e0" tvg-name="NUMBER ONE TRK ASK" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_d849f196e0.png" group-title="欧洲",NUMBER ONE TRK ASK
+http://192.255.248.123:8767/hsj_d849f196e0.m3u8
+#EXTINF:-1 tvg-id="hsj_511e2cd25e" tvg-name="NUMBER ONE TRK DAMAR" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_511e2cd25e.png" group-title="欧洲",NUMBER ONE TRK DAMAR
+http://192.255.248.123:8767/hsj_511e2cd25e.m3u8
+#EXTINF:-1 tvg-id="hsj_253ca24857" tvg-name="NUMBER ONE TRK DANCE" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_253ca24857.png" group-title="欧洲",NUMBER ONE TRK DANCE
+http://192.255.248.123:8767/hsj_253ca24857.m3u8
+#EXTINF:-1 tvg-id="hsj_386e409060" tvg-name="NUMBER ONE" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_386e409060.png" group-title="欧洲",NUMBER ONE
+http://192.255.248.123:8767/hsj_386e409060.m3u8
+#EXTINF:-1 tvg-id="ru_580468" tvg-name="FASHION ONE" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_eac1bdc342.png" group-title="欧洲",FASHION ONE
+http://192.255.248.123:8767/hsj_eac1bdc342.m3u8
+#EXTINF:-1 tvg-id="hsj_6da6876481" tvg-name="POWER TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6da6876481.png" group-title="欧洲",POWER TV
+http://192.255.248.123:8767/hsj_6da6876481.m3u8
+#EXTINF:-1 tvg-id="hsj_afd5a408b9" tvg-name="POWER DANCE" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_afd5a408b9.png" group-title="欧洲",POWER DANCE
+http://192.255.248.123:8767/hsj_afd5a408b9.m3u8
+#EXTINF:-1 tvg-id="hsj_40f81b04d7" tvg-name="POWER LOVE" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_40f81b04d7.png" group-title="欧洲",POWER LOVE
+http://192.255.248.123:8767/hsj_40f81b04d7.m3u8
+#EXTINF:-1 tvg-id="hsj_3d685bb272" tvg-name="KRAL - KRAL POP (backup)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_3d685bb272.png" group-title="欧洲",KRAL - KRAL POP (backup)
+http://192.255.248.123:8767/hsj_3d685bb272.m3u8
+#EXTINF:-1 tvg-id="hsj_39483c5637" tvg-name="TRT AVAZ" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_39483c5637.png" group-title="欧洲",TRT AVAZ
+http://192.255.248.123:8767/hsj_39483c5637.m3u8
+#EXTINF:-1 tvg-id="hsj_c49046767a" tvg-name="TRT TRK" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_c49046767a.png" group-title="欧洲",TRT TRK
+http://192.255.248.123:8767/hsj_c49046767a.m3u8
+#EXTINF:-1 tvg-id="fr_443155" tvg-name="KANAL 7 AVRUPA" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_f44f9b79b3.png" group-title="欧洲",KANAL 7 AVRUPA
+http://192.255.248.123:8767/hsj_f44f9b79b3.m3u8
+#EXTINF:-1 tvg-id="hsj_7a9404487d" tvg-name="Baraza GREEK TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_7a9404487d.png" group-title="欧洲",Baraza GREEK TV
+http://192.255.248.123:8767/hsj_7a9404487d.m3u8
+#EXTINF:-1 tvg-id="hsj_c4dab9292c" tvg-name="NRG 91" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_c4dab9292c.png" group-title="欧洲",NRG 91
+http://192.255.248.123:8767/hsj_c4dab9292c.m3u8
+#EXTINF:-1 tvg-id="hsj_2480e9e1aa" tvg-name="ANT1 Cyprus (1080p)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_2480e9e1aa.png" group-title="欧洲",ANT1 Cyprus (1080p)
+http://192.255.248.123:8767/hsj_2480e9e1aa.m3u8
+#EXTINF:-1 tvg-id="hsj_d54ee2f3af" tvg-name="Panik TV (1080p)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_d54ee2f3af.png" group-title="欧洲",Panik TV (1080p)
+http://192.255.248.123:8767/hsj_d54ee2f3af.m3u8
+#EXTINF:-1 tvg-id="hsj_c756b6d86c" tvg-name="Skai TV (720p)" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_c756b6d86c.png" group-title="欧洲",Skai TV (720p)
+http://192.255.248.123:8767/hsj_c756b6d86c.m3u8
+#EXTINF:-1 tvg-id="us_465172" tvg-name="Estrella News" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a7b3200e6a.png" group-title="拉美",Estrella News
+http://192.255.248.123:8767/hsj_a7b3200e6a.m3u8
+#EXTINF:-1 tvg-id="hsj_b04e4c2c9a" tvg-name="24 HORAS SPAIN" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b04e4c2c9a.png" group-title="拉美",24 HORAS SPAIN
+http://192.255.248.123:8767/hsj_b04e4c2c9a.m3u8
+#EXTINF:-1 tvg-id="hsj_1f529e6ce5" tvg-name="Rai 1" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_1f529e6ce5.png" group-title="拉美",Rai 1
+http://192.255.248.123:8767/hsj_1f529e6ce5.m3u8
+#EXTINF:-1 tvg-id="hsj_432793f822" tvg-name="Vision Television" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_432793f822.png" group-title="拉美",Vision Television
+http://192.255.248.123:8767/hsj_432793f822.m3u8
+#EXTINF:-1 tvg-id="hsj_cbcd149b8a" tvg-name="Vb media" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_cbcd149b8a.png" group-title="拉美",Vb media
+http://192.255.248.123:8767/hsj_cbcd149b8a.m3u8
+#EXTINF:-1 tvg-id="hsj_5b9b7227a0" tvg-name="UMTV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_5b9b7227a0.png" group-title="拉美",UMTV
+http://192.255.248.123:8767/hsj_5b9b7227a0.m3u8
+#EXTINF:-1 tvg-id="hsj_a63b978a8d" tvg-name="ULTRA TV PUEBLA" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a63b978a8d.png" group-title="拉美",ULTRA TV PUEBLA
+http://192.255.248.123:8767/hsj_a63b978a8d.m3u8
+#EXTINF:-1 tvg-id="hsj_058949f208" tvg-name="8NTV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_058949f208.png" group-title="拉美",8NTV
+http://192.255.248.123:8767/hsj_058949f208.m3u8
+#EXTINF:-1 tvg-id="hsj_5e06d73728" tvg-name="AlcanceTV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_5e06d73728.png" group-title="拉美",AlcanceTV
+http://192.255.248.123:8767/hsj_5e06d73728.m3u8
+#EXTINF:-1 tvg-id="hsj_0e7829e5fe" tvg-name="AMX" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_0e7829e5fe.png" group-title="拉美",AMX
+http://192.255.248.123:8767/hsj_0e7829e5fe.m3u8
+#EXTINF:-1 tvg-id="hsj_a96a8e26fd" tvg-name="ANTENA TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a96a8e26fd.png" group-title="拉美",ANTENA TV
+http://192.255.248.123:8767/hsj_a96a8e26fd.m3u8
+#EXTINF:-1 tvg-id="hsj_3ecb359705" tvg-name="AZTECA" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_3ecb359705.png" group-title="拉美",AZTECA
+http://192.255.248.123:8767/hsj_3ecb359705.m3u8
+#EXTINF:-1 tvg-id="hsj_1e0a3ebf50" tvg-name="CANAL 15 ILCE" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_1e0a3ebf50.png" group-title="拉美",CANAL 15 ILCE
+http://192.255.248.123:8767/hsj_1e0a3ebf50.m3u8
+#EXTINF:-1 tvg-id="hsj_c75d240d4d" tvg-name="CANAL 26" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_c75d240d4d.png" group-title="拉美",CANAL 26
+http://192.255.248.123:8767/hsj_c75d240d4d.m3u8
+#EXTINF:-1 tvg-id="hsj_0121921c29" tvg-name="CANAL 33" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_0121921c29.png" group-title="拉美",CANAL 33
+http://192.255.248.123:8767/hsj_0121921c29.m3u8
+#EXTINF:-1 tvg-id="hsj_f3bd62b7b2" tvg-name="CANAL 44" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_f3bd62b7b2.png" group-title="拉美",CANAL 44
+http://192.255.248.123:8767/hsj_f3bd62b7b2.m3u8
+#EXTINF:-1 tvg-id="hsj_5d542b90f9" tvg-name="canal CATORCE" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_5d542b90f9.png" group-title="拉美",canal CATORCE
+http://192.255.248.123:8767/hsj_5d542b90f9.m3u8
+#EXTINF:-1 tvg-id="hsj_37260554c3" tvg-name="CANAL PARLAMENTO" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_37260554c3.png" group-title="拉美",CANAL PARLAMENTO
+http://192.255.248.123:8767/hsj_37260554c3.m3u8
+#EXTINF:-1 tvg-id="hsj_de49fcd5f8" tvg-name="EI 15 TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_de49fcd5f8.png" group-title="拉美",EI 15 TV
+http://192.255.248.123:8767/hsj_de49fcd5f8.m3u8
+#EXTINF:-1 tvg-id="hsj_843f911f07" tvg-name="EXPRESA TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_843f911f07.png" group-title="拉美",EXPRESA TV
+http://192.255.248.123:8767/hsj_843f911f07.m3u8
+#EXTINF:-1 tvg-id="hsj_01655c2c1e" tvg-name="filmex" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_01655c2c1e.png" group-title="拉美",filmex
+http://192.255.248.123:8767/hsj_01655c2c1e.m3u8
+#EXTINF:-1 tvg-id="hsj_9920d85b11" tvg-name="filmexclasico" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_9920d85b11.png" group-title="拉美",filmexclasico
+http://192.255.248.123:8767/hsj_9920d85b11.m3u8
+#EXTINF:-1 tvg-id="hsj_c74d7753c8" tvg-name="ITV DEPORTES" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_c74d7753c8.png" group-title="拉美",ITV DEPORTES
+http://192.255.248.123:8767/hsj_c74d7753c8.m3u8
+#EXTINF:-1 tvg-id="hsj_8bd0d180b9" tvg-name="JUSTICIA" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_8bd0d180b9.png" group-title="拉美",JUSTICIA
+http://192.255.248.123:8767/hsj_8bd0d180b9.m3u8
+#EXTINF:-1 tvg-id="hsj_b99536495b" tvg-name="LOBO TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b99536495b.png" group-title="拉美",LOBO TV
+http://192.255.248.123:8767/hsj_b99536495b.m3u8
+#EXTINF:-1 tvg-id="hsj_1612e96331" tvg-name="Maria vision" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_1612e96331.png" group-title="拉美",Maria vision
+http://192.255.248.123:8767/hsj_1612e96331.m3u8
+#EXTINF:-1 tvg-id="hsj_a92084ac33" tvg-name="mexiquense" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a92084ac33.png" group-title="拉美",mexiquense
+http://192.255.248.123:8767/hsj_a92084ac33.m3u8
+#EXTINF:-1 tvg-id="hsj_36f91ce6d5" tvg-name="Nayarittv" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_36f91ce6d5.png" group-title="拉美",Nayarittv
+http://192.255.248.123:8767/hsj_36f91ce6d5.m3u8
+#EXTINF:-1 tvg-id="hsj_90f461178c" tvg-name="Nuevetv" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_90f461178c.png" group-title="拉美",Nuevetv
+http://192.255.248.123:8767/hsj_90f461178c.m3u8
+#EXTINF:-1 tvg-id="hsj_3a0dcd5a57" tvg-name="PSN" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_3a0dcd5a57.png" group-title="拉美",PSN
+http://192.255.248.123:8767/hsj_3a0dcd5a57.m3u8
+#EXTINF:-1 tvg-id="hsj_159af2a490" tvg-name="RCG TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_159af2a490.png" group-title="拉美",RCG TV
+http://192.255.248.123:8767/hsj_159af2a490.m3u8
+#EXTINF:-1 tvg-id="hsj_dfceccfd49" tvg-name="RTQ QUERETARO" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_dfceccfd49.png" group-title="拉美",RTQ QUERETARO
+http://192.255.248.123:8767/hsj_dfceccfd49.m3u8
+#EXTINF:-1 tvg-id="hsj_4807a5b13c" tvg-name="SENAL ESPANA" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_4807a5b13c.png" group-title="拉美",SENAL ESPANA
+http://192.255.248.123:8767/hsj_4807a5b13c.m3u8
+#EXTINF:-1 tvg-id="hsj_aa0012272d" tvg-name="SIPSE TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_aa0012272d.png" group-title="拉美",SIPSE TV
+http://192.255.248.123:8767/hsj_aa0012272d.m3u8
+#EXTINF:-1 tvg-id="hsj_050ef6d3bf" tvg-name="TV LOBO DURANGO" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_050ef6d3bf.png" group-title="拉美",TV LOBO DURANGO
+http://192.255.248.123:8767/hsj_050ef6d3bf.m3u8
+#EXTINF:-1 tvg-id="hsj_0cb47f927f" tvg-name="TV MAR LA PAZ" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_0cb47f927f.png" group-title="拉美",TV MAR LA PAZ
+http://192.255.248.123:8767/hsj_0cb47f927f.m3u8
+#EXTINF:-1 tvg-id="hsj_b8ebe147cb" tvg-name="TV MAR LOS CABOS" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b8ebe147cb.png" group-title="拉美",TV MAR LOS CABOS
+http://192.255.248.123:8767/hsj_b8ebe147cb.m3u8
+#EXTINF:-1 tvg-id="hsj_875e5b7050" tvg-name="TV NUEVO LEON CANAL 28" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_875e5b7050.png" group-title="拉美",TV NUEVO LEON CANAL 28
+http://192.255.248.123:8767/hsj_875e5b7050.m3u8
+#EXTINF:-1 tvg-id="hsj_5d850d43c4" tvg-name="TV MAS" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_5d850d43c4.png" group-title="拉美",TV MAS
+http://192.255.248.123:8767/hsj_5d850d43c4.m3u8
+#EXTINF:-1 tvg-id="hsj_b0b21bbf0c" tvg-name="TVP CULIACAN" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b0b21bbf0c.png" group-title="拉美",TVP CULIACAN
+http://192.255.248.123:8767/hsj_b0b21bbf0c.m3u8
+#EXTINF:-1 tvg-id="hsj_49092b7a2d" tvg-name="TVP LOS MOCHIS" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_49092b7a2d.png" group-title="拉美",TVP LOS MOCHIS
+http://192.255.248.123:8767/hsj_49092b7a2d.m3u8
+#EXTINF:-1 tvg-id="hsj_9b0802c7df" tvg-name="TVP MAZATLAN" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_9b0802c7df.png" group-title="拉美",TVP MAZATLAN
+http://192.255.248.123:8767/hsj_9b0802c7df.m3u8
+#EXTINF:-1 tvg-id="hsj_744fe743c8" tvg-name="TVP OBREGON" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_744fe743c8.png" group-title="拉美",TVP OBREGON
+http://192.255.248.123:8767/hsj_744fe743c8.m3u8
+#EXTINF:-1 tvg-id="hsj_1d80086615" tvg-name="CANAL 3" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_1d80086615.png" group-title="拉美",CANAL 3
+http://192.255.248.123:8767/hsj_1d80086615.m3u8
+#EXTINF:-1 tvg-id="hsj_7e7817cb6c" tvg-name="CANAL 10" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_7e7817cb6c.png" group-title="拉美",CANAL 10
+http://192.255.248.123:8767/hsj_7e7817cb6c.m3u8
+#EXTINF:-1 tvg-id="fr_590239" tvg-name="CANAL 11 TUTV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b81ad45bbb.png" group-title="拉美",CANAL 11 TUTV
+http://192.255.248.123:8767/hsj_b81ad45bbb.m3u8
+#EXTINF:-1 tvg-id="hsj_35bb4b648a" tvg-name="RIT TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_35bb4b648a.png" group-title="拉美",RIT TV
+http://192.255.248.123:8767/hsj_35bb4b648a.m3u8
+#EXTINF:-1 tvg-id="hsj_4c37db30ac" tvg-name="TCM BRASIL" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_4c37db30ac.png" group-title="拉美",TCM BRASIL
+http://192.255.248.123:8767/hsj_4c37db30ac.m3u8
+#EXTINF:-1 tvg-id="hsj_cf02cbfd6e" tvg-name="TV cultura BRASIL" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_cf02cbfd6e.png" group-title="拉美",TV cultura BRASIL
+http://192.255.248.123:8767/hsj_cf02cbfd6e.m3u8
+#EXTINF:-1 tvg-id="hsj_e167b9e762" tvg-name="TV NOVA" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_e167b9e762.png" group-title="拉美",TV NOVA
+http://192.255.248.123:8767/hsj_e167b9e762.m3u8
+#EXTINF:-1 tvg-id="hsj_c4b571c187" tvg-name="unisul tv" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_c4b571c187.png" group-title="拉美",unisul tv
+http://192.255.248.123:8767/hsj_c4b571c187.m3u8
+#EXTINF:-1 tvg-id="hsj_6445ed04c8" tvg-name="tvnbn" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6445ed04c8.png" group-title="拉美",tvnbn
+http://192.255.248.123:8767/hsj_6445ed04c8.m3u8
+#EXTINF:-1 tvg-id="hsj_1aa339b54f" tvg-name="tvideonews" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_1aa339b54f.png" group-title="拉美",tvideonews
+http://192.255.248.123:8767/hsj_1aa339b54f.m3u8
+#EXTINF:-1 tvg-id="hsj_5bad73069f" tvg-name="tve rs" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_5bad73069f.png" group-title="拉美",tve rs
+http://192.255.248.123:8767/hsj_5bad73069f.m3u8
+#EXTINF:-1 tvg-id="hsj_ff9867d3c7" tvg-name="tvcom df" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_ff9867d3c7.png" group-title="拉美",tvcom df
+http://192.255.248.123:8767/hsj_ff9867d3c7.m3u8
+#EXTINF:-1 tvg-id="hsj_52acff0411" tvg-name="tv zoom" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_52acff0411.png" group-title="拉美",tv zoom
+http://192.255.248.123:8767/hsj_52acff0411.m3u8
+#EXTINF:-1 tvg-id="hsj_ac2cc8b0d3" tvg-name="tv universal" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_ac2cc8b0d3.png" group-title="拉美",tv universal
+http://192.255.248.123:8767/hsj_ac2cc8b0d3.m3u8
+#EXTINF:-1 tvg-id="hsj_a60ec83b9f" tvg-name="tv thathi sbt" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a60ec83b9f.png" group-title="拉美",tv thathi sbt
+http://192.255.248.123:8767/hsj_a60ec83b9f.m3u8
+#EXTINF:-1 tvg-id="hsj_cba57ad43e" tvg-name="adesso tv" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_cba57ad43e.png" group-title="拉美",adesso tv
+http://192.255.248.123:8767/hsj_cba57ad43e.m3u8
+#EXTINF:-1 tvg-id="hsj_6102395a37" tvg-name="amazon sat" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6102395a37.png" group-title="拉美",amazon sat
+http://192.255.248.123:8767/hsj_6102395a37.m3u8
+#EXTINF:-1 tvg-id="hsj_8cb3a1e92e" tvg-name="canal 25" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_8cb3a1e92e.png" group-title="拉美",canal 25
+http://192.255.248.123:8767/hsj_8cb3a1e92e.m3u8
+#EXTINF:-1 tvg-id="hsj_121b3e5fc4" tvg-name="canal 38" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_121b3e5fc4.png" group-title="拉美",canal 38
+http://192.255.248.123:8767/hsj_121b3e5fc4.m3u8
+#EXTINF:-1 tvg-id="hsj_99fe475b03" tvg-name="环球电视" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_99fe475b03.png" group-title="综合",环球电视
+http://192.255.248.123:8767/hsj_99fe475b03.m3u8
+#EXTINF:-1 tvg-id="tw_370252" tvg-name="半岛新闻" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_5230d36be3.png" group-title="综合",半岛新闻
+http://192.255.248.123:8767/hsj_5230d36be3.m3u8
+#EXTINF:-1 tvg-id="sg_513280" tvg-name="CHU" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_49a182f2b1.png" group-title="综合",CHU
+http://192.255.248.123:8767/hsj_49a182f2b1.m3u8
+#EXTINF:-1 tvg-id="hsj_eef51f6d7c" tvg-name="CBC News" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_eef51f6d7c.png" group-title="综合",CBC News
+http://192.255.248.123:8767/hsj_eef51f6d7c.m3u8
+#EXTINF:-1 tvg-id="hsj_5fcd0ae17a" tvg-name="WionNews" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_5fcd0ae17a.png" group-title="综合",WionNews
+http://192.255.248.123:8767/hsj_5fcd0ae17a.m3u8
+#EXTINF:-1 tvg-id="1807" tvg-name="Al Jazeera" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_e1e6b108fe.png" group-title="综合",Al Jazeera
+http://192.255.248.123:8767/hsj_e1e6b108fe.m3u8
+#EXTINF:-1 tvg-id="za_452935" tvg-name="Wild Earth" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_7392cf1434.png" group-title="综合",Wild Earth
+http://192.255.248.123:8767/hsj_7392cf1434.m3u8
+#EXTINF:-1 tvg-id="au_538953" tvg-name="MovieSphere" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_5f1a2e3c8f.png" group-title="综合",MovieSphere
+http://192.255.248.123:8767/hsj_5f1a2e3c8f.m3u8
+#EXTINF:-1 tvg-id="tw_370234" tvg-name="靖洋戏剧" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_01980e768d.png" group-title="综合",靖洋戏剧
+http://192.255.248.123:8767/hsj_01980e768d.m3u8
+#EXTINF:-1 tvg-id="1592" tvg-name="亚洲旅游" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a8677e2fd9.png" group-title="综合",亚洲旅游
+http://192.255.248.123:8767/hsj_a8677e2fd9.m3u8
+#EXTINF:-1 tvg-id="hsj_732c9018fd" tvg-name="创世电视" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_732c9018fd.png" group-title="综合",创世电视
+http://192.255.248.123:8767/hsj_732c9018fd.m3u8
+#EXTINF:-1 tvg-id="1836" tvg-name="美食星球" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_992e51d62d.png" group-title="综合",美食星球
+http://192.255.248.123:8767/hsj_992e51d62d.m3u8
+#EXTINF:-1 tvg-id="hsj_b1225047ad" tvg-name="Global News" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b1225047ad.png" group-title="综合",Global News
+http://192.255.248.123:8767/hsj_b1225047ad.m3u8
+#EXTINF:-1 tvg-id="ca_470902" tvg-name="Global BC" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6e1fb283fd.png" group-title="综合",Global BC
+http://192.255.248.123:8767/hsj_6e1fb283fd.m3u8
+#EXTINF:-1 tvg-id="hsj_8b2f102169" tvg-name="City News Toronto" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_8b2f102169.png" group-title="综合",City News Toronto
+http://192.255.248.123:8767/hsj_8b2f102169.m3u8
+#EXTINF:-1 tvg-id="hsj_fbc9186c9d" tvg-name="TheWeatherNetworkCA" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_fbc9186c9d.png" group-title="综合",TheWeatherNetworkCA
+http://192.255.248.123:8767/hsj_fbc9186c9d.m3u8
+#EXTINF:-1 tvg-id="hsj_993b21e317" tvg-name="ICI MONTRÉAL" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_993b21e317.png" group-title="综合",ICI MONTRÉAL
+http://192.255.248.123:8767/hsj_993b21e317.m3u8
+#EXTINF:-1 tvg-id="ca_470362" tvg-name="TVA" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_61177d3e3b.png" group-title="综合",TVA
+http://192.255.248.123:8767/hsj_61177d3e3b.m3u8
+#EXTINF:-1 tvg-id="hsj_061fb2ccd4" tvg-name="RDI CANADA" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_061fb2ccd4.png" group-title="综合",RDI CANADA
+http://192.255.248.123:8767/hsj_061fb2ccd4.m3u8
+#EXTINF:-1 tvg-id="hsj_3266cbe510" tvg-name="AJA news" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_3266cbe510.png" group-title="综合",AJA news
+http://192.255.248.123:8767/hsj_3266cbe510.m3u8
+#EXTINF:-1 tvg-id="hsj_bf5d7e1b2a" tvg-name="AJE news English" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_bf5d7e1b2a.png" group-title="综合",AJE news English
+http://192.255.248.123:8767/hsj_bf5d7e1b2a.m3u8
+#EXTINF:-1 tvg-id="us_465272" tvg-name="THE WEATHER CHANNEL" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_31929f4f5e.png" group-title="综合",THE WEATHER CHANNEL
+http://192.255.248.123:8767/hsj_31929f4f5e.m3u8
+#EXTINF:-1 tvg-id="hsj_b591560b69" tvg-name="canada 600新闻台" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b591560b69.png" group-title="综合",canada 600新闻台
+http://192.255.248.123:8767/hsj_b591560b69.m3u8
+#EXTINF:-1 tvg-id="230" tvg-name="CN卡通频道" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_1538e6e6f5.png" group-title="综合",CN卡通频道
+http://192.255.248.123:8767/hsj_1538e6e6f5.m3u8
+#EXTINF:-1 tvg-id="hsj_9d6095d88c" tvg-name="Earth" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_9d6095d88c.png" group-title="综合",Earth
+http://192.255.248.123:8767/hsj_9d6095d88c.m3u8
+#EXTINF:-1 tvg-id="hsj_1ca74bbeab" tvg-name="E" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_1ca74bbeab.png" group-title="综合",E
+http://192.255.248.123:8767/hsj_1ca74bbeab.m3u8
+#EXTINF:-1 tvg-id="ca_470710" tvg-name="wild tv" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_50b13c0d66.png" group-title="综合",wild tv
+http://192.255.248.123:8767/hsj_50b13c0d66.m3u8
+#EXTINF:-1 tvg-id="hsj_79236872f9" tvg-name="The design network" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_79236872f9.png" group-title="综合",The design network
+http://192.255.248.123:8767/hsj_79236872f9.m3u8
+#EXTINF:-1 tvg-id="hsj_63e066f1bf" tvg-name="Womens_Sports_Network" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_63e066f1bf.png" group-title="综合",Womens_Sports_Network
+http://192.255.248.123:8767/hsj_63e066f1bf.m3u8
+#EXTINF:-1 tvg-id="hsj_0a4de7cde0" tvg-name="world fishing" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_0a4de7cde0.png" group-title="综合",world fishing
+http://192.255.248.123:8767/hsj_0a4de7cde0.m3u8
+#EXTINF:-1 tvg-id="hsj_8424b2d317" tvg-name="yahoo F" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_8424b2d317.png" group-title="综合",yahoo F
+http://192.255.248.123:8767/hsj_8424b2d317.m3u8
+#EXTINF:-1 tvg-id="hsj_a41786deff" tvg-name="UniversalWestern" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a41786deff.png" group-title="综合",UniversalWestern
+http://192.255.248.123:8767/hsj_a41786deff.m3u8
+#EXTINF:-1 tvg-id="hsj_77cd79e52d" tvg-name="CWForever" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_77cd79e52d.png" group-title="综合",CWForever
+http://192.255.248.123:8767/hsj_77cd79e52d.m3u8
+#EXTINF:-1 tvg-id="hsj_7d97428374" tvg-name="CWGold" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_7d97428374.png" group-title="综合",CWGold
+http://192.255.248.123:8767/hsj_7d97428374.m3u8
+#EXTINF:-1 tvg-id="us_496607" tvg-name="YES_NETWORK" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_06e452dc49.png" group-title="综合",YES_NETWORK
+http://192.255.248.123:8767/hsj_06e452dc49.m3u8
+#EXTINF:-1 tvg-id="hsj_cdd86d6a76" tvg-name="LoveNature4KCA" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_cdd86d6a76.png" group-title="综合",LoveNature4KCA
+http://192.255.248.123:8767/hsj_cdd86d6a76.m3u8
+#EXTINF:-1 tvg-id="us_562458" tvg-name="Stories by AMC" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_9b78fe4ea4.png" group-title="综合",Stories by AMC
+http://192.255.248.123:8767/hsj_9b78fe4ea4.m3u8
+#EXTINF:-1 tvg-id="us_562613" tvg-name="Universal Action" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_f5a5e586ab.png" group-title="综合",Universal Action
+http://192.255.248.123:8767/hsj_f5a5e586ab.m3u8
+#EXTINF:-1 tvg-id="hsj_363ffbbea8" tvg-name="GCN教会" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_363ffbbea8.png" group-title="综合",GCN教会
+http://192.255.248.123:8767/hsj_363ffbbea8.m3u8
+#EXTINF:-1 tvg-id="hk_430256" tvg-name="Pet Club TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_0d13455d1c.png" group-title="综合",Pet Club TV
+http://192.255.248.123:8767/hsj_0d13455d1c.m3u8
+#EXTINF:-1 tvg-id="hsj_5e8998ece3" tvg-name="CityNews Calgary" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_5e8998ece3.png" group-title="综合",CityNews Calgary
+http://192.255.248.123:8767/hsj_5e8998ece3.m3u8
+#EXTINF:-1 tvg-id="hsj_996977c1b9" tvg-name="CityNews Vancouver" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_996977c1b9.png" group-title="综合",CityNews Vancouver
+http://192.255.248.123:8767/hsj_996977c1b9.m3u8
+#EXTINF:-1 tvg-id="ca_470299" tvg-name="Global Toronto" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_952e399c46.png" group-title="综合",Global Toronto
+http://192.255.248.123:8767/hsj_952e399c46.m3u8
+#EXTINF:-1 tvg-id="hsj_880b08d507" tvg-name="Global British Columbia" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_880b08d507.png" group-title="综合",Global British Columbia
+http://192.255.248.123:8767/hsj_880b08d507.m3u8
+#EXTINF:-1 tvg-id="hsj_803b51e364" tvg-name="Global News Calgary" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_803b51e364.png" group-title="综合",Global News Calgary
+http://192.255.248.123:8767/hsj_803b51e364.m3u8
+#EXTINF:-1 tvg-id="hsj_29278d5c3a" tvg-name="Global News Edmonton" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_29278d5c3a.png" group-title="综合",Global News Edmonton
+http://192.255.248.123:8767/hsj_29278d5c3a.m3u8
+#EXTINF:-1 tvg-id="hsj_f09eed3dce" tvg-name="Global News Lethbridge" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_f09eed3dce.png" group-title="综合",Global News Lethbridge
+http://192.255.248.123:8767/hsj_f09eed3dce.m3u8
+#EXTINF:-1 tvg-id="hsj_ec488e338e" tvg-name="Global News Okanagan" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_ec488e338e.png" group-title="综合",Global News Okanagan
+http://192.255.248.123:8767/hsj_ec488e338e.m3u8
+#EXTINF:-1 tvg-id="hsj_564bfdd88e" tvg-name="GTN CANADA" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_564bfdd88e.png" group-title="综合",GTN CANADA
+http://192.255.248.123:8767/hsj_564bfdd88e.m3u8
+#EXTINF:-1 tvg-id="ca_470475" tvg-name="TSC" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_9db9007543.png" group-title="综合",TSC
+http://192.255.248.123:8767/hsj_9db9007543.m3u8
+#EXTINF:-1 tvg-id="hsj_6b66782c2b" tvg-name="The Shopping Channel" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6b66782c2b.png" group-title="综合",The Shopping Channel
+http://192.255.248.123:8767/hsj_6b66782c2b.m3u8
+#EXTINF:-1 tvg-id="gb_9464" tvg-name="Travel XP" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_f343bcc114.png" group-title="综合",Travel XP
+http://192.255.248.123:8767/hsj_f343bcc114.m3u8
+#EXTINF:-1 tvg-id="hsj_325cdf944f" tvg-name="Young Hollywood" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_325cdf944f.png" group-title="综合",Young Hollywood
+http://192.255.248.123:8767/hsj_325cdf944f.m3u8
+#EXTINF:-1 tvg-id="hsj_e254184b1b" tvg-name="BNC news" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_e254184b1b.png" group-title="综合",BNC news
+http://192.255.248.123:8767/hsj_e254184b1b.m3u8
+#EXTINF:-1 tvg-id="hsj_312d9a93b4" tvg-name="Panama City food" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_312d9a93b4.png" group-title="综合",Panama City food
+http://192.255.248.123:8767/hsj_312d9a93b4.m3u8
+#EXTINF:-1 tvg-id="hsj_e85f3a115e" tvg-name="City food" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_e85f3a115e.png" group-title="综合",City food
+http://192.255.248.123:8767/hsj_e85f3a115e.m3u8
+#EXTINF:-1 tvg-id="hsj_ef87735894" tvg-name="EWTN Asia-Pacific" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_ef87735894.png" group-title="综合",EWTN Asia-Pacific
+http://192.255.248.123:8767/hsj_ef87735894.m3u8
+#EXTINF:-1 tvg-id="hsj_e5702c56d5" tvg-name="EWTN Canada" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_e5702c56d5.png" group-title="综合",EWTN Canada
+http://192.255.248.123:8767/hsj_e5702c56d5.m3u8
+#EXTINF:-1 tvg-id="hsj_54beccb1f4" tvg-name="Grace Network" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_54beccb1f4.png" group-title="综合",Grace Network
+http://192.255.248.123:8767/hsj_54beccb1f4.m3u8
+#EXTINF:-1 tvg-id="hsj_0455380b66" tvg-name="Key TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_0455380b66.png" group-title="综合",Key TV
+http://192.255.248.123:8767/hsj_0455380b66.m3u8
+#EXTINF:-1 tvg-id="hsj_a900145c38" tvg-name="Atlanta Channel" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a900145c38.png" group-title="综合",Atlanta Channel
+http://192.255.248.123:8767/hsj_a900145c38.m3u8
+#EXTINF:-1 tvg-id="hsj_f29d0071d3" tvg-name="Beach TV30A" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_f29d0071d3.png" group-title="综合",Beach TV30A
+http://192.255.248.123:8767/hsj_f29d0071d3.m3u8
+#EXTINF:-1 tvg-id="hsj_66dd48e388" tvg-name="Panama City" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_66dd48e388.png" group-title="综合",Panama City
+http://192.255.248.123:8767/hsj_66dd48e388.m3u8
+#EXTINF:-1 tvg-id="hsj_a2c31490e4" tvg-name="Pawleys Island" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_a2c31490e4.png" group-title="综合",Pawleys Island
+http://192.255.248.123:8767/hsj_a2c31490e4.m3u8
+#EXTINF:-1 tvg-id="hsj_96b9255719" tvg-name="30A TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_96b9255719.png" group-title="综合",30A TV
+http://192.255.248.123:8767/hsj_96b9255719.m3u8
+#EXTINF:-1 tvg-id="hsj_80f818f7c6" tvg-name="BEACH TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_80f818f7c6.png" group-title="综合",BEACH TV
+http://192.255.248.123:8767/hsj_80f818f7c6.m3u8
+#EXTINF:-1 tvg-id="hsj_b59364c92b" tvg-name="DC COUNCIL CHANNEL" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_b59364c92b.png" group-title="综合",DC COUNCIL CHANNEL
+http://192.255.248.123:8767/hsj_b59364c92b.m3u8
+#EXTINF:-1 tvg-id="gb_486703" tvg-name="UTV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_aaf96b8414.png" group-title="综合",UTV
+http://192.255.248.123:8767/hsj_aaf96b8414.m3u8
+#EXTINF:-1 tvg-id="hsj_cd3bc7f131" tvg-name="VC ONLINE" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_cd3bc7f131.png" group-title="综合",VC ONLINE
+http://192.255.248.123:8767/hsj_cd3bc7f131.m3u8
+#EXTINF:-1 tvg-id="hsj_5c4e666456" tvg-name="VISION PLUS" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_5c4e666456.png" group-title="综合",VISION PLUS
+http://192.255.248.123:8767/hsj_5c4e666456.m3u8
+#EXTINF:-1 tvg-id="hsj_7aa4282d99" tvg-name="AGAPE TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_7aa4282d99.png" group-title="综合",AGAPE TV
+http://192.255.248.123:8767/hsj_7aa4282d99.m3u8
+#EXTINF:-1 tvg-id="hsj_32e1e44dbd" tvg-name="EL CAMINO TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_32e1e44dbd.png" group-title="综合",EL CAMINO TV
+http://192.255.248.123:8767/hsj_32e1e44dbd.m3u8
+#EXTINF:-1 tvg-id="hsj_1e4ffa5eb8" tvg-name="JFV TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_1e4ffa5eb8.png" group-title="综合",JFV TV
+http://192.255.248.123:8767/hsj_1e4ffa5eb8.m3u8
+#EXTINF:-1 tvg-id="hsj_836a70fbc5" tvg-name="MEGAVISION CANAL 21" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_836a70fbc5.png" group-title="综合",MEGAVISION CANAL 21
+http://192.255.248.123:8767/hsj_836a70fbc5.m3u8
+#EXTINF:-1 tvg-id="hsj_f15164bf44" tvg-name="TABER TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_f15164bf44.png" group-title="综合",TABER TV
+http://192.255.248.123:8767/hsj_f15164bf44.m3u8
+#EXTINF:-1 tvg-id="hsj_6a5d94f9ce" tvg-name="TV CRET" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_6a5d94f9ce.png" group-title="综合",TV CRET
+http://192.255.248.123:8767/hsj_6a5d94f9ce.m3u8
+#EXTINF:-1 tvg-id="hsj_05b19251ba" tvg-name="TV GETSEMANI" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_05b19251ba.png" group-title="综合",TV GETSEMANI
+http://192.255.248.123:8767/hsj_05b19251ba.m3u8
+#EXTINF:-1 tvg-id="hsj_f28383ebd1" tvg-name="TV LEON DE JUDA" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_f28383ebd1.png" group-title="综合",TV LEON DE JUDA
+http://192.255.248.123:8767/hsj_f28383ebd1.m3u8
+#EXTINF:-1 tvg-id="hsj_fbaf1f3f31" tvg-name="24HD" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_fbaf1f3f31.png" group-title="综合",24HD
+http://192.255.248.123:8767/hsj_fbaf1f3f31.m3u8
+#EXTINF:-1 tvg-id="hsj_d254424548" tvg-name="Schaled TV" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_d254424548.png" group-title="综合",Schaled TV
+http://192.255.248.123:8767/hsj_d254424548.m3u8
+#EXTINF:-1 tvg-id="hsj_3c74d2d61e" tvg-name="RFH DE" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_3c74d2d61e.png" group-title="综合",RFH DE
+http://192.255.248.123:8767/hsj_3c74d2d61e.m3u8
+#EXTINF:-1 tvg-id="hsj_62fbb5145e" tvg-name="peer tv" tvg-logo="http://192.255.248.123:8767/hsj_logo/hsj_62fbb5145e.png" group-title="综合",peer tv
+http://192.255.248.123:8767/hsj_62fbb5145e.m3u8
 
 #EXTINF:-1 group-title="音乐与广播" tvg-logo="http://192.255.248.123:1905/logo-cache/ec8e8eb7ad1e4741d156.png?v=1797510402579&from=source",iHeart90s
 http://192.255.248.123:1905/proxy/xumo-9995100.m3u8
